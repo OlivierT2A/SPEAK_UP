@@ -1,0 +1,215 @@
+{
+ "lessons": [
+  {
+   "id": "s2m1",
+   "kind": "mission",
+   "title": "Mission : cuéntame tu infancia",
+   "emoji": "🧸",
+   "min": 12,
+   "after": "s2g05",
+   "intro": "Décrire son enfance à l'imparfait. Axe : vivre entre générations.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Cuando mi madre era pequeña, vivía en un pueblo de Galicia. Iba al colegio a pie y después de clase ayudaba a mis abuelos en el campo. No tenían televisión, pero los vecinos se reunían en la plaza todas las noches.",
+     "q": "Comment la mère allait-elle à l'école ?",
+     "c": [
+      "à pied",
+      "en bus",
+      "à vélo"
+     ],
+     "a": 0,
+     "why": "Iba al colegio a pie."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Cuando mi madre era pequeña, vivía en un pueblo de Galicia. Iba al colegio a pie y después de clase ayudaba a mis abuelos en el campo. No tenían televisión, pero los vecinos se reunían en la plaza todas las noches.",
+     "q": "Que faisaient les voisins le soir ?",
+     "c": [
+      "Ils regardaient la télé.",
+      "Ils se retrouvaient sur la place.",
+      "Ils travaillaient aux champs."
+     ],
+     "a": 1,
+     "why": "se reunían en la plaza."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "De pequeño, era muy tímido y no tenía muchos amigos. Pero me encantaba leer y pasaba horas en la biblioteca.",
+     "q": "Qu'aimait faire cette personne enfant ?",
+     "c": [
+      "lire",
+      "jouer au foot",
+      "dessiner"
+     ],
+     "a": 0,
+     "why": "me encantaba leer."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Décris ton enfance en 5 à 7 phrases à l'imparfait : où tu vivais, comment tu étais, ce que tu faisais, ce que tu aimais.",
+     "hints": [
+      "Cuando era pequeña,…",
+      "Vivía en…",
+      "Era…",
+      "Todos los veranos…",
+      "Me encantaba…",
+      "Mi mejor amiga se llamaba…"
+     ],
+     "model": "Cuando era pequeña, vivía en un piso en Lyon con mis padres. Era bastante tímida, pero muy curiosa. Todos los miércoles iba a la piscina con mi padre. Me encantaban los dibujos animados y los animales. Todos los veranos íbamos a casa de mis abuelos en el campo. Era una infancia muy feliz.",
+     "level": "A2"
+    },
+    {
+     "t": "speak",
+     "skill": "EO",
+     "prompt": "Raconte à voix haute un souvenir d'enfance (environ une minute).",
+     "model": "Cuando era pequeña, iba a casa de mi abuela los domingos. Ella hacía tortilla y jugábamos a las cartas."
+    }
+   ]
+  },
+  {
+   "id": "s2m2",
+   "kind": "mission",
+   "title": "Mission : un viaje inolvidable",
+   "emoji": "✈️",
+   "min": 13,
+   "after": "s2g06",
+   "intro": "Raconter un voyage : indefinido pour les événements, imperfecto pour le décor.",
+   "ex": [
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "El verano pasado fui a México con mi familia. Hacía mucho calor. Visitamos las pirámides y comimos tacos todos los días. Fue el mejor viaje de mi vida.",
+     "q": "Qu'ont-ils visité ?",
+     "c": [
+      "les pyramides",
+      "une plage",
+      "un musée"
+     ],
+     "a": 0,
+     "why": "Visitamos las pirámides."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "El verano pasado fui a México con mi familia. Hacía mucho calor. Visitamos las pirámides y comimos tacos todos los días. Fue el mejor viaje de mi vida.",
+     "q": "Quel temps faisait-il ?",
+     "c": [
+      "très chaud",
+      "froid",
+      "il pleuvait"
+     ],
+     "a": 0,
+     "why": "Hacía mucho calor."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Querida Lucía: ¡Estoy en Cuzco! Ayer subimos al Machu Picchu. Llovía un poco y había mucha niebla, pero de repente salió el sol y vimos las ruinas. ¡Fue mágico! Un beso, Clara",
+     "q": "Que s'est-il passé tout à coup ?",
+     "c": [
+      "Il s'est mis à pleuvoir.",
+      "Le soleil est apparu.",
+      "Elles se sont perdues."
+     ],
+     "a": 1,
+     "why": "de repente salió el sol."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Raconte un voyage ou une sortie inoubliable en 6 à 8 phrases (indefinido + imperfecto).",
+     "hints": [
+      "El año pasado fui a…",
+      "Hacía…",
+      "Había…",
+      "Un día,…",
+      "De repente,…",
+      "Fue…"
+     ],
+     "model": "El año pasado fui a Barcelona con mi clase. Hacía sol y había muchos turistas. El primer día visitamos la Sagrada Familia: era impresionante. Por la tarde paseamos por las Ramblas. Un día, de repente, mi amiga perdió su móvil en el metro, pero un señor lo encontró y se lo devolvió. Fue un viaje inolvidable.",
+     "level": "A2"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Un ami espagnol te pose des questions sur ton voyage. Réponds à voix haute.",
+     "questions": [
+      "¿Adónde fuiste?",
+      "¿Con quién fuiste?",
+      "¿Qué tiempo hacía?",
+      "¿Qué fue lo mejor?"
+     ],
+     "model": "Fui a Londres con mi familia. Hacía frío y llovía. Lo mejor fue el musical que vimos."
+    }
+   ]
+  },
+  {
+   "id": "s2m3",
+   "kind": "mission",
+   "title": "Mission : consejos para un nuevo alumno",
+   "emoji": "🎒",
+   "min": 12,
+   "after": "s2g08",
+   "intro": "Donner des conseils et parler des règles : hay que, tener que, deberías.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Normas del instituto: Hay que llegar a las 8:15. No se puede usar el móvil en clase. Los alumnos tienen que llevar el carné de estudiante. Está prohibido comer en las aulas.",
+     "q": "Qu'est-ce qui est interdit ?",
+     "c": [
+      "manger dans les salles",
+      "arriver à 8 h 15",
+      "porter sa carte"
+     ],
+     "a": 0,
+     "why": "Está prohibido comer en las aulas."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Si eres nuevo, deberías hablar con los compañeros en el recreo y no tener miedo de preguntar.",
+     "q": "Quel est le conseil ?",
+     "c": [
+      "parler aux camarades à la récré",
+      "rester seul",
+      "éviter de poser des questions"
+     ],
+     "a": 0,
+     "why": "deberías hablar con los compañeros en el recreo."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Un élève espagnol arrive dans ton lycée. Écris-lui un message avec les règles et tes conseils (5 à 7 phrases).",
+     "hints": [
+      "¡Bienvenido!",
+      "Hay que…",
+      "No se puede…",
+      "Tienes que…",
+      "Deberías…",
+      "Si tienes problemas,…"
+     ],
+     "model": "¡Hola, Diego! Bienvenido a nuestro instituto. Hay que llegar a las ocho y no se puede usar el móvil en clase. Tienes que llevar siempre tu carné. Deberías apuntarte al club de teatro: es muy divertido. En la cantina, la comida no está mal. Si tienes problemas, puedes hablar conmigo. ¡Hasta mañana!",
+     "level": "A2"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Réponds à voix haute aux questions du nouvel élève.",
+     "questions": [
+      "¿Qué hay que hacer para tener buenas notas?",
+      "¿Se puede comer en clase?",
+      "¿Qué me aconsejas?"
+     ],
+     "model": "Hay que trabajar todos los días. No, no se puede comer en clase. Te aconsejo hablar con todo el mundo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,47 +1,456 @@
 {
-  "version": 1,
-  "languages": [
+ "version": 1,
+ "languages": [
+  {
+   "id": "en",
+   "name": "Anglais",
+   "flag": "🇬🇧",
+   "tts": "en-GB",
+   "role": "LVA",
+   "placement": "content/en/placement.json",
+   "levels": [
     {
-      "id": "en",
-      "name": "Anglais",
-      "flag": "🇬🇧",
-      "tts": "en-GB",
-      "role": "LVA",
-      "placement": "content/en/placement.json",
-      "levels": [
-        {
-          "id": "en1",
-          "step": 1,
-          "title": "Rattrapage : les bases",
-          "cefr": "A0 → A2",
-          "desc": "Tout ce qu'il faut du collège, à ton rythme.",
-          "files": [
-            "content/en/step1-grammar.json",
-            "content/en/step1-missions.json",
-            "content/en/step1-vocab-1.json",
-            "content/en/step1-vocab-2.json",
-            "content/en/step1-vocab-3.json"
-          ],
-          "final": "content/en/step1-final.json"
-        },
-        { "id": "en2", "step": 2, "title": "Niveau seconde", "cefr": "B1+", "desc": "Prétérit, futur, comparatifs, modaux… et le vocabulaire des axes de seconde.", "files": [], "soon": true },
-        { "id": "en3", "step": 3, "title": "Niveau première", "cefr": "B1+", "desc": "Present perfect, passif, discours rapporté, phrasal verbs, argumentation.", "files": [], "soon": true },
-        { "id": "en4", "step": 4, "title": "Niveau terminale", "cefr": "B2", "desc": "Nuances, hypothèses, essai argumenté, synthèse de documents.", "files": [], "soon": true }
-      ]
+     "id": "en1",
+     "step": 1,
+     "title": "Rattrapage : les bases",
+     "cefr": "A0 → A2",
+     "desc": "Tout ce qu'il faut du collège, à ton rythme.",
+     "files": [
+      "content/en/step1-grammar.json",
+      "content/en/step1-missions.json",
+      "content/en/step1-vocab-1.json",
+      "content/en/step1-vocab-2.json",
+      "content/en/step1-vocab-3.json"
+     ],
+     "final": "content/en/step1-final.json",
+     "chapters": [
+      {
+       "id": "en1-p1",
+       "title": "Les fondations",
+       "emoji": "🧱",
+       "lessons": [
+        "g01",
+        "g02",
+        "g03",
+        "g04",
+        "g05",
+        "v01",
+        "v02",
+        "v03",
+        "v04",
+        "v05",
+        "v06",
+        "v07",
+        "v08",
+        "v09",
+        "v10",
+        "v11",
+        "v12",
+        "v13",
+        "v14",
+        "v15",
+        "v16"
+       ]
+      },
+      {
+       "id": "en1-p2",
+       "title": "Le présent",
+       "emoji": "🔁",
+       "lessons": [
+        "g06",
+        "g07",
+        "g08",
+        "g09",
+        "v17",
+        "v18",
+        "v19",
+        "v20",
+        "v21",
+        "v22",
+        "v23",
+        "v24",
+        "v25",
+        "v26",
+        "v27",
+        "v28",
+        "m1",
+        "m2"
+       ]
+      },
+      {
+       "id": "en1-p3",
+       "title": "Raconter et décrire",
+       "emoji": "📖",
+       "lessons": [
+        "g10",
+        "g11",
+        "g12",
+        "g13",
+        "v29",
+        "v30",
+        "v31",
+        "v32",
+        "v33",
+        "v34",
+        "v35",
+        "v36",
+        "v37",
+        "v38",
+        "v39",
+        "v40",
+        "v41",
+        "v42",
+        "v43",
+        "v44",
+        "v45",
+        "v46",
+        "v47",
+        "m3",
+        "m4"
+       ]
+      }
+     ]
     },
     {
-      "id": "es",
-      "name": "Espagnol",
-      "flag": "🇪🇸",
-      "tts": "es-ES",
-      "role": "LVB",
-      "placement": null,
-      "levels": [
-        { "id": "es1", "step": 5, "title": "Rattrapage : las bases", "cefr": "A0 → A2", "desc": "Prononciation, ser/estar/tener, présent, passé composé.", "files": [], "soon": true },
-        { "id": "es2", "step": 6, "title": "Niveau seconde", "cefr": "A2+", "desc": "Présent irrégulier, ir a, gustar, ser vs estar.", "files": [], "soon": true },
-        { "id": "es3", "step": 7, "title": "Niveau première", "cefr": "B1", "desc": "Indefinido, imparfait, futur, conditionnel, impératif.", "files": [], "soon": true },
-        { "id": "es4", "step": 8, "title": "Niveau terminale", "cefr": "B1", "desc": "Subjonctif, concordance des temps, argumentation.", "files": [], "soon": true }
-      ]
+     "id": "en2",
+     "step": 2,
+     "title": "Niveau seconde",
+     "cefr": "B1+",
+     "desc": "Prétérit, present perfect, futur, comparatifs, modaux, relatives… et le vocabulaire des axes de seconde.",
+     "files": [
+      "content/en/step2-grammar.json",
+      "content/en/step2-missions.json",
+      "content/en/step2-vocab.json"
+     ],
+     "final": "content/en/step2-final.json",
+     "chapters": [
+      {
+       "id": "en2-p1",
+       "title": "Raconter le passé",
+       "emoji": "⏪",
+       "lessons": [
+        "e2g01",
+        "e2g02",
+        "e2g03",
+        "e2g04",
+        "e2v01",
+        "e2v02",
+        "e2v03",
+        "e2v04",
+        "e2m1"
+       ]
+      },
+      {
+       "id": "en2-p2",
+       "title": "Projets et comparaisons",
+       "emoji": "🚀",
+       "lessons": [
+        "e2g05",
+        "e2g06",
+        "e2g07",
+        "e2g08",
+        "e2v05",
+        "e2v06",
+        "e2v07",
+        "e2v08",
+        "e2m2"
+       ]
+      },
+      {
+       "id": "en2-p3",
+       "title": "Argumenter",
+       "emoji": "🗣️",
+       "lessons": [
+        "e2g09",
+        "e2g10",
+        "e2g11",
+        "e2g12",
+        "e2v09",
+        "e2v10",
+        "e2v11",
+        "e2v12",
+        "e2m3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en3",
+     "step": 3,
+     "title": "Niveau première",
+     "cefr": "B1+",
+     "desc": "Passif, discours rapporté, phrasal verbs, pluperfect, if + would, should have, I wish… et les axes de première.",
+     "files": [
+      "content/en/step3-grammar.json",
+      "content/en/step3-missions.json",
+      "content/en/step3-vocab.json"
+     ],
+     "final": "content/en/step3-final.json",
+     "chapters": [
+      {
+       "id": "en3-p1",
+       "title": "Rapporter et transformer",
+       "emoji": "🔄",
+       "lessons": [
+        "e3g01",
+        "e3g02",
+        "e3g03",
+        "e3v01",
+        "e3v02",
+        "e3v03",
+        "e3m1"
+       ]
+      },
+      {
+       "id": "en3-p2",
+       "title": "Le temps qui passe",
+       "emoji": "⏳",
+       "lessons": [
+        "e3g04",
+        "e3g05",
+        "e3g06",
+        "e3g07",
+        "e3v04",
+        "e3v05",
+        "e3v06",
+        "e3v07",
+        "e3m2"
+       ]
+      },
+      {
+       "id": "en3-p3",
+       "title": "Imaginer et argumenter",
+       "emoji": "💭",
+       "lessons": [
+        "e3g08",
+        "e3g09",
+        "e3g10",
+        "e3v08",
+        "e3v09",
+        "e3v10",
+        "e3m3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "en4",
+     "step": 4,
+     "title": "Niveau terminale",
+     "cefr": "B2",
+     "desc": "Nuances, hypothèses, essai argumenté, synthèse de documents.",
+     "files": [],
+     "soon": true
     }
-  ]
+   ]
+  },
+  {
+   "id": "es",
+   "name": "Espagnol",
+   "flag": "🇪🇸",
+   "tts": "es-ES",
+   "role": "LVB",
+   "placement": "content/es/placement.json",
+   "levels": [
+    {
+     "id": "es1",
+     "step": 5,
+     "title": "Rattrapage : las bases",
+     "cefr": "A0 → A2",
+     "desc": "Prononciation, ser/estar/tener, présent, gustar, futur proche, passé composé.",
+     "files": [
+      "content/es/step5-grammar.json",
+      "content/es/step5-missions.json",
+      "content/es/step5-vocab.json"
+     ],
+     "final": "content/es/step5-final.json",
+     "chapters": [
+      {
+       "id": "es1-p1",
+       "title": "Los cimientos",
+       "emoji": "🧱",
+       "lessons": [
+        "sg01",
+        "sg02",
+        "sg03",
+        "sg04",
+        "sv01",
+        "sv02",
+        "sv03",
+        "sv04",
+        "sv05",
+        "sv06",
+        "sv07",
+        "sm1"
+       ]
+      },
+      {
+       "id": "es1-p2",
+       "title": "Mi vida diaria",
+       "emoji": "🔁",
+       "lessons": [
+        "sg05",
+        "sg06",
+        "sg07",
+        "sg08",
+        "sv08",
+        "sv09",
+        "sv10",
+        "sv11",
+        "sv12",
+        "sv13",
+        "sv14",
+        "sm2"
+       ]
+      },
+      {
+       "id": "es1-p3",
+       "title": "Antes y después",
+       "emoji": "📖",
+       "lessons": [
+        "sg09",
+        "sg10",
+        "sg11",
+        "sg12",
+        "sv15",
+        "sv16",
+        "sv17",
+        "sv18",
+        "sv19",
+        "sv20",
+        "sm3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es2",
+     "step": 6,
+     "title": "Niveau seconde",
+     "cefr": "A2+",
+     "desc": "Pronominaux, lo/la/le, indefinido, imperfecto, comparatifs, obligation… et les thèmes de seconde.",
+     "files": [
+      "content/es/step6-grammar.json",
+      "content/es/step6-missions.json",
+      "content/es/step6-vocab.json"
+     ],
+     "final": "content/es/step6-final.json",
+     "chapters": [
+      {
+       "id": "es2-p1",
+       "title": "Mi día y los demás",
+       "emoji": "🪥",
+       "lessons": [
+        "s2g01",
+        "s2g02",
+        "s2g03",
+        "s2v01",
+        "s2v02",
+        "s2v03"
+       ]
+      },
+      {
+       "id": "es2-p2",
+       "title": "Contar el pasado",
+       "emoji": "⏪",
+       "lessons": [
+        "s2g04",
+        "s2g05",
+        "s2g06",
+        "s2v04",
+        "s2v05",
+        "s2v06",
+        "s2m1",
+        "s2m2"
+       ]
+      },
+      {
+       "id": "es2-p3",
+       "title": "Comparar y aconsejar",
+       "emoji": "📊",
+       "lessons": [
+        "s2g07",
+        "s2g08",
+        "s2g09",
+        "s2g10",
+        "s2v07",
+        "s2v08",
+        "s2v09",
+        "s2v10",
+        "s2m3"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es3",
+     "step": 7,
+     "title": "Niveau première",
+     "cefr": "B1",
+     "desc": "Futur, conditionnel, impératif, subjonctif, plus-que-parfait, por/para, relatifs… et les axes de première.",
+     "files": [
+      "content/es/step7-grammar.json",
+      "content/es/step7-missions.json",
+      "content/es/step7-vocab.json"
+     ],
+     "final": "content/es/step7-final.json",
+     "chapters": [
+      {
+       "id": "es3-p1",
+       "title": "Mañana",
+       "emoji": "🔮",
+       "lessons": [
+        "s3g01",
+        "s3g02",
+        "s3g03",
+        "s3v01",
+        "s3v02",
+        "s3v03",
+        "s3m1"
+       ]
+      },
+      {
+       "id": "es3-p2",
+       "title": "El subjuntivo",
+       "emoji": "🙏",
+       "lessons": [
+        "s3g04",
+        "s3g05",
+        "s3g06",
+        "s3g07",
+        "s3v04",
+        "s3v05",
+        "s3v06",
+        "s3v07",
+        "s3m2",
+        "s3m3"
+       ]
+      },
+      {
+       "id": "es3-p3",
+       "title": "Contar y argumentar",
+       "emoji": "🔗",
+       "lessons": [
+        "s3g08",
+        "s3g09",
+        "s3g10",
+        "s3v08",
+        "s3v09",
+        "s3v10"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "es4",
+     "step": 8,
+     "title": "Niveau terminale",
+     "cefr": "B1",
+     "desc": "Subjonctif, concordance des temps, argumentation.",
+     "files": [],
+     "soon": true
+    }
+   ]
+  }
+ ]
 }

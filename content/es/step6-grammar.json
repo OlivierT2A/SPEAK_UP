@@ -1,0 +1,1128 @@
+{
+ "lessons": [
+  {
+   "id": "s2g01",
+   "kind": "grammar",
+   "title": "Les verbes pronominaux",
+   "emoji": "🪥",
+   "min": 7,
+   "explain": [
+    "Les verbes en **-se** (levantarse, ducharse, llamarse) se conjuguent avec un pronom : **me**, **te**, **se**, **nos**, **os**, **se**.",
+    "*Me levanto a las siete. ¿A qué hora te acuestas? Mi hermano se ducha.*",
+    "Avec un infinitif, le pronom se colle à la fin : *Voy a ducharme.* *Tengo que irme.*",
+    "Attention aux verbes en botte : acostarse → me ac**ue**sto, despertarse → me desp**ie**rto, vestirse → me v**i**sto."
+   ],
+   "examples": [
+    [
+     "Me llamo Manon.",
+     "Je m'appelle Manon."
+    ],
+    [
+     "Nos levantamos temprano.",
+     "On se lève tôt."
+    ],
+    [
+     "¿Cómo te llamas?",
+     "Comment tu t'appelles ?"
+    ],
+    [
+     "Voy a acostarme.",
+     "Je vais me coucher."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ levanto a las siete.",
+     "c": [
+      "me",
+      "te",
+      "se"
+     ],
+     "a": 0,
+     "why": "yo → me."
+    },
+    {
+     "t": "mcq",
+     "q": "Mis padres ___ acuestan tarde.",
+     "c": [
+      "nos",
+      "se",
+      "os"
+     ],
+     "a": 1,
+     "why": "ellos → se."
+    },
+    {
+     "t": "input",
+     "q": "¿A qué hora ___ duchas tú?",
+     "a": [
+      "te"
+     ],
+     "why": "tú → te."
+    },
+    {
+     "t": "mcq",
+     "q": "Yo me ___ a las once. (acostarse)",
+     "c": [
+      "acosto",
+      "acuesto"
+     ],
+     "a": 1,
+     "why": "o → ue : acuesto."
+    },
+    {
+     "t": "mcq",
+     "q": "« Je vais me doucher »",
+     "c": [
+      "Voy a ducharme.",
+      "Me voy a duchar me.",
+      "Voy me duchar."
+     ],
+     "a": 0,
+     "why": "Pronom collé à l'infinitif : ducharme."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ despertamos a las seis.",
+     "a": [
+      "nos"
+     ],
+     "why": "nosotros → nos."
+    },
+    {
+     "t": "order",
+     "q": "« Ma sœur s'habille vite. »",
+     "a": "Mi hermana se viste rápido.",
+     "why": "vestirse → se viste."
+    },
+    {
+     "t": "listen",
+     "say": "Normalmente me despierto a las siete y me levanto a las siete y cuarto.",
+     "q": "À quelle heure se lève la personne ?",
+     "c": [
+      "7 h",
+      "7 h 15",
+      "7 h 30"
+     ],
+     "a": 1,
+     "why": "a las siete y cuarto."
+    }
+   ]
+  },
+  {
+   "id": "s2g02",
+   "kind": "grammar",
+   "title": "Les pronoms compléments : lo, la, le",
+   "emoji": "🎯",
+   "min": 8,
+   "explain": [
+    "**COD** (le, la, les) : **lo**, **la**, **los**, **las**. *¿Ves a Juan? Sí, **lo** veo.* *¿Tienes la llave? Sí, **la** tengo.*",
+    "**COI** (lui, leur) : **le**, **les**. *Le escribo a mi abuela.* (J'écris à ma grand-mère.)",
+    "Place : **devant** le verbe conjugué, ou **collé** à l'infinitif / au gérondif / à l'impératif : *Voy a comprarlo.* *¡Cómpralo!*",
+    "Deux pronoms : le COI passe devant, et **le/les + lo/la → se lo / se la** : *Se lo doy.* (Je le lui donne.)"
+   ],
+   "examples": [
+    [
+     "¿El libro? Lo leo esta noche.",
+     "Le livre ? Je le lis ce soir."
+    ],
+    [
+     "Las llaves, las he perdido.",
+     "Les clés, je les ai perdues."
+    ],
+    [
+     "Le digo la verdad.",
+     "Je lui dis la vérité."
+    ],
+    [
+     "¿El regalo? Se lo doy mañana.",
+     "Le cadeau ? Je le lui donne demain."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "¿Ves la película? Sí, ___ veo.",
+     "c": [
+      "lo",
+      "la",
+      "le"
+     ],
+     "a": 1,
+     "why": "la película → la."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Compras los zapatos? Sí, ___ compro.",
+     "c": [
+      "los",
+      "las",
+      "les"
+     ],
+     "a": 0,
+     "why": "los zapatos → los."
+    },
+    {
+     "t": "mcq",
+     "q": "___ escribo un mensaje a mi madre.",
+     "c": [
+      "La",
+      "Le",
+      "Lo"
+     ],
+     "a": 1,
+     "why": "à ma mère = COI → le."
+    },
+    {
+     "t": "mcq",
+     "q": "Voy a ___ mañana. (llamar a ella)",
+     "c": [
+      "llamarla",
+      "la llamar",
+      "llamar la"
+     ],
+     "a": 0,
+     "why": "Pronom collé à l'infinitif."
+    },
+    {
+     "t": "mcq",
+     "q": "El libro, ___ doy a Pablo.",
+     "c": [
+      "le lo",
+      "se lo",
+      "lo le"
+     ],
+     "a": 1,
+     "why": "le + lo → se lo."
+    },
+    {
+     "t": "input",
+     "q": "¿Las fotos? ___ he subido a Instagram.",
+     "a": [
+      "las"
+     ],
+     "why": "las fotos → las."
+    },
+    {
+     "t": "order",
+     "q": "« Je l'aime beaucoup (lui). »",
+     "a": "Lo quiero mucho.",
+     "why": "COD masculin → lo."
+    },
+    {
+     "t": "listen",
+     "say": "¿Las entradas? Las tengo en el móvil.",
+     "q": "Où sont les billets ?",
+     "c": [
+      "sur le portable",
+      "dans le sac",
+      "à la maison"
+     ],
+     "a": 0,
+     "why": "en el móvil."
+    }
+   ]
+  },
+  {
+   "id": "s2g03",
+   "kind": "grammar",
+   "title": "Le passé simple (indefinido) : verbes réguliers",
+   "emoji": "⏪",
+   "min": 9,
+   "explain": [
+    "L'**indefinido** raconte une action **terminée et datée** : ayer, el año pasado, en 2020, la semana pasada. C'est LE temps du récit en espagnol.",
+    "**-ar** (hablar) : habl**é**, habl**aste**, habl**ó**, habl**amos**, habl**asteis**, habl**aron**.",
+    "**-er / -ir** (comer, vivir) : com**í**, com**iste**, com**ió**, com**imos**, com**isteis**, com**ieron**.",
+    "⚠️ L'accent compte : *hablo* (je parle) ≠ *habló* (il a parlé). Orthographe : llegar → lle**gu**é, buscar → bus**qu**é, empezar → empe**c**é."
+   ],
+   "examples": [
+    [
+     "Ayer hablé con mi abuela.",
+     "Hier j'ai parlé avec ma grand-mère."
+    ],
+    [
+     "El verano pasado viajamos a Perú.",
+     "L'été dernier on a voyagé au Pérou."
+    ],
+    [
+     "¿Comiste paella?",
+     "Tu as mangé de la paella ?"
+    ],
+    [
+     "Mis padres vivieron en México.",
+     "Mes parents ont vécu au Mexique."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Ayer yo ___ con Ana. (hablar)",
+     "c": [
+      "hablo",
+      "hablé",
+      "habló"
+     ],
+     "a": 1,
+     "why": "yo → -é."
+    },
+    {
+     "t": "mcq",
+     "q": "El año pasado mi hermano ___ en Londres. (vivir)",
+     "c": [
+      "vivió",
+      "vivo",
+      "vivía"
+     ],
+     "a": 0,
+     "why": "él → -ió."
+    },
+    {
+     "t": "input",
+     "q": "¿Qué ___ tú anoche? (comer)",
+     "a": [
+      "comiste"
+     ],
+     "why": "tú → -iste."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ al tenis el sábado. (jugar)",
+     "a": [
+      "jugamos"
+     ],
+     "why": "nosotros → -amos."
+    },
+    {
+     "t": "mcq",
+     "q": "Ellos ___ la película. (ver)",
+     "c": [
+      "vieron",
+      "veron",
+      "vio"
+     ],
+     "a": 0,
+     "why": "ellos → -ieron (vieron)."
+    },
+    {
+     "t": "mcq",
+     "q": "Yo ___ a las ocho. (llegar)",
+     "c": [
+      "llegé",
+      "llegué"
+     ],
+     "a": 1,
+     "why": "g → gu devant é."
+    },
+    {
+     "t": "order",
+     "q": "« Hier, j'ai acheté un nouveau téléphone. »",
+     "a": "Ayer compré un móvil nuevo.",
+     "why": "comprar → compré."
+    },
+    {
+     "t": "listen",
+     "say": "El sábado pasado salimos con unos amigos y bailamos toda la noche.",
+     "q": "Qu'ont-ils fait ?",
+     "c": [
+      "Ils ont dansé toute la nuit.",
+      "Ils ont révisé.",
+      "Ils sont restés chez eux."
+     ],
+     "a": 0,
+     "why": "bailamos toda la noche."
+    }
+   ]
+  },
+  {
+   "id": "s2g04",
+   "kind": "grammar",
+   "title": "L'indefinido : les irréguliers",
+   "emoji": "🌀",
+   "min": 9,
+   "base": "s2g03",
+   "explain": [
+    "**Ser et ir** ont la même forme : **fui, fuiste, fue, fuimos, fuisteis, fueron**. *Fui a Madrid* (je suis allée) / *Fue increíble* (c'était génial).",
+    "Les irréguliers « forts » (sans accent) : tener → **tuve**, estar → **estuve**, hacer → **hice** (él **hizo**), poder → **pude**, poner → **puse**, venir → **vine**, querer → **quise**, saber → **supe**.",
+    "Terminaisons de ces verbes : -e, -iste, -o, -imos, -isteis, -ieron. *Tuve, tuviste, tuvo…*",
+    "decir → **dije** (ellos **dijeron**), traer → **traje**, dar → **di**, ver → **vi**."
+   ],
+   "examples": [
+    [
+     "El verano pasado fui a Barcelona.",
+     "L'été dernier je suis allée à Barcelone."
+    ],
+    [
+     "Fue un día genial.",
+     "Ce fut une super journée."
+    ],
+    [
+     "Tuve un examen ayer.",
+     "J'ai eu un contrôle hier."
+    ],
+    [
+     "¿Qué hiciste el fin de semana?",
+     "Qu'est-ce que tu as fait ce week-end ?"
+    ],
+    [
+     "No pude venir.",
+     "Je n'ai pas pu venir."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Ayer ___ al cine con mis amigas. (ir)",
+     "c": [
+      "fui",
+      "fue",
+      "iba"
+     ],
+     "a": 0,
+     "why": "ir → fui."
+    },
+    {
+     "t": "mcq",
+     "q": "El concierto ___ increíble. (ser)",
+     "c": [
+      "fui",
+      "fue",
+      "era"
+     ],
+     "a": 1,
+     "why": "ser → fue."
+    },
+    {
+     "t": "input",
+     "q": "¿Qué ___ tú ayer? (hacer)",
+     "a": [
+      "hiciste"
+     ],
+     "why": "hacer → hiciste."
+    },
+    {
+     "t": "input",
+     "q": "Yo ___ un accidente. (tener)",
+     "a": [
+      "tuve"
+     ],
+     "why": "tener → tuve."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi padre ___ la cena. (hacer)",
+     "c": [
+      "hizo",
+      "hació",
+      "hice"
+     ],
+     "a": 0,
+     "why": "él → hizo."
+    },
+    {
+     "t": "mcq",
+     "q": "Ellos me ___ la verdad. (decir)",
+     "c": [
+      "decieron",
+      "dijeron",
+      "dijieron"
+     ],
+     "a": 1,
+     "why": "decir → dijeron."
+    },
+    {
+     "t": "order",
+     "q": "« Nous sommes restés à la maison. »",
+     "a": "Estuvimos en casa.",
+     "why": "estar → estuvimos."
+    },
+    {
+     "t": "mcq",
+     "q": "No ___ venir a tu fiesta, lo siento. (poder)",
+     "c": [
+      "pude",
+      "podí",
+      "puede"
+     ],
+     "a": 0,
+     "why": "poder → pude."
+    }
+   ]
+  },
+  {
+   "id": "s2g05",
+   "kind": "grammar",
+   "title": "L'imparfait (imperfecto)",
+   "emoji": "📻",
+   "min": 8,
+   "explain": [
+    "L'**imperfecto** sert à décrire le passé : **habitudes** (*De niña, jugaba en la calle*), **descriptions** (*Hacía sol*), **circonstances** (*Era tarde*).",
+    "**-ar** : habl**aba**, habl**abas**, habl**aba**, habl**ábamos**, habl**abais**, habl**aban**.",
+    "**-er / -ir** : com**ía**, com**ías**, com**ía**, com**íamos**, com**íais**, com**ían**.",
+    "Seulement 3 irréguliers ! **ser** : era, eras, era, éramos, erais, eran. **ir** : iba, ibas… **ver** : veía, veías…",
+    "Mots-signaux : antes (avant), de pequeño/a (petit·e), cuando era niña, siempre, todos los días."
+   ],
+   "examples": [
+    [
+     "Cuando era pequeña, vivía en el campo.",
+     "Quand j'étais petite, je vivais à la campagne."
+    ],
+    [
+     "Mis abuelos no tenían tele.",
+     "Mes grands-parents n'avaient pas la télé."
+    ],
+    [
+     "Todos los veranos íbamos a la playa.",
+     "Tous les étés on allait à la plage."
+    ],
+    [
+     "Hacía frío y llovía.",
+     "Il faisait froid et il pleuvait."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "De pequeña, ___ mucho. (jugar)",
+     "c": [
+      "jugué",
+      "jugaba",
+      "juego"
+     ],
+     "a": 1,
+     "why": "Habitude passée → imperfecto."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi abuelo ___ en una fábrica. (trabajar)",
+     "c": [
+      "trabajaba",
+      "trabajía",
+      "trabajó ayer"
+     ],
+     "a": 0,
+     "why": "-ar → -aba."
+    },
+    {
+     "t": "input",
+     "q": "Cuando ___ niña, tenía miedo del agua. (ser)",
+     "a": [
+      "era"
+     ],
+     "why": "ser → era."
+    },
+    {
+     "t": "input",
+     "q": "Todos los domingos ___ a ver a mis abuelos. (ir, nosotros)",
+     "a": [
+      "íbamos",
+      "ibamos"
+     ],
+     "why": "ir → íbamos."
+    },
+    {
+     "t": "mcq",
+     "q": "Antes, la gente no ___ móvil. (tener)",
+     "c": [
+      "tenía",
+      "tuvo",
+      "tenían"
+     ],
+     "a": 0,
+     "why": "la gente → 3e pers. singulier : tenía."
+    },
+    {
+     "t": "mcq",
+     "q": "___ sol y hacía calor. (hacer)",
+     "c": [
+      "Hizo",
+      "Hacía"
+     ],
+     "a": 1,
+     "why": "Description → imperfecto."
+    },
+    {
+     "t": "order",
+     "q": "« Avant, je regardais des dessins animés. »",
+     "a": "Antes veía dibujos animados.",
+     "why": "ver → veía."
+    },
+    {
+     "t": "read",
+     "text": "Cuando mi abuela era joven, vivía en un pueblo pequeño de Andalucía. No había internet y las chicas no podían salir solas por la noche. Los domingos, toda la familia comía junta.",
+     "q": "Que faisait la famille le dimanche ?",
+     "c": [
+      "Elle mangeait ensemble.",
+      "Elle allait à la plage.",
+      "Elle regardait la télé."
+     ],
+     "a": 0,
+     "why": "toda la familia comía junta."
+    }
+   ]
+  },
+  {
+   "id": "s2g06",
+   "kind": "grammar",
+   "title": "Indefinido ou imperfecto ?",
+   "emoji": "⚖️",
+   "min": 9,
+   "base": "s2g05",
+   "explain": [
+    "**Imperfecto** = le **décor**, ce qui durait, les habitudes : *Era de noche, llovía…*",
+    "**Indefinido** = les **événements**, les actions ponctuelles qui font avancer l'histoire : *…cuando de repente sonó el teléfono.*",
+    "Comme en français : imparfait (imperfecto) / passé simple ou composé (indefinido). *Estaba en casa cuando me llamó.* (J'étais à la maison quand il m'a appelée.)",
+    "Indices : de repente, un día, ayer, en 2010 → **indefinido** ; siempre, cada día, antes, mientras → **imperfecto**."
+   ],
+   "examples": [
+    [
+     "Estaba durmiendo cuando sonó la alarma.",
+     "Je dormais quand l'alarme a sonné."
+    ],
+    [
+     "Hacía buen tiempo, así que fuimos a la playa.",
+     "Il faisait beau, alors on est allés à la plage."
+    ],
+    [
+     "Mientras cocinaba, llegó mi hermano.",
+     "Pendant que je cuisinais, mon frère est arrivé."
+    ],
+    [
+     "De repente, vi a mi ex.",
+     "Tout à coup, j'ai vu mon ex."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ las diez cuando llegué. (ser)",
+     "c": [
+      "Fueron",
+      "Eran"
+     ],
+     "a": 1,
+     "why": "L'heure (décor) → imperfecto."
+    },
+    {
+     "t": "mcq",
+     "q": "Leía un libro cuando ___ el teléfono. (sonar)",
+     "c": [
+      "sonaba",
+      "sonó"
+     ],
+     "a": 1,
+     "why": "Action ponctuelle → indefinido."
+    },
+    {
+     "t": "mcq",
+     "q": "De niña, siempre ___ la siesta. (dormir)",
+     "c": [
+      "dormí",
+      "dormía"
+     ],
+     "a": 1,
+     "why": "Habitude → imperfecto."
+    },
+    {
+     "t": "mcq",
+     "q": "Un día, ___ a una chica en el metro. (conocer)",
+     "c": [
+      "conocí",
+      "conocía"
+     ],
+     "a": 0,
+     "why": "un día → événement → indefinido."
+    },
+    {
+     "t": "input",
+     "q": "Como ___ frío, me puse el abrigo. (hacer, décor)",
+     "a": [
+      "hacía"
+     ],
+     "why": "Description → hacía."
+    },
+    {
+     "t": "mcq",
+     "q": "Mientras yo ___ , mi madre llamó. (estudiar)",
+     "c": [
+      "estudiaba",
+      "estudié"
+     ],
+     "a": 0,
+     "why": "mientras + action longue → imperfecto."
+    },
+    {
+     "t": "order",
+     "q": "« Il pleuvait quand nous sommes sortis. »",
+     "a": "Llovía cuando salimos.",
+     "why": "décor : llovía / événement : salimos."
+    },
+    {
+     "t": "listen",
+     "say": "Era un día normal, estaba en clase y de repente entró un perro.",
+     "q": "Que s'est-il passé ?",
+     "c": [
+      "Un chien est entré en classe.",
+      "La prof est partie.",
+      "Il y a eu une alarme."
+     ],
+     "a": 0,
+     "why": "de repente entró un perro."
+    }
+   ]
+  },
+  {
+   "id": "s2g07",
+   "kind": "grammar",
+   "title": "Comparer : más que, menos que, tan como",
+   "emoji": "📊",
+   "min": 7,
+   "explain": [
+    "Supériorité : **más + adjectif + que** : *Madrid es más grande que Sevilla.* Infériorité : **menos … que**.",
+    "Égalité : **tan + adjectif + como** (*tan alto como*) ; **tanto/a/os/as + nom + como** (*tantos amigos como tú*).",
+    "Superlatif : **el/la/los/las más … (de)** : *la ciudad más bonita de España*. Très : **-ísimo** : *guapísimo, carísimo*.",
+    "Irréguliers : **mejor** (meilleur), **peor** (pire), **mayor** (plus âgé), **menor** (plus jeune)."
+   ],
+   "examples": [
+    [
+     "Mi hermano es mayor que yo.",
+     "Mon frère est plus âgé que moi."
+    ],
+    [
+     "El tren es más rápido que el autobús.",
+     "Le train est plus rapide que le bus."
+    ],
+    [
+     "Soy tan alta como mi madre.",
+     "Je suis aussi grande que ma mère."
+    ],
+    [
+     "Es la mejor película del año.",
+     "C'est le meilleur film de l'année."
+    ],
+    [
+     "¡Es carísimo!",
+     "C'est super cher !"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "El español es ___ fácil que el chino.",
+     "c": [
+      "más",
+      "tan",
+      "mucho"
+     ],
+     "a": 0,
+     "why": "más … que."
+    },
+    {
+     "t": "mcq",
+     "q": "Soy tan simpática ___ mi hermana.",
+     "c": [
+      "que",
+      "como",
+      "de"
+     ],
+     "a": 1,
+     "why": "tan … como."
+    },
+    {
+     "t": "mcq",
+     "q": "Esta pizza es la ___ del barrio.",
+     "c": [
+      "más buena",
+      "mejor"
+     ],
+     "a": 1,
+     "why": "bueno → mejor."
+    },
+    {
+     "t": "input",
+     "q": "Mi hermana tiene 12 años, yo 17 : soy ___ que ella.",
+     "a": [
+      "mayor"
+     ],
+     "why": "mayor = plus âgé."
+    },
+    {
+     "t": "mcq",
+     "q": "No tengo ___ dinero como tú.",
+     "c": [
+      "tan",
+      "tanto"
+     ],
+     "a": 1,
+     "why": "tanto + nom."
+    },
+    {
+     "t": "input",
+     "q": "caro → « super cher » : car___",
+     "a": [
+      "ísimo",
+      "isimo"
+     ],
+     "why": "-ísimo = très."
+    },
+    {
+     "t": "order",
+     "q": "« Londres est plus chère que Madrid. »",
+     "a": "Londres es más cara que Madrid.",
+     "why": "más + cara + que."
+    },
+    {
+     "t": "mcq",
+     "q": "Es ___ ciudad más bonita de España.",
+     "c": [
+      "la",
+      "el",
+      "lo"
+     ],
+     "a": 0,
+     "why": "la ciudad → la."
+    }
+   ]
+  },
+  {
+   "id": "s2g08",
+   "kind": "grammar",
+   "title": "Obligation et conseil : hay que, tener que, deber",
+   "emoji": "📋",
+   "min": 7,
+   "explain": [
+    "**tener que + infinitif** = devoir (obligation personnelle) : *Tengo que estudiar.*",
+    "**hay que + infinitif** = il faut (général, impersonnel) : *Hay que reciclar.*",
+    "**deber + infinitif** = devoir (obligation morale, conseil) : *Debes dormir más.* Plus doux : **deberías** (tu devrais).",
+    "**se puede / no se puede** = on peut / on ne peut pas : *No se puede fumar aquí.* **Está prohibido** = c'est interdit."
+   ],
+   "examples": [
+    [
+     "Hay que proteger el planeta.",
+     "Il faut protéger la planète."
+    ],
+    [
+     "Tienes que venir conmigo.",
+     "Tu dois venir avec moi."
+    ],
+    [
+     "Deberías hablar con ella.",
+     "Tu devrais lui parler."
+    ],
+    [
+     "Aquí no se puede usar el móvil.",
+     "Ici on ne peut pas utiliser son portable."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ reciclar el plástico. (il faut)",
+     "c": [
+      "Hay que",
+      "Tengo",
+      "Debe que"
+     ],
+     "a": 0,
+     "why": "Il faut (général) → hay que."
+    },
+    {
+     "t": "mcq",
+     "q": "Mañana ___ que levantarme temprano.",
+     "c": [
+      "hay",
+      "tengo",
+      "debo"
+     ],
+     "a": 1,
+     "why": "tener que → tengo que."
+    },
+    {
+     "t": "mcq",
+     "q": "Estás cansada, ___ descansar.",
+     "c": [
+      "deberías",
+      "hay",
+      "tienes"
+     ],
+     "a": 0,
+     "why": "Conseil → deberías."
+    },
+    {
+     "t": "input",
+     "q": "En la biblioteca no se ___ hablar alto.",
+     "a": [
+      "puede"
+     ],
+     "why": "no se puede = on ne peut pas."
+    },
+    {
+     "t": "mcq",
+     "q": "« Il faut respecter les autres »",
+     "c": [
+      "Hay que respetar a los demás.",
+      "Tiene que respetar los demás.",
+      "Es que respetar a los demás."
+     ],
+     "a": 0,
+     "why": "hay que + infinitif (respetar a + personnes)."
+    },
+    {
+     "t": "order",
+     "q": "« Tu dois faire tes devoirs. »",
+     "a": "Tienes que hacer los deberes.",
+     "why": "tener que + hacer."
+    },
+    {
+     "t": "listen",
+     "say": "Para estar en forma, hay que comer bien y dormir ocho horas.",
+     "q": "Que faut-il faire pour être en forme ?",
+     "c": [
+      "bien manger et dormir 8 h",
+      "faire du sport tous les jours",
+      "boire du café"
+     ],
+     "a": 0,
+     "why": "comer bien y dormir ocho horas."
+    },
+    {
+     "t": "mcq",
+     "q": "« Tu ne devrais pas sortir si tard »",
+     "c": [
+      "No deberías salir tan tarde.",
+      "No hay que sales tan tarde."
+     ],
+     "a": 0,
+     "why": "deberías + infinitif."
+    }
+   ]
+  },
+  {
+   "id": "s2g09",
+   "kind": "grammar",
+   "title": "Possessifs et démonstratifs",
+   "emoji": "👉",
+   "min": 7,
+   "explain": [
+    "**Possessifs** devant le nom : **mi(s)**, **tu(s)**, **su(s)** (son, sa, leur, votre), **nuestro/a(s)**, **vuestro/a(s)**. *mi casa, mis amigos, nuestra profesora*.",
+    "Après le nom ou seuls : **mío/a**, **tuyo/a**, **suyo/a**… *Es mío.* (C'est à moi.) *un amigo mío* (un ami à moi).",
+    "**Démonstratifs** selon la distance : **este/esta/estos/estas** (ici, près de moi), **ese/esa…** (là, près de toi), **aquel/aquella…** (là-bas, loin).",
+    "Neutre : **esto, eso, aquello** (ceci, cela) : *¿Qué es esto?*"
+   ],
+   "examples": [
+    [
+     "Mis padres son de Lyon.",
+     "Mes parents sont de Lyon."
+    ],
+    [
+     "¿Es tuyo este móvil? Sí, es mío.",
+     "C'est à toi ce portable ? Oui, c'est à moi."
+    ],
+    [
+     "Esta chaqueta es nueva.",
+     "Cette veste est neuve."
+    ],
+    [
+     "Aquella casa es de mi tía.",
+     "Cette maison là-bas est à ma tante."
+    ],
+    [
+     "¿Qué es eso?",
+     "C'est quoi, ça ?"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ amigos son simpáticos. (mes)",
+     "c": [
+      "Mi",
+      "Mis",
+      "Míos"
+     ],
+     "a": 1,
+     "why": "Pluriel → mis."
+    },
+    {
+     "t": "mcq",
+     "q": "___ profesora es muy buena. (notre)",
+     "c": [
+      "Nuestro",
+      "Nuestra"
+     ],
+     "a": 1,
+     "why": "profesora → féminin."
+    },
+    {
+     "t": "mcq",
+     "q": "¿De quién es el libro? Es ___ . (à moi)",
+     "c": [
+      "mi",
+      "mío"
+     ],
+     "a": 1,
+     "why": "Seul → mío."
+    },
+    {
+     "t": "mcq",
+     "q": "___ zapatos son muy cómodos. (ces chaussures-ci)",
+     "c": [
+      "Estos",
+      "Estas",
+      "Este"
+     ],
+     "a": 0,
+     "why": "zapatos (masc. pl.) près de moi → estos."
+    },
+    {
+     "t": "input",
+     "q": "Marta y ___ hermano (son frère) viven en Madrid.",
+     "a": [
+      "su"
+     ],
+     "why": "son → su."
+    },
+    {
+     "t": "mcq",
+     "q": "___ montaña (là-bas, loin) es muy alta.",
+     "c": [
+      "Esta",
+      "Aquella",
+      "Aquel"
+     ],
+     "a": 1,
+     "why": "Loin + féminin → aquella."
+    },
+    {
+     "t": "order",
+     "q": "« Ce téléphone est le tien ? »",
+     "a": "¿Este móvil es tuyo?",
+     "why": "este + móvil ; tuyo."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Qué es ___ ? (ça, chose inconnue)",
+     "c": [
+      "esto",
+      "este",
+      "esta"
+     ],
+     "a": 0,
+     "why": "Neutre → esto."
+    }
+   ]
+  },
+  {
+   "id": "s2g10",
+   "kind": "grammar",
+   "title": "Muy ou mucho ? Por ou para ? (les bases)",
+   "emoji": "🔀",
+   "min": 8,
+   "explain": [
+    "**muy** + adjectif ou adverbe : *muy guapo, muy bien*. **mucho** + nom (s'accorde) ou après un verbe : *mucha gente, muchos amigos, me gusta mucho*.",
+    "**para** = but, destination, destinataire, échéance : *para aprender*, *salgo para Madrid*, *un regalo para ti*, *para el lunes*.",
+    "**por** = cause, lieu de passage, moyen, échange, moment vague : *gracias por todo*, *por la calle*, *por teléfono*, *por la mañana*.",
+    "Astuce : **para** regarde vers l'objectif → ; **por** explique la cause ←."
+   ],
+   "examples": [
+    [
+     "Estoy muy cansada.",
+     "Je suis très fatiguée."
+    ],
+    [
+     "Tengo muchos deberes.",
+     "J'ai beaucoup de devoirs."
+    ],
+    [
+     "Estudio para aprobar.",
+     "J'étudie pour réussir."
+    ],
+    [
+     "Gracias por tu ayuda.",
+     "Merci pour ton aide."
+    ],
+    [
+     "Hablamos por teléfono.",
+     "On a parlé au téléphone."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Este libro es ___ interesante.",
+     "c": [
+      "muy",
+      "mucho"
+     ],
+     "a": 0,
+     "why": "Adjectif → muy."
+    },
+    {
+     "t": "mcq",
+     "q": "Hay ___ gente en la calle.",
+     "c": [
+      "muy",
+      "mucha",
+      "mucho"
+     ],
+     "a": 1,
+     "why": "gente (fém.) → mucha."
+    },
+    {
+     "t": "mcq",
+     "q": "Me gusta ___ el chocolate.",
+     "c": [
+      "muy",
+      "mucho"
+     ],
+     "a": 1,
+     "why": "Après un verbe → mucho."
+    },
+    {
+     "t": "mcq",
+     "q": "Este regalo es ___ ti.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 1,
+     "why": "Destinataire → para."
+    },
+    {
+     "t": "mcq",
+     "q": "Gracias ___ todo.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 0,
+     "why": "Cause → por."
+    },
+    {
+     "t": "mcq",
+     "q": "Ahorro dinero ___ viajar.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 1,
+     "why": "But → para."
+    },
+    {
+     "t": "input",
+     "q": "Hablo con mi padre ___ teléfono.",
+     "a": [
+      "por"
+     ],
+     "why": "Moyen → por."
+    },
+    {
+     "t": "order",
+     "q": "« Il faut le faire pour lundi. »",
+     "a": "Hay que hacerlo para el lunes.",
+     "why": "Échéance → para."
+    }
+   ]
+  }
+ ]
+}

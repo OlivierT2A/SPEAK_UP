@@ -1,0 +1,234 @@
+{
+ "title": "Test final – Étape 3",
+ "intro": "20 questions sur toute l'étape. Il faut 70 % pour valider l'étape — et tu peux le repasser autant que tu veux.",
+ "pass": 0.7,
+ "questions": [
+  {
+   "t": "mcq",
+   "ref": "e3g01",
+   "q": "The new bridge ___ last year.",
+   "c": [
+    "built",
+    "was built",
+    "has built"
+   ],
+   "a": 1,
+   "why": "Passif prétérit."
+  },
+  {
+   "t": "input",
+   "ref": "e3g01",
+   "q": "These phones are ___ (make) in Korea.",
+   "a": [
+    "made"
+   ],
+   "why": "are + made."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g02",
+   "q": "\"I'm tired.\" → He said he ___ tired.",
+   "c": [
+    "is",
+    "was"
+   ],
+   "a": 1,
+   "why": "présent → prétérit."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g02",
+   "q": "She asked me where ___ .",
+   "c": [
+    "did I live",
+    "I lived"
+   ],
+   "a": 1,
+   "why": "Ordre sujet-verbe."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g03",
+   "q": "I'm looking forward ___ you.",
+   "c": [
+    "to see",
+    "to seeing"
+   ],
+   "a": 1,
+   "why": "look forward to + -ing."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g03",
+   "q": "We've run ___ of milk.",
+   "c": [
+    "out",
+    "off",
+    "up"
+   ],
+   "a": 0,
+   "why": "run out of."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g04",
+   "q": "How long have you ___ learning English?",
+   "c": [
+    "been",
+    "be",
+    "being"
+   ],
+   "a": 0,
+   "why": "have been + -ing."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g05",
+   "q": "When I arrived, they ___ .",
+   "c": [
+    "had left",
+    "have left"
+   ],
+   "a": 0,
+   "why": "Antériorité → pluperfect."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g06",
+   "q": "If I ___ you, I would apologize.",
+   "c": [
+    "am",
+    "were",
+    "will be"
+   ],
+   "a": 1,
+   "why": "If I were you…"
+  },
+  {
+   "t": "input",
+   "ref": "e3g06",
+   "q": "If she had time, she ___ help us. (conditionnel)",
+   "a": [
+    "would"
+   ],
+   "why": "would + verbe."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g07",
+   "q": "I failed. I ___ revised more.",
+   "c": [
+    "should have",
+    "must have",
+    "can have"
+   ],
+   "a": 0,
+   "why": "Regret → should have."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g07",
+   "q": "He isn't here. He ___ missed the train. (sûrement)",
+   "c": [
+    "must have",
+    "should have"
+   ],
+   "a": 0,
+   "why": "Déduction → must have."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g08",
+   "q": "I wish I ___ speak Chinese.",
+   "c": [
+    "can",
+    "could"
+   ],
+   "a": 1,
+   "why": "wish + could."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g09",
+   "q": "___ the rain, we went out.",
+   "c": [
+    "Although",
+    "Despite"
+   ],
+   "a": 1,
+   "why": "Despite + nom."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g10",
+   "q": "My parents let me ___ out.",
+   "c": [
+    "go",
+    "to go"
+   ],
+   "a": 0,
+   "why": "let + verbe sans to."
+  },
+  {
+   "t": "mcq",
+   "ref": "e3g10",
+   "q": "I had my hair ___ .",
+   "c": [
+    "cut",
+    "to cut",
+    "cutting"
+   ],
+   "a": 0,
+   "why": "have something done."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« la vie privée »",
+   "c": [
+    "privacy",
+    "private",
+    "intimity"
+   ],
+   "a": 0,
+   "why": "privacy."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "*Nevertheless* =",
+   "c": [
+    "néanmoins",
+    "de plus",
+    "jamais"
+   ],
+   "a": 0,
+   "why": "nevertheless = néanmoins."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« un préjugé »",
+   "c": [
+    "a prejudice",
+    "a prejudgement",
+    "a preview"
+   ],
+   "a": 0,
+   "why": "prejudice."
+  },
+  {
+   "t": "listen",
+   "ref": "vocab",
+   "say": "The film is based on a true story.",
+   "q": "Le film…",
+   "c": [
+    "est inspiré d'une histoire vraie",
+    "est un dessin animé",
+    "n'est pas encore sorti"
+   ],
+   "a": 0,
+   "why": "based on a true story."
+  }
+ ]
+}

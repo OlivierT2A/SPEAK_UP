@@ -1,0 +1,1117 @@
+{
+ "lessons": [
+  {
+   "id": "s3g01",
+   "kind": "grammar",
+   "title": "Le futur (futuro simple)",
+   "emoji": "🔮",
+   "min": 8,
+   "explain": [
+    "Le **futur** se forme sur l'**infinitif entier** + terminaisons communes à tous les verbes : **-é, -ás, -á, -emos, -éis, -án**. *hablaré, comerás, vivirá*.",
+    "Irréguliers (radical modifié, mêmes terminaisons) : tener → **tendr**é, poner → **pondr**é, salir → **saldr**é, venir → **vendr**é, poder → **podr**é, saber → **sabr**é, hacer → **har**é, decir → **dir**é, querer → **querr**é, haber → **habr**á.",
+    "On l'utilise pour les prédictions et les projets plus lointains : *En 2050, los coches serán eléctricos.*",
+    "Il exprime aussi une supposition : *¿Dónde está Ana? — Estará en casa.* (Elle doit être chez elle.)"
+   ],
+   "examples": [
+    [
+     "El año que viene estudiaré en Madrid.",
+     "L'année prochaine j'étudierai à Madrid."
+    ],
+    [
+     "Mañana hará sol.",
+     "Demain il fera beau."
+    ],
+    [
+     "¿Vendrás a mi fiesta?",
+     "Tu viendras à ma fête ?"
+    ],
+    [
+     "Tendremos que esperar.",
+     "Il faudra attendre."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "El año que viene yo ___ en España. (vivir)",
+     "c": [
+      "viviré",
+      "vivo",
+      "vivía"
+     ],
+     "a": 0,
+     "why": "infinitif + é."
+    },
+    {
+     "t": "mcq",
+     "q": "Mañana ___ calor. (hacer)",
+     "c": [
+      "hacerá",
+      "hará",
+      "hace"
+     ],
+     "a": 1,
+     "why": "hacer → har-."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ a las ocho. (salir)",
+     "a": [
+      "saldremos"
+     ],
+     "why": "salir → saldr- + emos."
+    },
+    {
+     "t": "input",
+     "q": "¿___ tú venir el sábado? (poder)",
+     "a": [
+      "podrás"
+     ],
+     "why": "poder → podr- + ás."
+    },
+    {
+     "t": "mcq",
+     "q": "Mis padres ___ un coche nuevo. (tener)",
+     "c": [
+      "tenerán",
+      "tendrán",
+      "tienen"
+     ],
+     "a": 1,
+     "why": "tener → tendr- + án."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Qué hora es? No sé, ___ las diez. (supposition)",
+     "c": [
+      "serán",
+      "son"
+     ],
+     "a": 0,
+     "why": "Futur de supposition."
+    },
+    {
+     "t": "order",
+     "q": "« Je te dirai la vérité. »",
+     "a": "Te diré la verdad.",
+     "why": "decir → diré."
+    },
+    {
+     "t": "listen",
+     "say": "En el futuro, los robots harán muchos trabajos.",
+     "q": "Que feront les robots ?",
+     "c": [
+      "beaucoup de travaux",
+      "la cuisine seulement",
+      "rien"
+     ],
+     "a": 0,
+     "why": "harán muchos trabajos."
+    }
+   ]
+  },
+  {
+   "id": "s3g02",
+   "kind": "grammar",
+   "title": "Le conditionnel",
+   "emoji": "💭",
+   "min": 7,
+   "base": "s3g01",
+   "explain": [
+    "Le **conditionnel** = infinitif + **-ía, -ías, -ía, -íamos, -íais, -ían**. *hablaría, comería, viviría*.",
+    "Mêmes irréguliers que le futur : **tendría**, **haría**, **diría**, **podría**, **saldría**, **vendría**, **querría**, **sabría**, **pondría**.",
+    "Usages : la **politesse** (*¿Podrías ayudarme?*), le **souhait** (*Me gustaría viajar*), le **conseil** (*Deberías descansar*), l'**hypothèse** (*Yo, en tu lugar, hablaría con ella*).",
+    "*Me gustaría* = j'aimerais : la formule à connaître par cœur !"
+   ],
+   "examples": [
+    [
+     "Me gustaría ser médica.",
+     "J'aimerais être médecin."
+    ],
+    [
+     "¿Podrías cerrar la ventana?",
+     "Tu pourrais fermer la fenêtre ?"
+    ],
+    [
+     "Yo, en tu lugar, no diría nada.",
+     "À ta place, je ne dirais rien."
+    ],
+    [
+     "Deberías dormir más.",
+     "Tu devrais dormir plus."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Me ___ viajar a Cuba.",
+     "c": [
+      "gustaría",
+      "gustará",
+      "gusta ría"
+     ],
+     "a": 0,
+     "why": "me gustaría = j'aimerais."
+    },
+    {
+     "t": "mcq",
+     "q": "¿___ ayudarme, por favor? (poder, tú)",
+     "c": [
+      "Podrías",
+      "Puedrías",
+      "Poderías"
+     ],
+     "a": 0,
+     "why": "poder → podr- + ías."
+    },
+    {
+     "t": "input",
+     "q": "Yo, en tu lugar, ___ con ella. (hablar)",
+     "a": [
+      "hablaría"
+     ],
+     "why": "hablar + ía."
+    },
+    {
+     "t": "mcq",
+     "q": "Con más dinero, ___ una casa grande. (tener, nosotros)",
+     "c": [
+      "tendríamos",
+      "teneríamos"
+     ],
+     "a": 0,
+     "why": "tener → tendr- + íamos."
+    },
+    {
+     "t": "mcq",
+     "q": "« Tu devrais faire du sport »",
+     "c": [
+      "Deberías hacer deporte.",
+      "Debes que hacer deporte.",
+      "Harías deporte."
+     ],
+     "a": 0,
+     "why": "Conseil → deberías."
+    },
+    {
+     "t": "input",
+     "q": "¿Qué ___ tú en mi lugar? (hacer)",
+     "a": [
+      "harías"
+     ],
+     "why": "hacer → har- + ías."
+    },
+    {
+     "t": "order",
+     "q": "« J'aimerais vivre à Barcelone. »",
+     "a": "Me gustaría vivir en Barcelona.",
+     "why": "Me gustaría + infinitif."
+    },
+    {
+     "t": "listen",
+     "say": "Si pudiera, viviría cerca del mar.",
+     "q": "Où la personne aimerait-elle vivre ?",
+     "c": [
+      "près de la mer",
+      "à la montagne",
+      "en ville"
+     ],
+     "a": 0,
+     "why": "viviría cerca del mar."
+    }
+   ]
+  },
+  {
+   "id": "s3g03",
+   "kind": "grammar",
+   "title": "L'impératif affirmatif",
+   "emoji": "📣",
+   "min": 8,
+   "explain": [
+    "**tú** : comme la 3e personne du présent : *habla, come, escribe*. Irréguliers courts : **ven** (venir), **haz** (hacer), **pon** (poner), **sal** (salir), **di** (decir), **ve** (ir), **ten** (tener), **sé** (ser).",
+    "**vosotros** : infinitif avec **-d** au lieu de -r : *hablad, comed, escribid*.",
+    "**usted / ustedes** (politesse) : formes du subjonctif : *hable, coma* ; *hablen, coman*.",
+    "Les pronoms se collent à la fin (avec accent si besoin) : *¡Dímelo!* *¡Levántate!* *¡Siéntense!*"
+   ],
+   "examples": [
+    [
+     "¡Ven aquí!",
+     "Viens ici !"
+    ],
+    [
+     "Haz los deberes.",
+     "Fais tes devoirs."
+    ],
+    [
+     "¡Levántate, es tarde!",
+     "Lève-toi, il est tard !"
+    ],
+    [
+     "Escuchad, por favor.",
+     "Écoutez, s'il vous plaît (vous tous)."
+    ],
+    [
+     "Pase, señora.",
+     "Entrez, madame."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "¡___ la puerta! (cerrar, tú)",
+     "c": [
+      "Cierra",
+      "Cerra",
+      "Cierras"
+     ],
+     "a": 0,
+     "why": "tú → 3e pers. du présent : cierra."
+    },
+    {
+     "t": "mcq",
+     "q": "¡___ aquí, rápido! (venir, tú)",
+     "c": [
+      "Viene",
+      "Ven",
+      "Vienes"
+     ],
+     "a": 1,
+     "why": "venir → ven."
+    },
+    {
+     "t": "input",
+     "q": "___ tus deberes. (hacer, tú)",
+     "a": [
+      "haz"
+     ],
+     "why": "hacer → haz."
+    },
+    {
+     "t": "mcq",
+     "q": "¡Chicos, ___ ! (escuchar, vosotros)",
+     "c": [
+      "escuchad",
+      "escuchar",
+      "escucháis"
+     ],
+     "a": 0,
+     "why": "vosotros → -d."
+    },
+    {
+     "t": "mcq",
+     "q": "¡___ , es tarde! (levantarse, tú)",
+     "c": [
+      "Levántate",
+      "Te levanta",
+      "Levanta te"
+     ],
+     "a": 0,
+     "why": "Pronom collé + accent."
+    },
+    {
+     "t": "mcq",
+     "q": "Señor, ___ por aquí, por favor. (pasar, usted)",
+     "c": [
+      "pasa",
+      "pase",
+      "pasad"
+     ],
+     "a": 1,
+     "why": "usted → subjonctif : pase."
+    },
+    {
+     "t": "input",
+     "q": "___ la verdad. (decir, tú)",
+     "a": [
+      "di"
+     ],
+     "why": "decir → di."
+    },
+    {
+     "t": "order",
+     "q": "« Mets ton manteau ! »",
+     "a": "¡Ponte el abrigo!",
+     "why": "poner → pon + te."
+    }
+   ]
+  },
+  {
+   "id": "s3g04",
+   "kind": "grammar",
+   "title": "Le subjonctif présent : former",
+   "emoji": "🔤",
+   "min": 9,
+   "explain": [
+    "On part du **yo du présent**, on enlève -o, et on **inverse la voyelle** : -ar → **e**, -er/-ir → **a**. hablo → **hable**, como → **coma**, vivo → **viva**.",
+    "Terminaisons : -ar : hable, hables, hable, hablemos, habléis, hablen. -er/-ir : coma, comas, coma, comamos, comáis, coman.",
+    "Le « truc du yo » donne les irréguliers : tengo → **tenga**, hago → **haga**, digo → **diga**, salgo → **salga**, pongo → **ponga**, vengo → **venga**.",
+    "Totalement irréguliers : **ser** → sea, **ir** → vaya, **estar** → esté, **saber** → sepa, **haber** → haya, **dar** → dé."
+   ],
+   "examples": [
+    [
+     "hablar → que hable",
+     "que je parle"
+    ],
+    [
+     "tener → que tenga",
+     "que j'aie"
+    ],
+    [
+     "ir → que vaya",
+     "que j'aille"
+    ],
+    [
+     "ser → que sea",
+     "que je sois"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Subjonctif de hablar (yo) :",
+     "c": [
+      "hable",
+      "habla",
+      "hablo"
+     ],
+     "a": 0,
+     "why": "-ar → e."
+    },
+    {
+     "t": "mcq",
+     "q": "Subjonctif de comer (tú) :",
+     "c": [
+      "comes",
+      "comas",
+      "comías"
+     ],
+     "a": 1,
+     "why": "-er → a : comas."
+    },
+    {
+     "t": "input",
+     "q": "tener → que yo ___",
+     "a": [
+      "tenga"
+     ],
+     "why": "tengo → tenga."
+    },
+    {
+     "t": "input",
+     "q": "hacer → que él ___",
+     "a": [
+      "haga"
+     ],
+     "why": "hago → haga."
+    },
+    {
+     "t": "mcq",
+     "q": "ir → que nosotros ___",
+     "c": [
+      "vamos",
+      "vayamos",
+      "iremos"
+     ],
+     "a": 1,
+     "why": "ir → vaya → vayamos."
+    },
+    {
+     "t": "mcq",
+     "q": "ser → que ellos ___",
+     "c": [
+      "son",
+      "sean",
+      "seran"
+     ],
+     "a": 1,
+     "why": "ser → sea → sean."
+    },
+    {
+     "t": "input",
+     "q": "estar → que tú ___",
+     "a": [
+      "estés"
+     ],
+     "why": "estar → esté → estés."
+    },
+    {
+     "t": "mcq",
+     "q": "vivir → que vosotros ___",
+     "c": [
+      "viváis",
+      "vivéis"
+     ],
+     "a": 0,
+     "why": "-ir → a : viváis."
+    }
+   ]
+  },
+  {
+   "id": "s3g05",
+   "kind": "grammar",
+   "title": "Le subjonctif : volonté, souhait, émotion",
+   "emoji": "🙏",
+   "min": 8,
+   "base": "s3g04",
+   "explain": [
+    "Quand une personne veut, souhaite ou ressent quelque chose **à propos d'une autre**, on met le **subjonctif** après **que** : *Quiero que **vengas**.* (Je veux que tu viennes.)",
+    "Volonté : querer que, pedir que, preferir que. Souhait : **espero que**, **ojalá** (pourvu que). Émotion : me alegra que, me molesta que, me da miedo que.",
+    "Si c'est le même sujet, on garde l'infinitif : *Quiero venir* (je veux venir) / *Quiero que vengas* (je veux que tu viennes).",
+    "**¡Ojalá!** + subjonctif = pourvu que, j'espère que : *¡Ojalá haga sol mañana!*"
+   ],
+   "examples": [
+    [
+     "Mis padres quieren que estudie más.",
+     "Mes parents veulent que j'étudie plus."
+    ],
+    [
+     "Espero que te guste.",
+     "J'espère que ça te plaira."
+    ],
+    [
+     "¡Ojalá aprobemos!",
+     "Pourvu qu'on réussisse !"
+    ],
+    [
+     "Me molesta que llegues tarde.",
+     "Ça m'énerve que tu arrives en retard."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Quiero que tú ___ a mi fiesta.",
+     "c": [
+      "vienes",
+      "vengas",
+      "venir"
+     ],
+     "a": 1,
+     "why": "Sujets différents → subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "Quiero ___ a la fiesta. (moi-même)",
+     "c": [
+      "ir",
+      "vaya"
+     ],
+     "a": 0,
+     "why": "Même sujet → infinitif."
+    },
+    {
+     "t": "mcq",
+     "q": "Espero que ___ buen tiempo.",
+     "c": [
+      "hace",
+      "haga",
+      "hará"
+     ],
+     "a": 1,
+     "why": "espero que + subjonctif."
+    },
+    {
+     "t": "input",
+     "q": "¡Ojalá ___ (tener, yo) suerte en el examen!",
+     "a": [
+      "tenga"
+     ],
+     "why": "ojalá + subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi madre me pide que ___ mi habitación.",
+     "c": [
+      "ordeno",
+      "ordene"
+     ],
+     "a": 1,
+     "why": "pedir que + subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "Me alegra que ___ aquí.",
+     "c": [
+      "estás",
+      "estés"
+     ],
+     "a": 1,
+     "why": "Émotion → subjonctif."
+    },
+    {
+     "t": "order",
+     "q": "« Je veux que tu me dises la vérité. »",
+     "a": "Quiero que me digas la verdad.",
+     "why": "decir → digas."
+    },
+    {
+     "t": "listen",
+     "say": "Mis padres quieren que estudie medicina, pero yo prefiero el arte.",
+     "q": "Que veulent les parents ?",
+     "c": [
+      "qu'elle étudie la médecine",
+      "qu'elle fasse de l'art",
+      "qu'elle travaille"
+     ],
+     "a": 0,
+     "why": "quieren que estudie medicina."
+    }
+   ]
+  },
+  {
+   "id": "s3g06",
+   "kind": "grammar",
+   "title": "Le subjonctif : but, temps, opinion négative",
+   "emoji": "🧭",
+   "min": 8,
+   "base": "s3g04",
+   "explain": [
+    "**para que** + subjonctif (but avec un autre sujet) : *Te lo explico para que lo **entiendas**.*",
+    "**cuando** + subjonctif pour le **futur** : *Cuando **sea** mayor, viajaré.* (Quand je serai grande…) Mais au présent d'habitude : *Cuando llueve, me quedo en casa.*",
+    "**No creo que / no pienso que** + subjonctif : *No creo que **sea** verdad.* Mais *Creo que **es** verdad* (indicatif).",
+    "**Es importante / necesario / normal que** + subjonctif : *Es importante que **recicles**.*"
+   ],
+   "examples": [
+    [
+     "Habla más fuerte para que te oigamos.",
+     "Parle plus fort pour qu'on t'entende."
+    ],
+    [
+     "Cuando tenga 18 años, me iré de casa.",
+     "Quand j'aurai 18 ans, je partirai de chez moi."
+    ],
+    [
+     "No creo que venga.",
+     "Je ne crois pas qu'il vienne."
+    ],
+    [
+     "Es necesario que protejamos el planeta.",
+     "Il est nécessaire que nous protégions la planète."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Cuando ___ mayor, seré periodista.",
+     "c": [
+      "soy",
+      "sea",
+      "seré"
+     ],
+     "a": 1,
+     "why": "cuando + futur → subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "Te lo digo para que lo ___ .",
+     "c": [
+      "sabes",
+      "sepas"
+     ],
+     "a": 1,
+     "why": "para que + subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "Creo que ___ razón.",
+     "c": [
+      "tienes",
+      "tengas"
+     ],
+     "a": 0,
+     "why": "creo que + indicatif."
+    },
+    {
+     "t": "mcq",
+     "q": "No creo que ___ razón.",
+     "c": [
+      "tienes",
+      "tengas"
+     ],
+     "a": 1,
+     "why": "no creo que + subjonctif."
+    },
+    {
+     "t": "input",
+     "q": "Es importante que ___ (dormir, tú) ocho horas.",
+     "a": [
+      "duermas"
+     ],
+     "why": "es importante que + subjonctif (o → ue)."
+    },
+    {
+     "t": "mcq",
+     "q": "Cuando ___ , me quedo en casa. (habitude)",
+     "c": [
+      "llueve",
+      "llueva"
+     ],
+     "a": 0,
+     "why": "Habitude → indicatif."
+    },
+    {
+     "t": "order",
+     "q": "« Quand j'aurai mon bac, je voyagerai. »",
+     "a": "Cuando tenga el bachillerato, viajaré.",
+     "why": "cuando + subjonctif, futur."
+    },
+    {
+     "t": "mcq",
+     "q": "No pienso que las redes ___ peligrosas.",
+     "c": [
+      "son",
+      "sean"
+     ],
+     "a": 1,
+     "why": "no pienso que + subjonctif."
+    }
+   ]
+  },
+  {
+   "id": "s3g07",
+   "kind": "grammar",
+   "title": "L'impératif négatif et les interdictions",
+   "emoji": "🚫",
+   "min": 7,
+   "base": "s3g04",
+   "explain": [
+    "L'impératif **négatif** utilise le **subjonctif** : *No hables.* *No comas.* *No vayas.*",
+    "tú : **no + subjonctif** (*no hables*), vosotros : *no habléis*, usted : *no hable*.",
+    "Les pronoms se placent **devant** le verbe : *¡No te levantes!* *¡No me lo digas!* (≠ *¡Dímelo!*)",
+    "Pour des consignes générales : **no + infinitif** sur les panneaux : *No fumar.* *No tocar.*"
+   ],
+   "examples": [
+    [
+     "No llegues tarde.",
+     "N'arrive pas en retard."
+    ],
+    [
+     "¡No te preocupes!",
+     "Ne t'inquiète pas !"
+    ],
+    [
+     "No me lo digas.",
+     "Ne me le dis pas."
+    ],
+    [
+     "No hagáis ruido.",
+     "Ne faites pas de bruit (vous tous)."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "¡No ___ ! (gritar, tú)",
+     "c": [
+      "grita",
+      "grites",
+      "gritas"
+     ],
+     "a": 1,
+     "why": "Négatif → subjonctif : grites."
+    },
+    {
+     "t": "mcq",
+     "q": "¡No ___ preocupes!",
+     "c": [
+      "te",
+      "se"
+     ],
+     "a": 0,
+     "why": "tú → te, devant le verbe."
+    },
+    {
+     "t": "input",
+     "q": "No ___ (salir, tú) sin abrigo.",
+     "a": [
+      "salgas"
+     ],
+     "why": "salgo → salgas."
+    },
+    {
+     "t": "mcq",
+     "q": "No ___ tarde, chicos. (volver, vosotros)",
+     "c": [
+      "volved",
+      "volváis",
+      "vuelvan"
+     ],
+     "a": 1,
+     "why": "vosotros → subjonctif : volváis."
+    },
+    {
+     "t": "mcq",
+     "q": "« Ne me le dis pas ! »",
+     "c": [
+      "¡No me lo digas!",
+      "¡No dímelo!",
+      "¡No me lo dices!"
+     ],
+     "a": 0,
+     "why": "Pronoms devant + subjonctif."
+    },
+    {
+     "t": "mcq",
+     "q": "¡No ___ allí! (ir, tú)",
+     "c": [
+      "vas",
+      "vayas",
+      "ve"
+     ],
+     "a": 1,
+     "why": "ir → vaya → no vayas."
+    },
+    {
+     "t": "order",
+     "q": "« N'oublie pas tes clés. »",
+     "a": "No olvides tus llaves.",
+     "why": "no + olvides."
+    },
+    {
+     "t": "listen",
+     "say": "No uses el móvil en clase y no hables con tu compañero.",
+     "q": "Que ne faut-il pas faire ?",
+     "c": [
+      "utiliser le portable et bavarder",
+      "écouter le prof",
+      "prendre des notes"
+     ],
+     "a": 0,
+     "why": "No uses el móvil… no hables."
+    }
+   ]
+  },
+  {
+   "id": "s3g08",
+   "kind": "grammar",
+   "title": "Le plus-que-parfait",
+   "emoji": "⏮️",
+   "min": 6,
+   "explain": [
+    "**había, habías, había, habíamos, habíais, habían + participe** = une action **antérieure** à une autre action passée.",
+    "*Cuando llegué, la película ya había empezado.* (le film avait déjà commencé)",
+    "Participes réguliers : -ado / -ido. Irréguliers : hecho, visto, dicho, escrito, puesto, vuelto, roto, abierto, muerto.",
+    "Utile pour le discours rapporté : *Me dijo que había perdido el tren.* (Il m'a dit qu'il avait raté le train.)"
+   ],
+   "examples": [
+    [
+     "Nunca había visto el mar.",
+     "Je n'avais jamais vu la mer."
+    ],
+    [
+     "Cuando llegamos, ya se habían ido.",
+     "Quand on est arrivés, ils étaient déjà partis."
+    ],
+    [
+     "Me dijo que había aprobado.",
+     "Elle m'a dit qu'elle avait réussi."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Cuando llegué, el tren ya ___ salido.",
+     "c": [
+      "había",
+      "ha",
+      "hubo"
+     ],
+     "a": 0,
+     "why": "Antériorité → había."
+    },
+    {
+     "t": "input",
+     "q": "Nunca ___ (yo) visto una película tan buena.",
+     "a": [
+      "había"
+     ],
+     "why": "había + visto."
+    },
+    {
+     "t": "mcq",
+     "q": "Me dijo que ___ el examen.",
+     "c": [
+      "había suspendido",
+      "suspende"
+     ],
+     "a": 0,
+     "why": "Discours rapporté → plus-que-parfait."
+    },
+    {
+     "t": "mcq",
+     "q": "Ellos ya ___ cuando los llamé. (comer)",
+     "c": [
+      "habían comido",
+      "han comido",
+      "comían"
+     ],
+     "a": 0,
+     "why": "habían + comido."
+    },
+    {
+     "t": "mcq",
+     "q": "Participe de escribir :",
+     "c": [
+      "escribido",
+      "escrito"
+     ],
+     "a": 1,
+     "why": "escribir → escrito."
+    },
+    {
+     "t": "order",
+     "q": "« Je n'avais jamais pris l'avion. »",
+     "a": "Nunca había tomado el avión.",
+     "why": "había + tomado."
+    },
+    {
+     "t": "listen",
+     "say": "Cuando llegué a casa, mi hermano ya había cenado.",
+     "q": "Que s'était-il passé ?",
+     "c": [
+      "Le frère avait déjà dîné.",
+      "Le frère préparait le dîner.",
+      "Le frère n'était pas là."
+     ],
+     "a": 0,
+     "why": "ya había cenado."
+    },
+    {
+     "t": "mcq",
+     "q": "Participe de volver :",
+     "c": [
+      "volvido",
+      "vuelto"
+     ],
+     "a": 1,
+     "why": "volver → vuelto."
+    }
+   ]
+  },
+  {
+   "id": "s3g09",
+   "kind": "grammar",
+   "title": "Por ou para : approfondir",
+   "emoji": "🔀",
+   "min": 7,
+   "explain": [
+    "**para** : but (*para aprender*), destination (*el tren para Sevilla*), destinataire (*para ti*), échéance (*para el viernes*), opinion (*para mí, es injusto*).",
+    "**por** : cause (*por la lluvia*), passage (*por el parque*), moyen (*por correo*), échange/prix (*por 10 euros*), durée/période (*por la tarde*), agent du passif (*escrito por Cervantes*), « en faveur de » (*luchar por la igualdad*).",
+    "Expressions toutes faites avec por : **por eso** (c'est pourquoi), **por fin** (enfin), **por supuesto** (bien sûr), **por ejemplo**, **por favor**.",
+    "Piège : *Gracias **por** venir* (cause) / *Estudio **para** ser médica* (but)."
+   ],
+   "examples": [
+    [
+     "Para mí, es la mejor serie.",
+     "Pour moi, c'est la meilleure série."
+    ],
+    [
+     "Luchan por sus derechos.",
+     "Ils se battent pour leurs droits."
+    ],
+    [
+     "Lo compré por 20 euros.",
+     "Je l'ai acheté 20 euros."
+    ],
+    [
+     "Don Quijote fue escrito por Cervantes.",
+     "Don Quichotte a été écrit par Cervantès."
+    ],
+    [
+     "¡Por fin es viernes!",
+     "Enfin vendredi !"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ mí, el deporte es esencial.",
+     "c": [
+      "Por",
+      "Para"
+     ],
+     "a": 1,
+     "why": "Opinion → para mí."
+    },
+    {
+     "t": "mcq",
+     "q": "Luchamos ___ la igualdad.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 0,
+     "why": "En faveur de → por."
+    },
+    {
+     "t": "mcq",
+     "q": "Este poema fue escrito ___ Neruda.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 0,
+     "why": "Agent du passif → por."
+    },
+    {
+     "t": "mcq",
+     "q": "Necesito el trabajo ___ el lunes.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 1,
+     "why": "Échéance → para."
+    },
+    {
+     "t": "mcq",
+     "q": "Paseamos ___ el centro.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 0,
+     "why": "Lieu de passage → por."
+    },
+    {
+     "t": "input",
+     "q": "¡___ fin llegamos! (enfin)",
+     "a": [
+      "por"
+     ],
+     "why": "por fin = enfin."
+    },
+    {
+     "t": "mcq",
+     "q": "No salimos ___ la lluvia.",
+     "c": [
+      "por",
+      "para"
+     ],
+     "a": 0,
+     "why": "Cause → por."
+    },
+    {
+     "t": "order",
+     "q": "« J'étudie pour être journaliste. »",
+     "a": "Estudio para ser periodista.",
+     "why": "But → para."
+    }
+   ]
+  },
+  {
+   "id": "s3g10",
+   "kind": "grammar",
+   "title": "Les relatifs : que, quien, donde, lo que",
+   "emoji": "🔗",
+   "min": 7,
+   "explain": [
+    "**que** = qui / que, pour les personnes et les choses : *La chica que vive aquí.* *El libro que leo.*",
+    "**quien(es)** = qui, pour une personne après une préposition : *el chico con quien salgo*.",
+    "**donde** = où : *la ciudad donde nací*. **lo que** = ce que / ce qui : *No entiendo lo que dices.*",
+    "**cuyo/a/os/as** = dont (possession), s'accorde avec ce qui suit : *el escritor cuya novela leí*."
+   ],
+   "examples": [
+    [
+     "El chico que me gusta es colombiano.",
+     "Le garçon qui me plaît est colombien."
+    ],
+    [
+     "Es la ciudad donde nací.",
+     "C'est la ville où je suis née."
+    ],
+    [
+     "Haz lo que quieras.",
+     "Fais ce que tu veux."
+    ],
+    [
+     "La amiga con quien viajo.",
+     "L'amie avec qui je voyage."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "La película ___ vi ayer era genial.",
+     "c": [
+      "que",
+      "quien",
+      "donde"
+     ],
+     "a": 0,
+     "why": "Chose → que."
+    },
+    {
+     "t": "mcq",
+     "q": "Es el pueblo ___ vive mi abuela.",
+     "c": [
+      "que",
+      "donde",
+      "quien"
+     ],
+     "a": 1,
+     "why": "Lieu → donde."
+    },
+    {
+     "t": "mcq",
+     "q": "No sé ___ quieres.",
+     "c": [
+      "que",
+      "lo que",
+      "cual"
+     ],
+     "a": 1,
+     "why": "ce que → lo que."
+    },
+    {
+     "t": "mcq",
+     "q": "La chica con ___ hablo es mi prima.",
+     "c": [
+      "que",
+      "quien",
+      "donde"
+     ],
+     "a": 1,
+     "why": "Personne après préposition → quien."
+    },
+    {
+     "t": "mcq",
+     "q": "El autor ___ libros leo es mexicano.",
+     "c": [
+      "cuyo",
+      "cuyos",
+      "que"
+     ],
+     "a": 1,
+     "why": "dont les livres → cuyos (accord avec libros)."
+    },
+    {
+     "t": "input",
+     "q": "El chico ___ está allí es mi hermano. (qui)",
+     "a": [
+      "que"
+     ],
+     "why": "Sujet → que."
+    },
+    {
+     "t": "order",
+     "q": "« C'est ce que je pense. »",
+     "a": "Es lo que pienso.",
+     "why": "lo que = ce que."
+    },
+    {
+     "t": "listen",
+     "say": "El restaurante donde comimos era muy barato.",
+     "q": "Comment était le restaurant ?",
+     "c": [
+      "très bon marché",
+      "très cher",
+      "fermé"
+     ],
+     "a": 0,
+     "why": "era muy barato."
+    }
+   ]
+  }
+ ]
+}

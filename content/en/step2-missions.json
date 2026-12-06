@@ -1,0 +1,215 @@
+{
+ "lessons": [
+  {
+   "id": "e2m1",
+   "kind": "mission",
+   "title": "Mission : raconter un souvenir",
+   "emoji": "📸",
+   "min": 13,
+   "after": "e2g02",
+   "intro": "Raconter une histoire au passé : le décor (was + -ing) et les événements (prétérit).",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "It was a cold Saturday in December. I was walking in the park with my dog when I saw a little girl. She was crying because she had lost her mum. I helped her and, ten minutes later, we found her mum near the café. She thanked me and gave me a hug.",
+     "q": "Que faisait la narratrice quand elle a vu la petite fille ?",
+     "c": [
+      "Elle promenait son chien.",
+      "Elle buvait un café.",
+      "Elle faisait du shopping."
+     ],
+     "a": 0,
+     "why": "I was walking in the park with my dog."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "It was a cold Saturday in December. I was walking in the park with my dog when I saw a little girl. She was crying because she had lost her mum. I helped her and, ten minutes later, we found her mum near the café. She thanked me and gave me a hug.",
+     "q": "Pourquoi la petite fille pleurait-elle ?",
+     "c": [
+      "Elle avait froid.",
+      "Elle avait perdu sa maman.",
+      "Elle avait peur du chien."
+     ],
+     "a": 1,
+     "why": "she had lost her mum."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "When I was ten, I went to Scotland with my grandparents. It was raining every day, but we visited a beautiful castle and I saw a deer.",
+     "q": "Quel temps faisait-il ?",
+     "c": [
+      "Il pleuvait.",
+      "Il faisait beau.",
+      "Il neigeait."
+     ],
+     "a": 0,
+     "why": "It was raining every day."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Raconte un souvenir marquant en 6 à 8 phrases : où, quand, ce qui se passait, ce qui est arrivé, ce que tu as ressenti.",
+     "hints": [
+      "It was…",
+      "I was … when…",
+      "Suddenly,…",
+      "Then,…",
+      "Finally,…",
+      "I felt…"
+     ],
+     "model": "It was my 12th birthday. I was having dinner with my family when the doorbell rang. Suddenly, all my friends came in with a huge cake! I was so surprised. Then, we danced and played games until midnight. I felt really happy. It's still one of my best memories.",
+     "level": "A2-B1"
+    },
+    {
+     "t": "speak",
+     "skill": "EO",
+     "prompt": "Raconte ce souvenir à voix haute en environ une minute. Enregistre-toi et réécoute-toi.",
+     "model": "Last summer, I was swimming in the sea when I saw a dolphin. It was amazing!"
+    }
+   ]
+  },
+  {
+   "id": "e2m2",
+   "kind": "mission",
+   "title": "Mission : ton futur métier",
+   "emoji": "🚀",
+   "min": 13,
+   "after": "e2g05",
+   "intro": "Parler de tes projets : will, going to, et le vocabulaire du travail.",
+   "ex": [
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "I'm going to study nursing because I want to help people. I think it will be hard, but I'm ready to work a lot.",
+     "q": "Quel métier veut faire la personne ?",
+     "c": [
+      "infirmière",
+      "professeure",
+      "avocate"
+     ],
+     "a": 0,
+     "why": "study nursing = étudier pour être infirmier/ère."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Job offer: Summer assistant in a surf school in Cornwall. You must be 16 or older, speak English and be good with children. Part-time, July and August. Send your CV to the manager.",
+     "q": "Quelle condition faut-il remplir ?",
+     "c": [
+      "avoir 18 ans",
+      "être bon avec les enfants",
+      "savoir surfer"
+     ],
+     "a": 1,
+     "why": "be good with children."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Job offer: Summer assistant in a surf school in Cornwall. You must be 16 or older, speak English and be good with children. Part-time, July and August. Send your CV to the manager.",
+     "q": "Le travail est…",
+     "c": [
+      "à temps plein toute l'année",
+      "à temps partiel l'été",
+      "le week-end seulement"
+     ],
+     "a": 1,
+     "why": "Part-time, July and August."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Écris un court message de candidature pour l'offre de l'école de surf (5 à 7 phrases) : qui tu es, tes qualités, pourquoi ce job.",
+     "hints": [
+      "Dear Sir or Madam,",
+      "I'm writing to apply for…",
+      "I'm 16 and I…",
+      "I'm good at…",
+      "I would like to…",
+      "Yours faithfully,"
+     ],
+     "model": "Dear Sir or Madam, I'm writing to apply for the job of summer assistant. I'm 16 and I live in France. I'm patient and I'm good with children because I often look after my cousins. I love the sea and I would like to improve my English. I'm available in July and August. Yours faithfully, Lina",
+     "level": "A2-B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Entretien d'embauche : réponds à voix haute à chaque question.",
+     "questions": [
+      "Can you introduce yourself?",
+      "Why do you want this job?",
+      "What are your qualities?",
+      "What will you do after school?"
+     ],
+     "model": "I'm Lina, I'm 16. I want this job because I love children and the sea. I'm patient and organised. After school, I'm going to study languages."
+    }
+   ]
+  },
+  {
+   "id": "e2m3",
+   "kind": "mission",
+   "title": "Mission : donner ton avis",
+   "emoji": "🗣️",
+   "min": 14,
+   "after": "e2g07",
+   "intro": "Argumenter : connecteurs, opinion, should et might. Sujet : les réseaux sociaux.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Should teenagers use social media? On the one hand, it helps them stay in touch with friends and discover new ideas. On the other hand, some teens spend more than five hours a day on their phones, and they might feel stressed or lonely. Experts say we should find a balance.",
+     "q": "Selon les experts, il faudrait…",
+     "c": [
+      "interdire les réseaux",
+      "trouver un équilibre",
+      "passer plus de temps en ligne"
+     ],
+     "a": 1,
+     "why": "we should find a balance."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "In my opinion, phones should be banned at school. However, I think they're useful at home for homework.",
+     "q": "Quelle est l'opinion de la personne ?",
+     "c": [
+      "Les téléphones devraient être interdits au lycée.",
+      "Les téléphones sont inutiles.",
+      "Il faudrait des téléphones en classe."
+     ],
+     "a": 0,
+     "why": "phones should be banned at school."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "« Les réseaux sociaux : plutôt positifs ou négatifs ? » Donne ton avis en 6 à 8 phrases avec au moins 3 connecteurs.",
+     "hints": [
+      "In my opinion,…",
+      "On the one hand,…",
+      "On the other hand,…",
+      "However,…",
+      "For example,…",
+      "To conclude,…"
+     ],
+     "model": "In my opinion, social media can be positive if we use them well. On the one hand, they help us talk to our friends and learn new things, for example on YouTube. On the other hand, they can be dangerous because of fake news and cyberbullying. Moreover, some people spend too much time on their phones. To conclude, I think we should use them less and more carefully.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Débat : un ami anglais n'est pas d'accord avec toi. Réponds à voix haute.",
+     "questions": [
+      "I think social media are terrible for teenagers. Do you agree?",
+      "Why?",
+      "What should parents do?"
+     ],
+     "model": "I partly agree. They can be dangerous, but they're also useful. I think parents should talk with their children instead of banning phones."
+    }
+   ]
+  }
+ ]
+}

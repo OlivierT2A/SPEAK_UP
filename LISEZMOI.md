@@ -3,7 +3,7 @@
 ## Contenu du dossier
 - `index.html` : le moteur (écrans, exercices, répétition espacée, suivi). Pas besoin d'y toucher pour ajouter des leçons.
 - `content/courses.json` : la liste des langues et des étapes. Une étape marquée `"soon": true` s'affiche comme « bientôt ».
-- `content/en/*.json` : le contenu de l'anglais (test de placement, grammaire, missions, vocabulaire, test final).
+- `content/en/*.json` et `content/es/*.json` : le contenu de l'anglais et de l'espagnol (tests de placement, grammaire, missions, vocabulaire, tests finaux).
 - `manifest.webmanifest`, `sw.js`, `icons/` : ce qui rend l'appli installable et utilisable hors connexion.
 
 ## Mettre en ligne (GitHub Pages, gratuit)

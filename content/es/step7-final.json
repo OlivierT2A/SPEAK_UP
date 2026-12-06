@@ -1,0 +1,228 @@
+{
+ "title": "Test final – Étape 7 (espagnol)",
+ "intro": "20 questions sur toute l'étape. Il faut 70 % pour valider l'étape.",
+ "pass": 0.7,
+ "questions": [
+  {
+   "t": "mcq",
+   "ref": "s3g01",
+   "q": "Mañana ___ sol. (hacer)",
+   "c": [
+    "hará",
+    "hacerá"
+   ],
+   "a": 0,
+   "why": "hacer → hará."
+  },
+  {
+   "t": "input",
+   "ref": "s3g01",
+   "q": "Yo ___ que trabajar. (tener, futur)",
+   "a": [
+    "tendré"
+   ],
+   "why": "tener → tendré."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g02",
+   "q": "Me ___ vivir en Chile.",
+   "c": [
+    "gustaría",
+    "gustará"
+   ],
+   "a": 0,
+   "why": "Souhait → conditionnel."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g02",
+   "q": "Yo, en tu lugar, no lo ___ . (hacer)",
+   "c": [
+    "haría",
+    "hacería"
+   ],
+   "a": 0,
+   "why": "hacer → haría."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g03",
+   "q": "¡___ aquí! (venir, tú)",
+   "c": [
+    "Ven",
+    "Viene"
+   ],
+   "a": 0,
+   "why": "venir → ven."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g07",
+   "q": "¡No ___ tarde! (llegar, tú)",
+   "c": [
+    "llegas",
+    "llegues"
+   ],
+   "a": 1,
+   "why": "Négatif → subjonctif."
+  },
+  {
+   "t": "input",
+   "ref": "s3g04",
+   "q": "tener → que yo ___",
+   "a": [
+    "tenga"
+   ],
+   "why": "tengo → tenga."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g05",
+   "q": "Quiero que ___ conmigo.",
+   "c": [
+    "vienes",
+    "vengas"
+   ],
+   "a": 1,
+   "why": "querer que + subjonctif."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g05",
+   "q": "¡Ojalá ___ buen tiempo!",
+   "c": [
+    "hace",
+    "haga"
+   ],
+   "a": 1,
+   "why": "ojalá + subjonctif."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g06",
+   "q": "Cuando ___ mayor, viajaré.",
+   "c": [
+    "soy",
+    "sea"
+   ],
+   "a": 1,
+   "why": "cuando + futur → subjonctif."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g06",
+   "q": "No creo que ___ verdad.",
+   "c": [
+    "es",
+    "sea"
+   ],
+   "a": 1,
+   "why": "no creo que + subjonctif."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g06",
+   "q": "Creo que ___ razón.",
+   "c": [
+    "tienes",
+    "tengas"
+   ],
+   "a": 0,
+   "why": "creo que + indicatif."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g08",
+   "q": "Cuando llegué, ya ___ empezado.",
+   "c": [
+    "había",
+    "ha"
+   ],
+   "a": 0,
+   "why": "Plus-que-parfait."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g09",
+   "q": "Luchan ___ sus derechos.",
+   "c": [
+    "por",
+    "para"
+   ],
+   "a": 0,
+   "why": "En faveur de → por."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g09",
+   "q": "___ mí, es injusto.",
+   "c": [
+    "Por",
+    "Para"
+   ],
+   "a": 1,
+   "why": "Opinion → para mí."
+  },
+  {
+   "t": "mcq",
+   "ref": "s3g10",
+   "q": "No entiendo ___ dices.",
+   "c": [
+    "que",
+    "lo que"
+   ],
+   "a": 1,
+   "why": "lo que = ce que."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« la censure »",
+   "c": [
+    "la censura",
+    "el censo",
+    "la sensura"
+   ],
+   "a": 0,
+   "why": "la censura."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "*sin embargo* =",
+   "c": [
+    "cependant",
+    "sans doute",
+    "par conséquent"
+   ],
+   "a": 0,
+   "why": "sin embargo = cependant."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« un préjugé »",
+   "c": [
+    "un prejuicio",
+    "un perjuicio",
+    "un juicio"
+   ],
+   "a": 0,
+   "why": "prejuicio (perjuicio = préjudice)."
+  },
+  {
+   "t": "listen",
+   "ref": "vocab",
+   "say": "Es importante que todos luchemos contra la discriminación.",
+   "q": "Contre quoi faut-il lutter ?",
+   "c": [
+    "la discrimination",
+    "la pollution",
+    "la censure"
+   ],
+   "a": 0,
+   "why": "contra la discriminación."
+  }
+ ]
+}

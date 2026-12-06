@@ -1,0 +1,924 @@
+{
+ "lessons": [
+  {
+   "id": "s3v01",
+   "kind": "vocab",
+   "title": "Identidades e intercambios",
+   "emoji": "🌐",
+   "words": [
+    [
+     "la emigración",
+     "l'émigration",
+     "🧳",
+     "La emigración española a Francia.",
+     "L'émigration espagnole en France."
+    ],
+    [
+     "el inmigrante",
+     "l'immigré",
+     "🛬",
+     "Los inmigrantes latinoamericanos.",
+     "Les immigrés latino-américains."
+    ],
+    [
+     "la frontera",
+     "la frontière",
+     "🛂",
+     "Cruzar la frontera.",
+     "Traverser la frontière."
+    ],
+    [
+     "el refugiado",
+     "le réfugié",
+     "⛺",
+     "Los refugiados huyen de la guerra.",
+     "Les réfugiés fuient la guerre."
+    ],
+    [
+     "las raíces",
+     "les racines",
+     "🌳",
+     "Volver a sus raíces.",
+     "Revenir à ses racines."
+    ],
+    [
+     "el extranjero",
+     "l'étranger",
+     "✈️",
+     "Estudiar en el extranjero.",
+     "Étudier à l'étranger."
+    ],
+    [
+     "integrarse",
+     "s'intégrer",
+     "🧩",
+     "Es difícil integrarse.",
+     "C'est difficile de s'intégrer."
+    ],
+    [
+     "la nostalgia",
+     "la nostalgie",
+     "🥺",
+     "Siente nostalgia de su país.",
+     "Il a la nostalgie de son pays."
+    ],
+    [
+     "el mestizaje",
+     "le métissage",
+     "🤝",
+     "El mestizaje en América Latina.",
+     "Le métissage en Amérique latine."
+    ],
+    [
+     "la lengua materna",
+     "la langue maternelle",
+     "👅",
+     "Su lengua materna es el quechua.",
+     "Sa langue maternelle est le quechua."
+    ],
+    [
+     "acoger",
+     "accueillir",
+     "🏡",
+     "Acoger a los refugiados.",
+     "Accueillir les réfugiés."
+    ],
+    [
+     "el intercambio",
+     "l'échange",
+     "🔄",
+     "Un intercambio con Valencia.",
+     "Un échange avec Valence."
+    ]
+   ]
+  },
+  {
+   "id": "s3v02",
+   "kind": "vocab",
+   "title": "Espacio privado y público",
+   "emoji": "🔐",
+   "words": [
+    [
+     "la intimidad",
+     "l'intimité, la vie privée",
+     "🔒",
+     "Respeta mi intimidad.",
+     "Respecte ma vie privée."
+    ],
+    [
+     "los datos personales",
+     "les données personnelles",
+     "📊",
+     "Proteger los datos personales.",
+     "Protéger les données personnelles."
+    ],
+    [
+     "la vigilancia",
+     "la surveillance",
+     "📹",
+     "Cámaras de vigilancia.",
+     "Caméras de surveillance."
+    ],
+    [
+     "el espacio público",
+     "l'espace public",
+     "🏙️",
+     "Ocupar el espacio público.",
+     "Occuper l'espace public."
+    ],
+    [
+     "la libertad",
+     "la liberté",
+     "🕊️",
+     "La libertad de expresión.",
+     "La liberté d'expression."
+    ],
+    [
+     "los derechos",
+     "les droits",
+     "⚖️",
+     "Los derechos humanos.",
+     "Les droits humains."
+    ],
+    [
+     "la ley",
+     "la loi",
+     "📜",
+     "Está prohibido por la ley.",
+     "C'est interdit par la loi."
+    ],
+    [
+     "el acoso",
+     "le harcèlement",
+     "🚫",
+     "El acoso callejero.",
+     "Le harcèlement de rue."
+    ],
+    [
+     "la plaza pública",
+     "la place publique",
+     "⛲",
+     "Se reunieron en la plaza.",
+     "Ils se sont réunis sur la place."
+    ],
+    [
+     "el hogar",
+     "le foyer",
+     "🏠",
+     "Mi hogar es mi refugio.",
+     "Mon foyer est mon refuge."
+    ],
+    [
+     "compartir",
+     "partager",
+     "🔁",
+     "Compartir fotos.",
+     "Partager des photos."
+    ],
+    [
+     "el consentimiento",
+     "le consentement",
+     "✅",
+     "Sin tu consentimiento.",
+     "Sans ton consentement."
+    ]
+   ]
+  },
+  {
+   "id": "s3v03",
+   "kind": "vocab",
+   "title": "Arte y poder",
+   "emoji": "🎭",
+   "words": [
+    [
+     "el poder",
+     "le pouvoir",
+     "👑",
+     "El arte frente al poder.",
+     "L'art face au pouvoir."
+    ],
+    [
+     "la censura",
+     "la censure",
+     "🚫",
+     "La censura durante el franquismo.",
+     "La censure sous le franquisme."
+    ],
+    [
+     "la propaganda",
+     "la propagande",
+     "📢",
+     "Carteles de propaganda.",
+     "Des affiches de propagande."
+    ],
+    [
+     "el muralismo",
+     "le muralisme",
+     "🖌️",
+     "El muralismo mexicano.",
+     "Le muralisme mexicain."
+    ],
+    [
+     "comprometido",
+     "engagé",
+     "✊",
+     "Un artista comprometido.",
+     "Un artiste engagé."
+    ],
+    [
+     "denunciar",
+     "dénoncer",
+     "📣",
+     "Denunciar la injusticia.",
+     "Dénoncer l'injustice."
+    ],
+    [
+     "la libertad de expresión",
+     "la liberté d'expression",
+     "🗣️",
+     "Defender la libertad de expresión.",
+     "Défendre la liberté d'expression."
+    ],
+    [
+     "el dictador",
+     "le dictateur",
+     "⛓️",
+     "Un dictador cruel.",
+     "Un dictateur cruel."
+    ],
+    [
+     "prohibir",
+     "interdire",
+     "⛔",
+     "Prohibieron la canción.",
+     "Ils ont interdit la chanson."
+    ],
+    [
+     "la canción protesta",
+     "la chanson engagée",
+     "🎸",
+     "Una canción protesta chilena.",
+     "Une chanson engagée chilienne."
+    ],
+    [
+     "la caricatura",
+     "la caricature",
+     "✏️",
+     "Una caricatura del presidente.",
+     "Une caricature du président."
+    ],
+    [
+     "el retrato",
+     "le portrait",
+     "🖼️",
+     "Un retrato del rey.",
+     "Un portrait du roi."
+    ]
+   ]
+  },
+  {
+   "id": "s3v04",
+   "kind": "vocab",
+   "title": "Ciudadanía y mundos virtuales",
+   "emoji": "🖥️",
+   "words": [
+    [
+     "el ciudadano",
+     "le citoyen",
+     "🧑‍🤝‍🧑",
+     "Un ciudadano responsable.",
+     "Un citoyen responsable."
+    ],
+    [
+     "votar",
+     "voter",
+     "🗳️",
+     "Votaré a los 18 años.",
+     "Je voterai à 18 ans."
+    ],
+    [
+     "las elecciones",
+     "les élections",
+     "🗳️",
+     "Las elecciones generales.",
+     "Les élections législatives."
+    ],
+    [
+     "la realidad virtual",
+     "la réalité virtuelle",
+     "🥽",
+     "Unas gafas de realidad virtual.",
+     "Des lunettes de réalité virtuelle."
+    ],
+    [
+     "el ciberacoso",
+     "le cyberharcèlement",
+     "📵",
+     "Luchar contra el ciberacoso.",
+     "Lutter contre le cyberharcèlement."
+    ],
+    [
+     "la adicción",
+     "l'addiction",
+     "📱",
+     "La adicción a las pantallas.",
+     "L'addiction aux écrans."
+    ],
+    [
+     "la pantalla",
+     "l'écran",
+     "🖥️",
+     "Demasiado tiempo frente a la pantalla.",
+     "Trop de temps devant l'écran."
+    ],
+    [
+     "el algoritmo",
+     "l'algorithme",
+     "🧮",
+     "El algoritmo decide.",
+     "L'algorithme décide."
+    ],
+    [
+     "el pirata informático",
+     "le pirate informatique",
+     "💻",
+     "Un pirata informático robó los datos.",
+     "Un pirate a volé les données."
+    ],
+    [
+     "en línea",
+     "en ligne",
+     "🌐",
+     "Comprar en línea.",
+     "Acheter en ligne."
+    ],
+    [
+     "el influencer",
+     "l'influenceur",
+     "🤳",
+     "Los influencers venden productos.",
+     "Les influenceurs vendent des produits."
+    ],
+    [
+     "la brecha digital",
+     "la fracture numérique",
+     "↔️",
+     "Reducir la brecha digital.",
+     "Réduire la fracture numérique."
+    ]
+   ]
+  },
+  {
+   "id": "s3v05",
+   "kind": "vocab",
+   "title": "Ficciones y realidades",
+   "emoji": "📚",
+   "words": [
+    [
+     "la ficción",
+     "la fiction",
+     "📖",
+     "Ficción o realidad.",
+     "Fiction ou réalité."
+    ],
+    [
+     "el realismo mágico",
+     "le réalisme magique",
+     "✨",
+     "El realismo mágico de García Márquez.",
+     "Le réalisme magique de García Márquez."
+    ],
+    [
+     "el personaje",
+     "le personnage",
+     "🦸",
+     "El personaje principal.",
+     "Le personnage principal."
+    ],
+    [
+     "la trama",
+     "l'intrigue",
+     "🧵",
+     "Una trama complicada.",
+     "Une intrigue compliquée."
+    ],
+    [
+     "el narrador",
+     "le narrateur",
+     "🎙️",
+     "El narrador es un niño.",
+     "Le narrateur est un enfant."
+    ],
+    [
+     "la novela",
+     "le roman",
+     "📕",
+     "Una novela policíaca.",
+     "Un roman policier."
+    ],
+    [
+     "el cuento",
+     "le conte, la nouvelle",
+     "📜",
+     "Un cuento de Borges.",
+     "Une nouvelle de Borges."
+    ],
+    [
+     "el desenlace",
+     "le dénouement",
+     "🔚",
+     "Un desenlace sorprendente.",
+     "Un dénouement surprenant."
+    ],
+    [
+     "basado en hechos reales",
+     "inspiré de faits réels",
+     "📰",
+     "Una película basada en hechos reales.",
+     "Un film inspiré de faits réels."
+    ],
+    [
+     "el sueño",
+     "le rêve, le sommeil",
+     "💤",
+     "La vida es sueño.",
+     "La vie est un songe."
+    ],
+    [
+     "la leyenda",
+     "la légende",
+     "🐉",
+     "Una leyenda azteca.",
+     "Une légende aztèque."
+    ],
+    [
+     "imaginar",
+     "imaginer",
+     "💭",
+     "Imagina otro final.",
+     "Imagine une autre fin."
+    ]
+   ]
+  },
+  {
+   "id": "s3v06",
+   "kind": "vocab",
+   "title": "Innovaciones científicas",
+   "emoji": "🧬",
+   "words": [
+    [
+     "la innovación",
+     "l'innovation",
+     "💡",
+     "Una innovación médica.",
+     "Une innovation médicale."
+    ],
+    [
+     "la investigación",
+     "la recherche",
+     "🔬",
+     "La investigación científica.",
+     "La recherche scientifique."
+    ],
+    [
+     "el científico",
+     "le scientifique",
+     "👩‍🔬",
+     "Una científica española.",
+     "Une scientifique espagnole."
+    ],
+    [
+     "la inteligencia artificial",
+     "l'intelligence artificielle",
+     "🤖",
+     "La inteligencia artificial cambia el trabajo.",
+     "L'IA change le travail."
+    ],
+    [
+     "el descubrimiento",
+     "la découverte",
+     "🔭",
+     "Un gran descubrimiento.",
+     "Une grande découverte."
+    ],
+    [
+     "el invento",
+     "l'invention",
+     "⚙️",
+     "Un invento útil.",
+     "Une invention utile."
+    ],
+    [
+     "la ética",
+     "l'éthique",
+     "⚖️",
+     "Un problema de ética.",
+     "Un problème d'éthique."
+    ],
+    [
+     "el riesgo",
+     "le risque",
+     "⚠️",
+     "Hay riesgos.",
+     "Il y a des risques."
+    ],
+    [
+     "la ventaja",
+     "l'avantage",
+     "➕",
+     "Las ventajas y los inconvenientes.",
+     "Les avantages et les inconvénients."
+    ],
+    [
+     "el inconveniente",
+     "l'inconvénient",
+     "➖",
+     "El inconveniente es el precio.",
+     "L'inconvénient, c'est le prix."
+    ],
+    [
+     "la vacuna",
+     "le vaccin",
+     "💉",
+     "Una nueva vacuna.",
+     "Un nouveau vaccin."
+    ],
+    [
+     "el avance",
+     "le progrès, l'avancée",
+     "🚀",
+     "Un avance tecnológico.",
+     "Une avancée technologique."
+    ]
+   ]
+  },
+  {
+   "id": "s3v07",
+   "kind": "vocab",
+   "title": "Diversidad e inclusión",
+   "emoji": "🤝",
+   "words": [
+    [
+     "la diversidad",
+     "la diversité",
+     "🌈",
+     "Respetar la diversidad.",
+     "Respecter la diversité."
+    ],
+    [
+     "la igualdad",
+     "l'égalité",
+     "🟰",
+     "La igualdad de género.",
+     "L'égalité femmes-hommes."
+    ],
+    [
+     "la discriminación",
+     "la discrimination",
+     "🚫",
+     "Luchar contra la discriminación.",
+     "Lutter contre la discrimination."
+    ],
+    [
+     "el racismo",
+     "le racisme",
+     "✋",
+     "No al racismo.",
+     "Non au racisme."
+    ],
+    [
+     "la discapacidad",
+     "le handicap",
+     "♿",
+     "Personas con discapacidad.",
+     "Les personnes en situation de handicap."
+    ],
+    [
+     "la minoría",
+     "la minorité",
+     "👥",
+     "Las minorías indígenas.",
+     "Les minorités autochtones."
+    ],
+    [
+     "el prejuicio",
+     "le préjugé",
+     "🏷️",
+     "Tener prejuicios.",
+     "Avoir des préjugés."
+    ],
+    [
+     "la tolerancia",
+     "la tolérance",
+     "☮️",
+     "Educar en la tolerancia.",
+     "Éduquer à la tolérance."
+    ],
+    [
+     "los pueblos indígenas",
+     "les peuples autochtones",
+     "🪶",
+     "Los derechos de los pueblos indígenas.",
+     "Les droits des peuples autochtones."
+    ],
+    [
+     "el machismo",
+     "le machisme",
+     "🙅",
+     "El machismo todavía existe.",
+     "Le machisme existe encore."
+    ],
+    [
+     "luchar por",
+     "se battre pour",
+     "✊",
+     "Luchar por la igualdad.",
+     "Se battre pour l'égalité."
+    ],
+    [
+     "incluir",
+     "inclure",
+     "🫶",
+     "Incluir a todos.",
+     "Inclure tout le monde."
+    ]
+   ]
+  },
+  {
+   "id": "s3v08",
+   "kind": "vocab",
+   "title": "Territorio y memoria",
+   "emoji": "🗺️",
+   "words": [
+    [
+     "el territorio",
+     "le territoire",
+     "🗺️",
+     "Un territorio disputado.",
+     "Un territoire disputé."
+    ],
+    [
+     "la memoria histórica",
+     "la mémoire historique",
+     "💭",
+     "La ley de memoria histórica.",
+     "La loi de mémoire historique."
+    ],
+    [
+     "recordar",
+     "se souvenir, rappeler",
+     "🧠",
+     "Hay que recordar el pasado.",
+     "Il faut se souvenir du passé."
+    ],
+    [
+     "el exilio",
+     "l'exil",
+     "🚪",
+     "El exilio republicano.",
+     "L'exil républicain."
+    ],
+    [
+     "la independencia",
+     "l'indépendance",
+     "🎆",
+     "La independencia de México.",
+     "L'indépendance du Mexique."
+    ],
+    [
+     "la colonización",
+     "la colonisation",
+     "⛵",
+     "La colonización de América.",
+     "La colonisation de l'Amérique."
+    ],
+    [
+     "los desaparecidos",
+     "les disparus",
+     "🕯️",
+     "Las madres de los desaparecidos.",
+     "Les mères des disparus."
+    ],
+    [
+     "el monumento",
+     "le monument",
+     "🗽",
+     "Un monumento a las víctimas.",
+     "Un monument aux victimes."
+    ],
+    [
+     "la transición",
+     "la transition (démocratique)",
+     "🗳️",
+     "La transición española.",
+     "La transition espagnole."
+    ],
+    [
+     "el franquismo",
+     "le franquisme",
+     "⛓️",
+     "Los años del franquismo.",
+     "Les années du franquisme."
+    ],
+    [
+     "la frontera",
+     "la frontière",
+     "🛂",
+     "La frontera entre México y EE. UU.",
+     "La frontière entre le Mexique et les États-Unis."
+    ],
+    [
+     "homenajear",
+     "rendre hommage",
+     "🎖️",
+     "Homenajear a las víctimas.",
+     "Rendre hommage aux victimes."
+    ]
+   ]
+  },
+  {
+   "id": "s3v09",
+   "kind": "vocab",
+   "title": "Argumenter en espagnol",
+   "emoji": "⚖️",
+   "words": [
+    [
+     "en primer lugar",
+     "en premier lieu",
+     "1️⃣",
+     "En primer lugar, hay que decir…",
+     "En premier lieu, il faut dire…"
+    ],
+    [
+     "por una parte",
+     "d'une part",
+     "🤲",
+     "Por una parte, es útil…",
+     "D'une part, c'est utile…"
+    ],
+    [
+     "por otra parte",
+     "d'autre part",
+     "🔄",
+     "Por otra parte, es caro.",
+     "D'autre part, c'est cher."
+    ],
+    [
+     "sin embargo",
+     "cependant",
+     "↪️",
+     "Sin embargo, hay riesgos.",
+     "Cependant, il y a des risques."
+    ],
+    [
+     "no obstante",
+     "néanmoins",
+     "↪️",
+     "No obstante, sigo pensando…",
+     "Néanmoins, je continue à penser…"
+    ],
+    [
+     "además",
+     "de plus",
+     "➕",
+     "Además, es gratis.",
+     "De plus, c'est gratuit."
+    ],
+    [
+     "por lo tanto",
+     "par conséquent",
+     "➡️",
+     "Por lo tanto, hay que actuar.",
+     "Par conséquent, il faut agir."
+    ],
+    [
+     "aunque",
+     "bien que, même si",
+     "🤔",
+     "Aunque sea difícil…",
+     "Même si c'est difficile…"
+    ],
+    [
+     "es decir",
+     "c'est-à-dire",
+     "🟰",
+     "Es decir, no estoy de acuerdo.",
+     "C'est-à-dire que je ne suis pas d'accord."
+    ],
+    [
+     "en cambio",
+     "en revanche",
+     "⚖️",
+     "Yo, en cambio, prefiero…",
+     "Moi, en revanche, je préfère…"
+    ],
+    [
+     "para concluir",
+     "pour conclure",
+     "🏁",
+     "Para concluir, creo que…",
+     "Pour conclure, je pense que…"
+    ],
+    [
+     "a pesar de",
+     "malgré",
+     "🚧",
+     "A pesar de la lluvia.",
+     "Malgré la pluie."
+    ]
+   ]
+  },
+  {
+   "id": "s3v10",
+   "kind": "vocab",
+   "title": "Opinion, souhaits, sentiments",
+   "emoji": "💬",
+   "words": [
+    [
+     "(no) estoy de acuerdo",
+     "je (ne) suis (pas) d'accord",
+     "👍",
+     "No estoy de acuerdo contigo.",
+     "Je ne suis pas d'accord avec toi."
+    ],
+    [
+     "me parece que",
+     "il me semble que",
+     "🤔",
+     "Me parece que tienes razón.",
+     "Il me semble que tu as raison."
+    ],
+    [
+     "tener razón",
+     "avoir raison",
+     "✅",
+     "Tienes toda la razón.",
+     "Tu as entièrement raison."
+    ],
+    [
+     "equivocarse",
+     "se tromper",
+     "❌",
+     "Creo que te equivocas.",
+     "Je crois que tu te trompes."
+    ],
+    [
+     "ojalá",
+     "pourvu que",
+     "🙏",
+     "¡Ojalá apruebe!",
+     "Pourvu que je réussisse !"
+    ],
+    [
+     "me da miedo que",
+     "j'ai peur que",
+     "😨",
+     "Me da miedo que suspenda.",
+     "J'ai peur d'échouer."
+    ],
+    [
+     "me molesta que",
+     "ça m'énerve que",
+     "😤",
+     "Me molesta que mientas.",
+     "Ça m'énerve que tu mentes."
+    ],
+    [
+     "me alegra que",
+     "je suis content(e) que",
+     "😊",
+     "Me alegra que vengas.",
+     "Je suis contente que tu viennes."
+    ],
+    [
+     "es una vergüenza",
+     "c'est une honte",
+     "😠",
+     "¡Es una vergüenza!",
+     "C'est une honte !"
+    ],
+    [
+     "desde mi punto de vista",
+     "de mon point de vue",
+     "🔭",
+     "Desde mi punto de vista, es justo.",
+     "De mon point de vue, c'est juste."
+    ],
+    [
+     "dudar",
+     "douter",
+     "🤨",
+     "Dudo que sea verdad.",
+     "Je doute que ce soit vrai."
+    ],
+    [
+     "esperar",
+     "espérer, attendre",
+     "⏳",
+     "Espero que te vaya bien.",
+     "J'espère que ça va bien se passer pour toi."
+    ]
+   ]
+  }
+ ]
+}

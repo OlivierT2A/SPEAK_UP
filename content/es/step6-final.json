@@ -1,0 +1,235 @@
+{
+ "title": "Test final – Étape 6 (espagnol)",
+ "intro": "20 questions sur toute l'étape. Il faut 70 % pour valider l'étape.",
+ "pass": 0.7,
+ "questions": [
+  {
+   "t": "mcq",
+   "ref": "s2g01",
+   "q": "Yo ___ acuesto a las once.",
+   "c": [
+    "me",
+    "se",
+    "te"
+   ],
+   "a": 0,
+   "why": "yo → me."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g02",
+   "q": "¿La película? Ya ___ he visto.",
+   "c": [
+    "lo",
+    "la",
+    "le"
+   ],
+   "a": 1,
+   "why": "la película → la."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g02",
+   "q": "El regalo, ___ doy a mi madre.",
+   "c": [
+    "se lo",
+    "le lo"
+   ],
+   "a": 0,
+   "why": "le + lo → se lo."
+  },
+  {
+   "t": "input",
+   "ref": "s2g03",
+   "q": "Ayer yo ___ con mi profe. (hablar)",
+   "a": [
+    "hablé"
+   ],
+   "why": "yo → -é."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g03",
+   "q": "Ellos ___ en un restaurante. (comer)",
+   "c": [
+    "comieron",
+    "comeron",
+    "comían ayer"
+   ],
+   "a": 0,
+   "why": "ellos → -ieron."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g04",
+   "q": "El verano pasado ___ a Perú. (ir)",
+   "c": [
+    "fui",
+    "iba",
+    "voy"
+   ],
+   "a": 0,
+   "why": "ir → fui."
+  },
+  {
+   "t": "input",
+   "ref": "s2g04",
+   "q": "¿Qué ___ tú el sábado? (hacer)",
+   "a": [
+    "hiciste"
+   ],
+   "why": "hacer → hiciste."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g05",
+   "q": "Cuando ___ pequeña, vivía en Lyon.",
+   "c": [
+    "fui",
+    "era",
+    "estaba"
+   ],
+   "a": 1,
+   "why": "Description → era."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g06",
+   "q": "Estaba en la ducha cuando ___ el timbre.",
+   "c": [
+    "sonaba",
+    "sonó"
+   ],
+   "a": 1,
+   "why": "Événement → indefinido."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g06",
+   "q": "De niño, siempre ___ al fútbol.",
+   "c": [
+    "jugué",
+    "jugaba"
+   ],
+   "a": 1,
+   "why": "Habitude → imperfecto."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g07",
+   "q": "Mi hermano es ___ alto como mi padre.",
+   "c": [
+    "tan",
+    "tanto",
+    "más"
+   ],
+   "a": 0,
+   "why": "tan … como."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g07",
+   "q": "Es la ___ película del año.",
+   "c": [
+    "mejor",
+    "más buena"
+   ],
+   "a": 0,
+   "why": "mejor."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g08",
+   "q": "___ proteger el planeta. (il faut)",
+   "c": [
+    "Hay que",
+    "Tengo",
+    "Se debe que"
+   ],
+   "a": 0,
+   "why": "hay que."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g09",
+   "q": "¿Es ___ este bolígrafo? (à toi)",
+   "c": [
+    "tu",
+    "tuyo"
+   ],
+   "a": 1,
+   "why": "Seul → tuyo."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g10",
+   "q": "Gracias ___ tu ayuda.",
+   "c": [
+    "por",
+    "para"
+   ],
+   "a": 0,
+   "why": "Cause → por."
+  },
+  {
+   "t": "mcq",
+   "ref": "s2g10",
+   "q": "Hay ___ turistas en verano.",
+   "c": [
+    "muy",
+    "muchos"
+   ],
+   "a": 1,
+   "why": "Nom pluriel → muchos."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« le chômage »",
+   "c": [
+    "el paro",
+    "la parada",
+    "el sueldo"
+   ],
+   "a": 0,
+   "why": "el paro."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "*sin embargo* =",
+   "c": [
+    "cependant",
+    "sans doute",
+    "de plus"
+   ],
+   "a": 0,
+   "why": "sin embargo = cependant."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« le quartier »",
+   "c": [
+    "el barrio",
+    "el cuarto",
+    "la barra"
+   ],
+   "a": 0,
+   "why": "el barrio."
+  },
+  {
+   "t": "listen",
+   "ref": "vocab",
+   "say": "Cuando era pequeña, iba a la playa todos los veranos.",
+   "q": "Que faisait la personne enfant ?",
+   "c": [
+    "Elle allait à la plage chaque été.",
+    "Elle allait à la montagne.",
+    "Elle n'aimait pas la plage."
+   ],
+   "a": 0,
+   "why": "iba a la playa todos los veranos."
+  }
+ ]
+}

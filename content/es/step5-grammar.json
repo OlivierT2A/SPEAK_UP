@@ -1,0 +1,1357 @@
+{
+ "lessons": [
+  {
+   "id": "sg01",
+   "kind": "grammar",
+   "title": "Les sons et l'accent tonique",
+   "emoji": "🔤",
+   "min": 6,
+   "explain": [
+    "En espagnol, presque tout se prononce, et toujours de la même façon. Les pièges : **j** et **g** devant e/i se disent avec un « r » raclé du fond de la gorge (*jamón*, *gente*).",
+    "**ll** et **y** se disent comme « y » (*llamo*, *yo*). **ñ** se dit « gn » (*España*). Le **h** est toujours muet (*hola*).",
+    "**z**, et **c** devant e/i, se disent comme le « th » anglais en Espagne (*zapato*, *cinco*). Le **r** est roulé, et **rr** est roulé fort (*perro*).",
+    "**L'accent tonique** : un mot terminé par une voyelle, **n** ou **s** est accentué sur l'avant-dernière syllabe (*casa*, *hablan*). Sinon, sur la dernière (*hablar*, *español*). Un accent écrit (*café*, *música*) signale une exception.",
+    "💡 Touche les mots en italique pour les écouter."
+   ],
+   "examples": [
+    [
+     "Hola, me llamo Lucía.",
+     "Bonjour, je m'appelle Lucía."
+    ],
+    [
+     "España, mañana",
+     "Espagne, demain (ñ = gn)"
+    ],
+    [
+     "el perro, la jirafa",
+     "le chien, la girafe"
+    ],
+    [
+     "cinco, zapato",
+     "cinq, chaussure"
+    ],
+    [
+     "el café, la música",
+     "le café, la musique"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Dans *hola*, le h…",
+     "c": [
+      "est muet",
+      "se prononce comme en anglais"
+     ],
+     "a": 0,
+     "why": "En espagnol, le h ne se prononce jamais."
+    },
+    {
+     "t": "mcq",
+     "q": "*ñ* se prononce comme…",
+     "c": [
+      "« gn » dans montagne",
+      "« n » simple",
+      "« ni » séparé"
+     ],
+     "a": 0,
+     "why": "España se dit « Espagna »."
+    },
+    {
+     "t": "listen",
+     "say": "jamón",
+     "q": "Quel mot as-tu entendu ?",
+     "c": [
+      "jamón",
+      "gamón",
+      "chamón"
+     ],
+     "a": 0,
+     "why": "Le j se prononce au fond de la gorge."
+    },
+    {
+     "t": "listen",
+     "say": "perro",
+     "q": "Quel mot as-tu entendu ?",
+     "c": [
+      "pero",
+      "perro"
+     ],
+     "a": 1,
+     "why": "rr = r roulé fort. *pero* (mais) n'a qu'un r léger."
+    },
+    {
+     "t": "mcq",
+     "q": "Où est l'accent tonique de *casa* ?",
+     "c": [
+      "CA-sa",
+      "ca-SA"
+     ],
+     "a": 0,
+     "why": "Mot terminé par une voyelle → avant-dernière syllabe."
+    },
+    {
+     "t": "mcq",
+     "q": "Où est l'accent tonique de *hablar* ?",
+     "c": [
+      "HA-blar",
+      "ha-BLAR"
+     ],
+     "a": 1,
+     "why": "Mot terminé par r (ni voyelle, ni n, ni s) → dernière syllabe."
+    },
+    {
+     "t": "mcq",
+     "q": "*ll* (dans *me llamo*) se prononce comme…",
+     "c": [
+      "« l »",
+      "« y »"
+     ],
+     "a": 1,
+     "why": "ll = « y » : me yamo."
+    },
+    {
+     "t": "listen",
+     "say": "Me llamo Lucía y vivo en Sevilla.",
+     "q": "Comment s'appelle-t-elle ?",
+     "c": [
+      "Lucía",
+      "Luisa",
+      "Laura"
+     ],
+     "a": 0,
+     "why": "Me llamo Lucía = je m'appelle Lucía."
+    }
+   ]
+  },
+  {
+   "id": "sg02",
+   "kind": "grammar",
+   "title": "Je, tu, il… et le verbe ser",
+   "emoji": "👋",
+   "min": 7,
+   "explain": [
+    "**Les pronoms** : yo (je), tú (tu), él (il), ella (elle), usted (vous de politesse), nosotros/as (nous), vosotros/as (vous), ellos/ellas (ils/elles).",
+    "En espagnol, on **supprime souvent le pronom** : la terminaison du verbe suffit. *Soy francesa* = je suis française.",
+    "**Ser = être** (identité, nationalité, caractère, profession) : **soy**, **eres**, **es**, **somos**, **sois**, **son**.",
+    "⚠️ *Usted* (vous de politesse) se conjugue comme él/ella : *¿Usted es profesor?*"
+   ],
+   "examples": [
+    [
+     "Soy Manon. Soy francesa.",
+     "Je suis Manon. Je suis française."
+    ],
+    [
+     "¿Eres española?",
+     "Tu es espagnole ?"
+    ],
+    [
+     "Mi madre es médica.",
+     "Ma mère est médecin."
+    ],
+    [
+     "Somos amigos.",
+     "Nous sommes amis."
+    ],
+    [
+     "Son simpáticos.",
+     "Ils sont sympas."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ francesa.",
+     "c": [
+      "soy",
+      "eres",
+      "es"
+     ],
+     "a": 0,
+     "why": "yo → soy."
+    },
+    {
+     "t": "mcq",
+     "q": "Ellos ___ de Madrid.",
+     "c": [
+      "somos",
+      "son",
+      "es"
+     ],
+     "a": 1,
+     "why": "ellos → son."
+    },
+    {
+     "t": "input",
+     "q": "Tú ___ muy simpática. (ser)",
+     "a": [
+      "eres"
+     ],
+     "why": "tú → eres."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ amigos. (ser)",
+     "a": [
+      "somos"
+     ],
+     "why": "nosotros → somos."
+    },
+    {
+     "t": "mcq",
+     "q": "« Elle est professeure »",
+     "c": [
+      "Ella es profesora.",
+      "Ella está profesora.",
+      "Ella soy profesora."
+     ],
+     "a": 0,
+     "why": "Profession → ser : es."
+    },
+    {
+     "t": "mcq",
+     "q": "*Soy de Lyon* veut dire…",
+     "c": [
+      "Je suis de Lyon.",
+      "Je vais à Lyon.",
+      "J'habite à Lyon."
+     ],
+     "a": 0,
+     "why": "ser de = être de (origine)."
+    },
+    {
+     "t": "order",
+     "q": "« Ma sœur est très drôle. »",
+     "a": "Mi hermana es muy divertida.",
+     "why": "Caractère → ser."
+    },
+    {
+     "t": "listen",
+     "say": "Somos de Barcelona.",
+     "q": "Qu'as-tu entendu ?",
+     "c": [
+      "Somos de Barcelona.",
+      "Son de Barcelona.",
+      "Soy de Barcelona."
+     ],
+     "a": 0,
+     "why": "somos = nous sommes."
+    }
+   ]
+  },
+  {
+   "id": "sg03",
+   "kind": "grammar",
+   "title": "Estar, et ser ou estar ?",
+   "emoji": "📍",
+   "min": 8,
+   "base": "sg02",
+   "explain": [
+    "**Estar = être aussi**, mais pour **où l'on est** et **comment on va** (état passager) : **estoy**, **estás**, **está**, **estamos**, **estáis**, **están**.",
+    "**Ser** = ce que l'on **est** (identité, origine, caractère, profession, heure). **Estar** = où l'on **se trouve** et comment on **se sent** (lieu, humeur, état).",
+    "Comparer : *Soy nerviosa* (je suis de nature nerveuse) / *Estoy nerviosa* (je suis stressée en ce moment).",
+    "Repère facile : avec un **lieu**, c'est presque toujours **estar** : *Estoy en casa*. *¿Dónde está la estación?*"
+   ],
+   "examples": [
+    [
+     "¿Cómo estás? Estoy bien.",
+     "Comment ça va ? Ça va bien."
+    ],
+    [
+     "Estoy cansada.",
+     "Je suis fatiguée."
+    ],
+    [
+     "Madrid está en España.",
+     "Madrid est en Espagne."
+    ],
+    [
+     "Mi padre es alto.",
+     "Mon père est grand."
+    ],
+    [
+     "Hoy estoy contenta.",
+     "Aujourd'hui je suis contente."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ en casa.",
+     "c": [
+      "soy",
+      "estoy"
+     ],
+     "a": 1,
+     "why": "Lieu → estar."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi hermano ___ alto.",
+     "c": [
+      "es",
+      "está"
+     ],
+     "a": 0,
+     "why": "Description durable → ser."
+    },
+    {
+     "t": "mcq",
+     "q": "Hoy ___ muy cansada.",
+     "c": [
+      "soy",
+      "estoy"
+     ],
+     "a": 1,
+     "why": "État du moment → estar."
+    },
+    {
+     "t": "input",
+     "q": "¿Dónde ___ el baño? (estar)",
+     "a": [
+      "está"
+     ],
+     "why": "Lieu → está."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ en clase. (estar)",
+     "a": [
+      "estamos"
+     ],
+     "why": "nosotros → estamos."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Cómo ___ tú?",
+     "c": [
+      "eres",
+      "estás"
+     ],
+     "a": 1,
+     "why": "Comment tu vas → estar."
+    },
+    {
+     "t": "order",
+     "q": "« Mes parents sont en Espagne. »",
+     "a": "Mis padres están en España.",
+     "why": "Lieu → estar : están."
+    },
+    {
+     "t": "read",
+     "text": "¡Hola! Soy Pablo. Soy de Valencia, pero ahora estoy en Londres con mi familia. Estoy un poco cansado, pero estoy muy contento.",
+     "q": "Où est Pablo en ce moment ?",
+     "c": [
+      "à Valence",
+      "à Londres",
+      "à Madrid"
+     ],
+     "a": 1,
+     "why": "ahora estoy en Londres = maintenant je suis à Londres."
+    }
+   ]
+  },
+  {
+   "id": "sg04",
+   "kind": "grammar",
+   "title": "Tener, l'âge et « il y a » (hay)",
+   "emoji": "🎒",
+   "min": 7,
+   "explain": [
+    "**Tener = avoir** : **tengo**, **tienes**, **tiene**, **tenemos**, **tenéis**, **tienen**.",
+    "L'âge se dit avec tener, comme en français : *Tengo dieciséis años.* Et aussi : *tener hambre* (avoir faim), *tener sed* (soif), *tener frío* (froid).",
+    "**Tener que + infinitif** = devoir : *Tengo que estudiar.* (Je dois réviser.)",
+    "**Hay** = il y a, toujours invariable : *Hay un parque.* *Hay muchos alumnos.*"
+   ],
+   "examples": [
+    [
+     "Tengo 16 años.",
+     "J'ai 16 ans."
+    ],
+    [
+     "¿Tienes hermanos?",
+     "Tu as des frères et sœurs ?"
+    ],
+    [
+     "Tengo hambre.",
+     "J'ai faim."
+    ],
+    [
+     "Tengo que irme.",
+     "Je dois y aller."
+    ],
+    [
+     "Hay tres dormitorios.",
+     "Il y a trois chambres."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ quince años.",
+     "c": [
+      "soy",
+      "tengo",
+      "estoy"
+     ],
+     "a": 1,
+     "why": "L'âge → tener : tengo."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi hermana ___ un gato.",
+     "c": [
+      "tiene",
+      "tienes",
+      "tengo"
+     ],
+     "a": 0,
+     "why": "ella → tiene."
+    },
+    {
+     "t": "input",
+     "q": "¿Cuántos años ___ tú? (tener)",
+     "a": [
+      "tienes"
+     ],
+     "why": "tú → tienes."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ que estudiar. (tener)",
+     "a": [
+      "tenemos"
+     ],
+     "why": "nosotros → tenemos."
+    },
+    {
+     "t": "mcq",
+     "q": "« Il y a un problème »",
+     "c": [
+      "Hay un problema.",
+      "Está un problema.",
+      "Tiene un problema."
+     ],
+     "a": 0,
+     "why": "il y a = hay."
+    },
+    {
+     "t": "mcq",
+     "q": "« J'ai soif »",
+     "c": [
+      "Soy sed.",
+      "Tengo sed.",
+      "Estoy sed."
+     ],
+     "a": 1,
+     "why": "tener sed = avoir soif."
+    },
+    {
+     "t": "order",
+     "q": "« Je dois faire mes devoirs. »",
+     "a": "Tengo que hacer los deberes.",
+     "why": "tener que + infinitif."
+    },
+    {
+     "t": "listen",
+     "say": "Tengo dos hermanos y un perro.",
+     "q": "Qu'a cette personne ?",
+     "c": [
+      "deux frères et un chien",
+      "deux sœurs et un chat",
+      "un frère et deux chiens"
+     ],
+     "a": 0,
+     "why": "dos hermanos = deux frères, un perro = un chien."
+    }
+   ]
+  },
+  {
+   "id": "sg05",
+   "kind": "grammar",
+   "title": "Le, la, les : genre et pluriel",
+   "emoji": "📦",
+   "min": 7,
+   "explain": [
+    "**el** (masculin) / **la** (féminin) = le, la. Pluriel : **los** / **las**. Indéfinis : **un**, **una**, **unos**, **unas**.",
+    "En général, **-o** = masculin (*el libro*), **-a** = féminin (*la casa*). Attention aux exceptions : *el día*, *el problema*, *la mano*.",
+    "**Pluriel** : voyelle + **s** (casa → casas) ; consonne + **es** (ciudad → ciudades, profesor → profesores).",
+    "Les adjectifs s'accordent : *un chico alto*, *una chica alta*, *unos chicos altos*."
+   ],
+   "examples": [
+    [
+     "el chico, la chica",
+     "le garçon, la fille"
+    ],
+    [
+     "los libros, las mesas",
+     "les livres, les tables"
+    ],
+    [
+     "un día, una semana",
+     "un jour, une semaine"
+    ],
+    [
+     "Las chicas son simpáticas.",
+     "Les filles sont sympas."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ casa",
+     "c": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "why": "casa (en -a) → féminin : la casa."
+    },
+    {
+     "t": "mcq",
+     "q": "___ libro",
+     "c": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "why": "libro (en -o) → masculin : el libro."
+    },
+    {
+     "t": "mcq",
+     "q": "___ día",
+     "c": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "why": "Exception : el día."
+    },
+    {
+     "t": "input",
+     "q": "una ciudad, dos ___",
+     "a": [
+      "ciudades"
+     ],
+     "why": "Consonne → + es."
+    },
+    {
+     "t": "input",
+     "q": "el profesor, los ___",
+     "a": [
+      "profesores"
+     ],
+     "why": "Consonne → + es."
+    },
+    {
+     "t": "mcq",
+     "q": "« des filles sympas »",
+     "c": [
+      "unas chicas simpáticas",
+      "unos chicas simpáticos",
+      "unas chicas simpáticos"
+     ],
+     "a": 0,
+     "why": "Tout au féminin pluriel."
+    },
+    {
+     "t": "order",
+     "q": "« Les garçons sont grands. »",
+     "a": "Los chicos son altos.",
+     "why": "los + chicos + altos (masculin pluriel)."
+    },
+    {
+     "t": "mcq",
+     "q": "___ problema",
+     "c": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "why": "Exception : el problema (masculin malgré le -a)."
+    }
+   ]
+  },
+  {
+   "id": "sg06",
+   "kind": "grammar",
+   "title": "Le présent : verbes en -ar, -er, -ir",
+   "emoji": "🔁",
+   "min": 8,
+   "explain": [
+    "On enlève **-ar / -er / -ir** et on ajoute la terminaison.",
+    "**-ar** (hablar) : habl**o**, habl**as**, habl**a**, habl**amos**, habl**áis**, habl**an**.",
+    "**-er** (comer) : com**o**, com**es**, com**e**, com**emos**, com**éis**, com**en**.",
+    "**-ir** (vivir) : viv**o**, viv**es**, viv**e**, viv**imos**, viv**ís**, viv**en**.",
+    "Repère : **yo → -o** pour tous. Pas besoin du pronom : *Hablo español* suffit."
+   ],
+   "examples": [
+    [
+     "Hablo un poco de español.",
+     "Je parle un peu espagnol."
+    ],
+    [
+     "¿Dónde vives? Vivo en Lyon.",
+     "Où tu habites ? J'habite à Lyon."
+    ],
+    [
+     "Comemos a las dos.",
+     "On mange à deux heures."
+    ],
+    [
+     "Mis amigos escuchan música.",
+     "Mes amis écoutent de la musique."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ español. (hablar)",
+     "c": [
+      "hablo",
+      "hablas",
+      "habla"
+     ],
+     "a": 0,
+     "why": "yo → -o."
+    },
+    {
+     "t": "input",
+     "q": "Tú ___ mucho. (comer)",
+     "a": [
+      "comes"
+     ],
+     "why": "-er, tú → -es."
+    },
+    {
+     "t": "input",
+     "q": "Ella ___ en Madrid. (vivir)",
+     "a": [
+      "vive"
+     ],
+     "why": "-ir, ella → -e."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ música. (escuchar)",
+     "a": [
+      "escuchamos"
+     ],
+     "why": "-ar, nosotros → -amos."
+    },
+    {
+     "t": "mcq",
+     "q": "Ellos ___ cartas. (escribir)",
+     "c": [
+      "escriben",
+      "escribimos",
+      "escriban"
+     ],
+     "a": 0,
+     "why": "-ir, ellos → -en."
+    },
+    {
+     "t": "mcq",
+     "q": "*Bailas muy bien* veut dire…",
+     "c": [
+      "Tu danses très bien.",
+      "Je danse très bien.",
+      "Il danse très bien."
+     ],
+     "a": 0,
+     "why": "-as → tú."
+    },
+    {
+     "t": "order",
+     "q": "« Nous habitons dans un appartement. »",
+     "a": "Vivimos en un piso.",
+     "why": "vivir → vivimos."
+    },
+    {
+     "t": "read",
+     "text": "Me llamo Inés. Vivo en Sevilla con mis padres. Por la mañana, tomo el autobús. Por la tarde, estudio y escucho música. Mi hermano no estudia: ¡juega a los videojuegos!",
+     "q": "Que fait le frère d'Inés ?",
+     "c": [
+      "Il étudie.",
+      "Il joue aux jeux vidéo.",
+      "Il prend le bus."
+     ],
+     "a": 1,
+     "why": "juega a los videojuegos = il joue aux jeux vidéo."
+    }
+   ]
+  },
+  {
+   "id": "sg07",
+   "kind": "grammar",
+   "title": "Questions et négation",
+   "emoji": "❓",
+   "min": 7,
+   "explain": [
+    "**Négation** : on met simplement **no** devant le verbe. *No hablo alemán.* *No tengo tiempo.*",
+    "**Questions** : on garde l'ordre et on change l'intonation. À l'écrit, deux points : **¿…?** (et **¡…!** pour l'exclamation).",
+    "**Mots interrogatifs** (toujours avec accent) : ¿qué? (quoi), ¿quién? (qui), ¿dónde? (où), ¿cuándo? (quand), ¿cómo? (comment), ¿por qué? (pourquoi), ¿cuánto/s? (combien).",
+    "⚠️ *¿por qué?* = pourquoi ; *porque* = parce que."
+   ],
+   "examples": [
+    [
+     "¿Hablas inglés? No, no hablo inglés.",
+     "Tu parles anglais ? Non."
+    ],
+    [
+     "¿Dónde está mi móvil?",
+     "Où est mon portable ?"
+    ],
+    [
+     "¿Por qué estás triste? Porque…",
+     "Pourquoi tu es triste ? Parce que…"
+    ],
+    [
+     "¿Cuántos años tienes?",
+     "Quel âge as-tu ?"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "« Je ne comprends pas »",
+     "c": [
+      "No entiendo.",
+      "Entiendo no.",
+      "No entiendo no."
+     ],
+     "a": 0,
+     "why": "no + verbe."
+    },
+    {
+     "t": "mcq",
+     "q": "¿___ vives? En Lyon.",
+     "c": [
+      "Qué",
+      "Dónde",
+      "Quién"
+     ],
+     "a": 1,
+     "why": "dónde = où."
+    },
+    {
+     "t": "mcq",
+     "q": "¿___ te llamas? Me llamo Manon.",
+     "c": [
+      "Cómo",
+      "Cuándo",
+      "Cuánto"
+     ],
+     "a": 0,
+     "why": "¿Cómo te llamas? = Comment tu t'appelles ?"
+    },
+    {
+     "t": "mcq",
+     "q": "¿Por qué estudias español? ___ me gusta.",
+     "c": [
+      "Por qué",
+      "Porque"
+     ],
+     "a": 1,
+     "why": "porque = parce que."
+    },
+    {
+     "t": "input",
+     "q": "Yo ___ tengo hermanos. (négation)",
+     "a": [
+      "no"
+     ],
+     "why": "no devant le verbe."
+    },
+    {
+     "t": "mcq",
+     "q": "¿___ es tu profesora? La señora Ruiz.",
+     "c": [
+      "Quién",
+      "Qué",
+      "Dónde"
+     ],
+     "a": 0,
+     "why": "quién = qui."
+    },
+    {
+     "t": "order",
+     "q": "« Quel âge a ton frère ? »",
+     "a": "¿Cuántos años tiene tu hermano?",
+     "why": "¿Cuántos años + tener ?"
+    },
+    {
+     "t": "listen",
+     "say": "¿Cuándo es tu cumpleaños?",
+     "q": "On te demande…",
+     "c": [
+      "ton anniversaire",
+      "ton adresse",
+      "ton âge"
+     ],
+     "a": 0,
+     "why": "cumpleaños = anniversaire, cuándo = quand."
+    }
+   ]
+  },
+  {
+   "id": "sg08",
+   "kind": "grammar",
+   "title": "Gustar : dire ce qu'on aime",
+   "emoji": "❤️",
+   "min": 8,
+   "base": "sg06",
+   "explain": [
+    "*Me gusta* veut dire mot à mot « ça me plaît ». La chose aimée est le sujet : **me gusta** + singulier ou infinitif, **me gustan** + pluriel.",
+    "Les pronoms : **me** (à moi), **te** (à toi), **le** (à lui/elle), **nos**, **os**, **les**. *¿Te gusta el fútbol?*",
+    "Négatif : *No me gusta el pescado.* Plus fort : *me encanta(n)* (j'adore). *Me gusta mucho* (j'aime beaucoup).",
+    "⚠️ Avec un nom, on garde l'article : *Me gusta **la** música* (pas « me gusta música »)."
+   ],
+   "examples": [
+    [
+     "Me gusta el chocolate.",
+     "J'aime le chocolat."
+    ],
+    [
+     "Me gustan los perros.",
+     "J'aime les chiens."
+    ],
+    [
+     "¿Te gusta bailar?",
+     "Tu aimes danser ?"
+    ],
+    [
+     "No me gustan las matemáticas.",
+     "Je n'aime pas les maths."
+    ],
+    [
+     "Me encanta esta canción.",
+     "J'adore cette chanson."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Me ___ la pizza.",
+     "c": [
+      "gusta",
+      "gustan"
+     ],
+     "a": 0,
+     "why": "la pizza = singulier → gusta."
+    },
+    {
+     "t": "mcq",
+     "q": "Me ___ los gatos.",
+     "c": [
+      "gusta",
+      "gustan"
+     ],
+     "a": 1,
+     "why": "los gatos = pluriel → gustan."
+    },
+    {
+     "t": "mcq",
+     "q": "¿___ gusta el cine? (à toi)",
+     "c": [
+      "Me",
+      "Te",
+      "Le"
+     ],
+     "a": 1,
+     "why": "à toi → te."
+    },
+    {
+     "t": "mcq",
+     "q": "Me gusta ___ . (lire)",
+     "c": [
+      "leer",
+      "leo",
+      "leyendo"
+     ],
+     "a": 0,
+     "why": "Avec un verbe → infinitif."
+    },
+    {
+     "t": "input",
+     "q": "No me ___ las series de terror. (gustar)",
+     "a": [
+      "gustan"
+     ],
+     "why": "las series = pluriel → gustan."
+    },
+    {
+     "t": "mcq",
+     "q": "« J'adore la musique »",
+     "c": [
+      "Me encanta la música.",
+      "Yo encanto la música.",
+      "Me encanta música."
+     ],
+     "a": 0,
+     "why": "encantar se construit comme gustar, avec l'article."
+    },
+    {
+     "t": "order",
+     "q": "« Ma sœur aime les chevaux. »",
+     "a": "A mi hermana le gustan los caballos.",
+     "why": "A + personne + le gustan + pluriel."
+    },
+    {
+     "t": "listen",
+     "say": "No me gusta el fútbol, pero me encanta el baloncesto.",
+     "q": "Qu'est-ce que la personne adore ?",
+     "c": [
+      "le foot",
+      "le basket",
+      "le tennis"
+     ],
+     "a": 1,
+     "why": "me encanta el baloncesto = j'adore le basket."
+    }
+   ]
+  },
+  {
+   "id": "sg09",
+   "kind": "grammar",
+   "title": "Présent irrégulier : ie, ue et les « yo -go »",
+   "emoji": "🌀",
+   "min": 9,
+   "base": "sg06",
+   "explain": [
+    "Certains verbes changent de voyelle **sauf avec nosotros et vosotros** (verbes « en botte ») : **e → ie** : querer → qu**ie**ro, qu**ie**res… quer**e**mos. **o → ue** : poder → p**ue**do, dormir → d**ue**rmo. Aussi *jugar* → j**ue**go.",
+    "Les verbes **en -go à la 1re personne** : hacer → ha**go**, tener → ten**go**, salir → sal**go**, poner → pon**go**, venir → ven**go**.",
+    "**Ir** (aller) est totalement irrégulier : **voy**, **vas**, **va**, **vamos**, **vais**, **van**.",
+    "Ces verbes sont partout au quotidien : ça vaut le coup de les apprendre par cœur !"
+   ],
+   "examples": [
+    [
+     "Quiero un café.",
+     "Je veux un café."
+    ],
+    [
+     "¿Puedes ayudarme?",
+     "Tu peux m'aider ?"
+    ],
+    [
+     "Duermo ocho horas.",
+     "Je dors huit heures."
+    ],
+    [
+     "Hago los deberes.",
+     "Je fais mes devoirs."
+    ],
+    [
+     "Voy al instituto en bici.",
+     "Je vais au lycée à vélo."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Yo ___ ir al cine. (querer)",
+     "c": [
+      "quero",
+      "quiero",
+      "querro"
+     ],
+     "a": 1,
+     "why": "e → ie : quiero."
+    },
+    {
+     "t": "mcq",
+     "q": "Nosotros ___ salir. (poder)",
+     "c": [
+      "puedemos",
+      "podemos"
+     ],
+     "a": 1,
+     "why": "nosotros garde le o : podemos."
+    },
+    {
+     "t": "input",
+     "q": "Yo ___ los deberes. (hacer)",
+     "a": [
+      "hago"
+     ],
+     "why": "hacer → hago."
+    },
+    {
+     "t": "input",
+     "q": "Yo ___ al instituto a pie. (ir)",
+     "a": [
+      "voy"
+     ],
+     "why": "ir → voy."
+    },
+    {
+     "t": "mcq",
+     "q": "Mi hermano ___ mucho. (dormir)",
+     "c": [
+      "duerme",
+      "dorme",
+      "duermo"
+     ],
+     "a": 0,
+     "why": "o → ue, él → duerme."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Adónde ___ vosotros?",
+     "c": [
+      "vais",
+      "vamos",
+      "van"
+     ],
+     "a": 0,
+     "why": "vosotros → vais."
+    },
+    {
+     "t": "input",
+     "q": "Yo ___ de casa a las siete. (salir)",
+     "a": [
+      "salgo"
+     ],
+     "why": "salir → salgo."
+    },
+    {
+     "t": "order",
+     "q": "« Je joue au foot le samedi. »",
+     "a": "Juego al fútbol los sábados.",
+     "why": "jugar → juego (u → ue)."
+    }
+   ]
+  },
+  {
+   "id": "sg10",
+   "kind": "grammar",
+   "title": "Le futur proche : ir a + infinitif",
+   "emoji": "🚀",
+   "min": 6,
+   "base": "sg09",
+   "explain": [
+    "Pour parler de ce qu'on **va faire** : **ir a + infinitif**. *Voy a estudiar.* (Je vais réviser.)",
+    "Conjugue seulement **ir** : voy a, vas a, va a, vamos a, vais a, van a. N'oublie pas le **a** !",
+    "Mots utiles : mañana (demain), esta tarde (cet après-midi), esta noche (ce soir), el fin de semana (le week-end), el año que viene (l'année prochaine).",
+    "*¡Vamos a…!* sert aussi à proposer : *¡Vamos a la playa!* (Allons à la plage !)"
+   ],
+   "examples": [
+    [
+     "Mañana voy a estudiar.",
+     "Demain je vais réviser."
+    ],
+    [
+     "¿Qué vas a hacer esta noche?",
+     "Qu'est-ce que tu vas faire ce soir ?"
+    ],
+    [
+     "Vamos a ver una película.",
+     "On va regarder un film."
+    ],
+    [
+     "Va a llover.",
+     "Il va pleuvoir."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Mañana ___ a jugar al tenis.",
+     "c": [
+      "voy",
+      "soy",
+      "estoy"
+     ],
+     "a": 0,
+     "why": "ir a → voy a."
+    },
+    {
+     "t": "mcq",
+     "q": "Esta noche vamos ___ ver una serie.",
+     "c": [
+      "a",
+      "de",
+      "—"
+     ],
+     "a": 0,
+     "why": "ir a + infinitif : n'oublie pas le a."
+    },
+    {
+     "t": "input",
+     "q": "¿Qué ___ a hacer tú el sábado? (ir)",
+     "a": [
+      "vas"
+     ],
+     "why": "tú → vas."
+    },
+    {
+     "t": "input",
+     "q": "Mis amigos ___ a venir. (ir)",
+     "a": [
+      "van"
+     ],
+     "why": "ellos → van."
+    },
+    {
+     "t": "mcq",
+     "q": "« Il va pleuvoir »",
+     "c": [
+      "Va a llover.",
+      "Va llover.",
+      "Es a llover."
+     ],
+     "a": 0,
+     "why": "va a + llover."
+    },
+    {
+     "t": "order",
+     "q": "« Je vais faire mes devoirs ce soir. »",
+     "a": "Voy a hacer los deberes esta noche.",
+     "why": "voy a + hacer."
+    },
+    {
+     "t": "listen",
+     "say": "El fin de semana voy a visitar a mis abuelos.",
+     "q": "Que va faire la personne ce week-end ?",
+     "c": [
+      "voir ses grands-parents",
+      "aller à la plage",
+      "réviser"
+     ],
+     "a": 0,
+     "why": "visitar a mis abuelos = rendre visite à ses grands-parents."
+    },
+    {
+     "t": "mcq",
+     "q": "*¡Vamos a la playa!* veut dire…",
+     "c": [
+      "Allons à la plage !",
+      "Nous sommes à la plage !",
+      "Il y a une plage !"
+     ],
+     "a": 0,
+     "why": "¡Vamos a…! = allons…"
+    }
+   ]
+  },
+  {
+   "id": "sg11",
+   "kind": "grammar",
+   "title": "Le passé composé : he hablado",
+   "emoji": "⏪",
+   "min": 9,
+   "explain": [
+    "Pour ce qui s'est passé **aujourd'hui, cette semaine, déjà, jamais** : **haber + participe**. *Hoy he comido paella.*",
+    "**Haber** : **he**, **has**, **ha**, **hemos**, **habéis**, **han**. Toujours haber, jamais « ser » ou « estar » (même pour aller : *he ido*).",
+    "**Participes** : -ar → **-ado** (hablado), -er/-ir → **-ido** (comido, vivido).",
+    "Irréguliers fréquents : hacer → **hecho**, ver → **visto**, escribir → **escrito**, decir → **dicho**, poner → **puesto**, volver → **vuelto**."
+   ],
+   "examples": [
+    [
+     "Hoy he estudiado mucho.",
+     "Aujourd'hui j'ai beaucoup révisé."
+    ],
+    [
+     "¿Has visto la película?",
+     "Tu as vu le film ?"
+    ],
+    [
+     "Esta semana hemos ido al cine.",
+     "Cette semaine on est allés au cinéma."
+    ],
+    [
+     "Nunca he estado en México.",
+     "Je ne suis jamais allée au Mexique."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Hoy ___ comido pizza.",
+     "c": [
+      "he",
+      "soy",
+      "estoy"
+     ],
+     "a": 0,
+     "why": "Passé composé → haber : he."
+    },
+    {
+     "t": "input",
+     "q": "hablar → participe : ___",
+     "a": [
+      "hablado"
+     ],
+     "why": "-ar → -ado."
+    },
+    {
+     "t": "input",
+     "q": "vivir → participe : ___",
+     "a": [
+      "vivido"
+     ],
+     "why": "-ir → -ido."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Has ___ mi móvil? (ver)",
+     "c": [
+      "veído",
+      "visto",
+      "vido"
+     ],
+     "a": 1,
+     "why": "ver → visto (irrégulier)."
+    },
+    {
+     "t": "mcq",
+     "q": "Esta mañana ___ ido al instituto.",
+     "c": [
+      "he",
+      "soy",
+      "estoy"
+     ],
+     "a": 0,
+     "why": "Même avec ir → haber : he ido."
+    },
+    {
+     "t": "input",
+     "q": "Nosotros ___ terminado. (haber)",
+     "a": [
+      "hemos"
+     ],
+     "why": "nosotros → hemos."
+    },
+    {
+     "t": "mcq",
+     "q": "hacer → participe",
+     "c": [
+      "hacido",
+      "hecho",
+      "hacho"
+     ],
+     "a": 1,
+     "why": "hacer → hecho."
+    },
+    {
+     "t": "order",
+     "q": "« Cette semaine, j'ai beaucoup travaillé. »",
+     "a": "Esta semana he trabajado mucho.",
+     "why": "he + trabajado."
+    }
+   ]
+  },
+  {
+   "id": "sg12",
+   "kind": "grammar",
+   "title": "En ce moment : estar + gérondif",
+   "emoji": "⏳",
+   "min": 7,
+   "base": "sg03",
+   "explain": [
+    "Pour dire ce qu'on est **en train de faire** : **estar + gérondif**. *Estoy estudiando.* (Je suis en train de réviser.)",
+    "**Gérondif** : -ar → **-ando** (hablando), -er/-ir → **-iendo** (comiendo, viviendo).",
+    "Quelques irréguliers : leer → **leyendo**, dormir → **durmiendo**, decir → **diciendo**.",
+    "Mots-signaux : ahora (maintenant), en este momento (en ce moment), ¡Mira! (Regarde !)."
+   ],
+   "examples": [
+    [
+     "Estoy viendo una serie.",
+     "Je regarde une série (là)."
+    ],
+    [
+     "¿Qué estás haciendo?",
+     "Qu'est-ce que tu fais ?"
+    ],
+    [
+     "Mi padre está cocinando.",
+     "Mon père est en train de cuisiner."
+    ],
+    [
+     "¡Mira! Está nevando.",
+     "Regarde ! Il neige."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Ahora ___ comiendo.",
+     "c": [
+      "estoy",
+      "soy",
+      "tengo"
+     ],
+     "a": 0,
+     "why": "estar + gérondif."
+    },
+    {
+     "t": "input",
+     "q": "hablar → gérondif : ___",
+     "a": [
+      "hablando"
+     ],
+     "why": "-ar → -ando."
+    },
+    {
+     "t": "input",
+     "q": "escribir → gérondif : ___",
+     "a": [
+      "escribiendo"
+     ],
+     "why": "-ir → -iendo."
+    },
+    {
+     "t": "mcq",
+     "q": "leer → gérondif",
+     "c": [
+      "leiendo",
+      "leyendo",
+      "leando"
+     ],
+     "a": 1,
+     "why": "Irrégulier : leyendo."
+    },
+    {
+     "t": "mcq",
+     "q": "¿Qué ___ haciendo vosotros?",
+     "c": [
+      "estáis",
+      "estamos",
+      "están"
+     ],
+     "a": 0,
+     "why": "vosotros → estáis."
+    },
+    {
+     "t": "mcq",
+     "q": "« Ma mère est en train de dormir »",
+     "c": [
+      "Mi madre está durmiendo.",
+      "Mi madre es durmiendo.",
+      "Mi madre está dormiendo."
+     ],
+     "a": 0,
+     "why": "dormir → durmiendo (o → u)."
+    },
+    {
+     "t": "order",
+     "q": "« Nous sommes en train d'écouter de la musique. »",
+     "a": "Estamos escuchando música.",
+     "why": "estamos + escuchando."
+    },
+    {
+     "t": "listen",
+     "say": "Estoy esperando el autobús.",
+     "q": "Que fait la personne ?",
+     "c": [
+      "Elle attend le bus.",
+      "Elle prend le bus.",
+      "Elle rate le bus."
+     ],
+     "a": 0,
+     "why": "esperar = attendre."
+    }
+   ]
+  }
+ ]
+}

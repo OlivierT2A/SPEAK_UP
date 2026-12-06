@@ -1,0 +1,235 @@
+{
+ "title": "Test final – Étape 2",
+ "intro": "20 questions sur toute l'étape. Pas de correction pendant le test : tout s'affiche à la fin. Il faut 70 % pour valider l'étape.",
+ "pass": 0.7,
+ "questions": [
+  {
+   "t": "input",
+   "ref": "e2g01",
+   "q": "bring → ___ (prétérit)",
+   "a": [
+    "brought"
+   ],
+   "why": "bring → brought."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g01",
+   "q": "She ___ her job last year.",
+   "c": [
+    "leaves",
+    "left",
+    "has left"
+   ],
+   "a": 1,
+   "why": "last year → prétérit : left."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g02",
+   "q": "I ___ when you called.",
+   "c": [
+    "slept",
+    "was sleeping",
+    "have slept"
+   ],
+   "a": 1,
+   "why": "Action en cours → was sleeping."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g03",
+   "q": "Have you ___ been to Ireland?",
+   "c": [
+    "ever",
+    "yet",
+    "ago"
+   ],
+   "a": 0,
+   "why": "Expérience → ever."
+  },
+  {
+   "t": "input",
+   "ref": "e2g03",
+   "q": "go → participe passé : ___",
+   "a": [
+    "gone",
+    "been"
+   ],
+   "why": "go, went, gone."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g04",
+   "q": "I've lived here ___ 2018.",
+   "c": [
+    "for",
+    "since",
+    "ago"
+   ],
+   "a": 1,
+   "why": "since + date."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g04",
+   "q": "We met three years ___ .",
+   "c": [
+    "ago",
+    "since",
+    "for"
+   ],
+   "a": 0,
+   "why": "ago + prétérit."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g05",
+   "q": "Look at the sky! It ___ snow.",
+   "c": [
+    "is going to",
+    "will to"
+   ],
+   "a": 0,
+   "why": "Prédiction évidente → going to."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g06",
+   "q": "This is the ___ film I've ever seen.",
+   "c": [
+    "worse",
+    "worst",
+    "baddest"
+   ],
+   "a": 1,
+   "why": "bad → the worst."
+  },
+  {
+   "t": "input",
+   "ref": "e2g06",
+   "q": "Paris is more expensive ___ Lyon.",
+   "a": [
+    "than"
+   ],
+   "why": "comparatif + than."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g07",
+   "q": "You ___ wear a uniform at my school, it's optional.",
+   "c": [
+    "mustn't",
+    "don't have to"
+   ],
+   "a": 1,
+   "why": "Pas obligatoire → don't have to."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g07",
+   "q": "You look ill. You ___ see a doctor.",
+   "c": [
+    "should",
+    "might",
+    "could to"
+   ],
+   "a": 0,
+   "why": "Conseil → should."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g08",
+   "q": "How ___ time do we have?",
+   "c": [
+    "many",
+    "much"
+   ],
+   "a": 1,
+   "why": "time = indénombrable → much."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g09",
+   "q": "I ___ to be afraid of dogs, but now I love them.",
+   "c": [
+    "use",
+    "used",
+    "am used"
+   ],
+   "a": 1,
+   "why": "used to = avant (plus maintenant)."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g10",
+   "q": "If you ___ late, the teacher will be angry.",
+   "c": [
+    "will be",
+    "are"
+   ],
+   "a": 1,
+   "why": "If + présent."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g11",
+   "q": "The woman ___ lives next door is a doctor.",
+   "c": [
+    "which",
+    "who",
+    "whose"
+   ],
+   "a": 1,
+   "why": "Personne → who."
+  },
+  {
+   "t": "mcq",
+   "ref": "e2g12",
+   "q": "I enjoy ___ new people.",
+   "c": [
+    "to meet",
+    "meeting"
+   ],
+   "a": 1,
+   "why": "enjoy + -ing."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "*However* =",
+   "c": [
+    "cependant",
+    "par exemple",
+    "de plus"
+   ],
+   "a": 0,
+   "why": "however = cependant."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« un stage »",
+   "c": [
+    "an internship",
+    "a stage",
+    "a training job"
+   ],
+   "a": 0,
+   "why": "stage = internship (faux ami : a stage = une scène)."
+  },
+  {
+   "t": "listen",
+   "ref": "vocab",
+   "say": "In my opinion, we should recycle more.",
+   "q": "Que pense la personne ?",
+   "c": [
+    "Qu'on devrait recycler plus.",
+    "Que le recyclage est inutile.",
+    "Qu'on recycle trop."
+   ],
+   "a": 0,
+   "why": "we should recycle more = on devrait recycler plus."
+  }
+ ]
+}

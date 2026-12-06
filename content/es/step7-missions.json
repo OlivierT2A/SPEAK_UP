@@ -1,0 +1,214 @@
+{
+ "lessons": [
+  {
+   "id": "s3m1",
+   "kind": "mission",
+   "title": "Mission : tu futuro ideal",
+   "emoji": "🔮",
+   "min": 13,
+   "after": "s3g02",
+   "intro": "Parler de ton avenir : futuro, condicional, me gustaría.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Dentro de diez años, viviré en Barcelona y trabajaré como arquitecta. Me gustaría diseñar edificios ecológicos. Si tuviera tiempo, también haría un voluntariado en Latinoamérica. Sé que no será fácil, pero lo intentaré. — Laura, 17 años",
+     "q": "Quel métier Laura veut-elle faire ?",
+     "c": [
+      "architecte",
+      "professeure",
+      "médecin"
+     ],
+     "a": 0,
+     "why": "trabajaré como arquitecta."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Dentro de diez años, viviré en Barcelona y trabajaré como arquitecta. Me gustaría diseñar edificios ecológicos. Si tuviera tiempo, también haría un voluntariado en Latinoamérica. Sé que no será fácil, pero lo intentaré. — Laura, 17 años",
+     "q": "Que ferait-elle si elle avait le temps ?",
+     "c": [
+      "du bénévolat en Amérique latine",
+      "un tour du monde",
+      "des études de médecine"
+     ],
+     "a": 0,
+     "why": "haría un voluntariado en Latinoamérica."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Después del bachillerato, estudiaré idiomas. Me encantaría trabajar en una organización internacional.",
+     "q": "Que fera la personne après le bac ?",
+     "c": [
+      "des études de langues",
+      "du sport",
+      "rien"
+     ],
+     "a": 0,
+     "why": "estudiaré idiomas."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "« ¿Cómo será tu vida dentro de diez años? » Écris 100 à 120 mots (futur, conditionnel, me gustaría).",
+     "hints": [
+      "Dentro de diez años,…",
+      "Viviré en…",
+      "Trabajaré como…",
+      "Me gustaría…",
+      "Si pudiera,…",
+      "Creo que…"
+     ],
+     "model": "Dentro de diez años, tendré veintisiete años. Creo que viviré en una ciudad grande, quizás Madrid o Montreal. Trabajaré como periodista porque me encanta escribir y descubrir el mundo. Me gustaría viajar mucho y hablar varios idiomas. Tendré un piso pequeño con un balcón y un gato. Los fines de semana, saldré con mis amigos o iré al teatro. Si pudiera, también haría un voluntariado en una ONG. Sé que no será fácil, pero haré todo lo posible para conseguirlo.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Réponds à voix haute aux questions d'une conseillère d'orientation.",
+     "questions": [
+      "¿Qué estudiarás después del bachillerato?",
+      "¿Dónde te gustaría vivir?",
+      "¿Qué harías si tuvieras un año libre?"
+     ],
+     "model": "Estudiaré idiomas. Me gustaría vivir en España. Si tuviera un año libre, viajaría por América Latina."
+    }
+   ]
+  },
+  {
+   "id": "s3m2",
+   "kind": "mission",
+   "title": "Mission : dar consejos",
+   "emoji": "📣",
+   "min": 12,
+   "after": "s3g07",
+   "intro": "Donner des conseils et des ordres : impératif affirmatif et négatif.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Consejos para un examen: Duerme bien la noche anterior. No estudies toda la noche. Desayuna algo sano. Llega temprano y no te pongas nervioso. Lee todas las preguntas antes de empezar.",
+     "q": "Que ne faut-il pas faire ?",
+     "c": [
+      "étudier toute la nuit",
+      "bien dormir",
+      "prendre un petit-déj"
+     ],
+     "a": 0,
+     "why": "No estudies toda la noche."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Si vas a Madrid, visita el Prado y no olvides probar los churros con chocolate.",
+     "q": "Que faut-il goûter ?",
+     "c": [
+      "des churros au chocolat",
+      "une paella",
+      "des tapas"
+     ],
+     "a": 0,
+     "why": "probar los churros con chocolate."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Une amie espagnole stresse pour le bac de français. Écris-lui 6 conseils (3 à l'impératif affirmatif, 3 au négatif).",
+     "hints": [
+      "Organiza…",
+      "Duerme…",
+      "Haz…",
+      "No te preocupes…",
+      "No estudies…",
+      "No olvides…"
+     ],
+     "model": "¡Hola, Marta! Tranquila, todo va a salir bien. Organiza tu tiempo y haz un plan de revisiones. Duerme por lo menos ocho horas. Haz deporte para relajarte. No estudies hasta las tres de la mañana y no te compares con los demás. No olvides comer bien. ¡Ánimo, tú puedes!",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "EO",
+     "prompt": "Donne à voix haute 5 conseils à un élève espagnol qui arrive dans ta ville.",
+     "model": "Ve al centro en tranvía. Visita el museo. No vayas al restaurante de la estación. Prueba la comida típica. No te pierdas el mercado del domingo."
+    }
+   ]
+  },
+  {
+   "id": "s3m3",
+   "kind": "mission",
+   "title": "Mission : debate sobre las redes",
+   "emoji": "🗣️",
+   "min": 14,
+   "after": "s3g06",
+   "intro": "Argumenter avec le subjonctif : no creo que, es importante que, para que.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Según un estudio reciente, los jóvenes españoles pasan una media de cinco horas al día en las redes sociales. Muchos psicólogos piensan que es importante que los padres hablen con sus hijos y que las escuelas enseñen a usar internet de forma responsable. Sin embargo, no creen que prohibir los móviles sea la solución.",
+     "q": "Combien de temps les jeunes passent-ils sur les réseaux ?",
+     "c": [
+      "5 heures par jour",
+      "2 heures par jour",
+      "5 heures par semaine"
+     ],
+     "a": 0,
+     "why": "cinco horas al día."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Según un estudio reciente, los jóvenes españoles pasan una media de cinco horas al día en las redes sociales. Muchos psicólogos piensan que es importante que los padres hablen con sus hijos y que las escuelas enseñen a usar internet de forma responsable. Sin embargo, no creen que prohibir los móviles sea la solución.",
+     "q": "Selon les psychologues, interdire les portables…",
+     "c": [
+      "n'est pas la solution",
+      "est indispensable",
+      "est déjà fait"
+     ],
+     "a": 0,
+     "why": "no creen que prohibir los móviles sea la solución."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "No creo que las redes sean malas. El problema es que no sabemos desconectar.",
+     "q": "Quel est le problème selon la personne ?",
+     "c": [
+      "On ne sait pas se déconnecter.",
+      "Les réseaux sont mauvais.",
+      "Internet est trop cher."
+     ],
+     "a": 0,
+     "why": "no sabemos desconectar."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "« ¿Hay que prohibir los móviles en el instituto? » Donne ton avis en 120 à 150 mots, avec au moins 2 subjonctifs et 4 connecteurs.",
+     "hints": [
+      "En primer lugar,…",
+      "Por una parte,…",
+      "Por otra parte,…",
+      "No creo que…",
+      "Es importante que…",
+      "Para concluir,…"
+     ],
+     "model": "En primer lugar, hay que reconocer que el móvil es una herramienta útil: nos permite buscar información y comunicarnos. Por una parte, entiendo que los profesores quieran prohibirlo, porque muchos alumnos se distraen en clase. Por otra parte, no creo que la prohibición total sea la solución. Es importante que aprendamos a usarlo de forma responsable. Por ejemplo, el instituto podría organizar talleres para que los alumnos conozcan los riesgos de las redes. Además, los profesores podrían usar el móvil en algunas actividades. Para concluir, pienso que hay que educar en lugar de prohibir.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Débat : réponds à voix haute à un camarade espagnol.",
+     "questions": [
+      "Yo creo que hay que prohibir las redes a los menores. ¿Qué opinas?",
+      "¿Por qué?",
+      "¿Qué propones tú?"
+     ],
+     "model": "No estoy de acuerdo. No creo que prohibir sea útil. Es importante que los jóvenes aprendan a usarlas bien. Propongo talleres en el instituto."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "title": "Test de placement – Espagnol",
+ "intro": "20 questions, de la plus facile à la plus difficile (jusqu'au niveau première). Ce n'est pas une note : ça sert juste à savoir par où commencer. Si tu ne sais pas, appuie sur « Je ne sais pas » — c'est une vraie réponse, et ça nous aide.",
+ "questions": [
+  {
+   "t": "mcq",
+   "skill": "saluer",
+   "ref": "sv01",
+   "q": "Comment dit-on « Merci » ?",
+   "c": [
+    "Gracias",
+    "Hola",
+    "Adiós"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "les nombres",
+   "ref": "sv02",
+   "q": "Quel nombre est « siete » ?",
+   "c": [
+    "6",
+    "7",
+    "10"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "dire « je suis »",
+   "ref": "sg02",
+   "q": "« Je suis française » se dit…",
+   "c": [
+    "Soy francesa.",
+    "Tengo francesa.",
+    "Estoy francesa."
+   ],
+   "a": 0
+  },
+  {
+   "t": "listen",
+   "skill": "comprendre un prénom à l'oral",
+   "ref": "sg01",
+   "say": "Hola, me llamo Javier.",
+   "q": "Comment s'appelle la personne ?",
+   "c": [
+    "Javier",
+    "Xavier",
+    "Héctor"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "dire son âge",
+   "ref": "sg04",
+   "q": "« J'ai 16 ans »",
+   "c": [
+    "Soy 16 años.",
+    "Tengo 16 años.",
+    "Estoy 16 años."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "ser ou estar",
+   "ref": "sg03",
+   "q": "Hoy ___ muy cansada.",
+   "c": [
+    "soy",
+    "estoy",
+    "tengo"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "le genre des mots",
+   "ref": "sg05",
+   "q": "___ casa es grande.",
+   "c": [
+    "El",
+    "La",
+    "Los"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "le présent",
+   "ref": "sg06",
+   "q": "Nosotros ___ en Lyon. (vivir)",
+   "c": [
+    "vivo",
+    "vivimos",
+    "viven"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "poser une question",
+   "ref": "sg07",
+   "q": "¿___ vives? En París.",
+   "c": [
+    "Qué",
+    "Dónde",
+    "Cuándo"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "gustar",
+   "ref": "sg08",
+   "q": "Me ___ los perros.",
+   "c": [
+    "gusta",
+    "gustan",
+    "gusto"
+   ],
+   "a": 1
+  },
+  {
+   "t": "read",
+   "skill": "lire un petit texte",
+   "ref": "sg06",
+   "text": "Lucía vive en Sevilla. Va al instituto en bici. Le gusta mucho la música, pero no le gusta el deporte.",
+   "q": "Qu'est-ce que Lucía n'aime pas ?",
+   "c": [
+    "la musique",
+    "le sport",
+    "le vélo"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "les verbes irréguliers",
+   "ref": "sg09",
+   "q": "Yo ___ mis deberes. (hacer)",
+   "c": [
+    "hacio",
+    "hago",
+    "haco"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "le futur proche",
+   "ref": "sg10",
+   "q": "Mañana ___ a estudiar.",
+   "c": [
+    "voy",
+    "soy",
+    "he"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "le passé composé",
+   "ref": "sg11",
+   "q": "Hoy ___ comido paella.",
+   "c": [
+    "he",
+    "soy",
+    "estoy"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "estar + gérondif",
+   "ref": "sg12",
+   "q": "Ahora estoy ___ una serie.",
+   "c": [
+    "ver",
+    "viendo",
+    "visto"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "skill": "indefinido",
+   "ref": "s2g04",
+   "q": "Ayer yo ___ al cine con Ana.",
+   "c": [
+    "fui",
+    "iba",
+    "voy"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "imperfecto",
+   "ref": "s2g05",
+   "q": "Cuando era pequeña, ___ en Sevilla.",
+   "c": [
+    "vivía",
+    "viví",
+    "vivo"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "futuro",
+   "ref": "s3g01",
+   "q": "El año que viene, nosotros ___ a México.",
+   "c": [
+    "iremos",
+    "iríamos",
+    "fuimos"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "condicional",
+   "ref": "s3g02",
+   "q": "Me ___ trabajar en un hospital.",
+   "c": [
+    "gustaría",
+    "gusto",
+    "gustó"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "skill": "subjuntivo",
+   "ref": "s3g05",
+   "q": "Quiero que tú ___ conmigo.",
+   "c": [
+    "vengas",
+    "vienes",
+    "venir"
+   ],
+   "a": 0
+  }
+ ],
+ "bands": [
+  {
+   "max": 4,
+   "title": "On démarre au tout début, tranquillement.",
+   "msg": "Parfait pour poser des bases solides : les sons, se présenter, les nombres. Chaque leçon dure 5 à 10 minutes.",
+   "start": {
+    "grammar": "sg01",
+    "vocab": "sv01"
+   },
+   "level": "es1"
+  },
+  {
+   "max": 8,
+   "title": "Tu as déjà des réflexes : on accélère un peu.",
+   "msg": "On saute les toutes premières leçons (tu pourras toujours y revenir) et on commence par tener, les articles et le présent.",
+   "start": {
+    "grammar": "sg04",
+    "vocab": "sv05"
+   },
+   "level": "es1"
+  },
+  {
+   "max": 11,
+   "title": "Les bases sont là : on attaque la 2e moitié du rattrapage.",
+   "msg": "On commence par les questions et gustar, puis les verbes irréguliers. Le vocabulaire démarre au lycée et à la maison.",
+   "start": {
+    "grammar": "sg07",
+    "vocab": "sv08"
+   },
+   "level": "es1"
+  },
+  {
+   "max": 14,
+   "title": "Tu as un bon niveau de base !",
+   "msg": "On termine le rattrapage par le futur proche, le passé composé et le présent continu, puis tu peux passer le test final de l'étape.",
+   "start": {
+    "grammar": "sg10",
+    "vocab": "sv14"
+   },
+   "level": "es1"
+  },
+  {
+   "max": 17,
+   "level": "es2",
+   "title": "Les bases sont là : direction le niveau seconde !",
+   "msg": "On démarre l'étape 6 (niveau seconde) avec les temps du passé ; les points du test qui ont coincé seront glissés dans tes objectifs du jour.",
+   "start": {
+    "grammar": "s2g01",
+    "vocab": "s2v01"
+   }
+  },
+  {
+   "max": 20,
+   "level": "es3",
+   "title": "Très bon niveau : on attaque directement la première !",
+   "msg": "On démarre l'étape 7 (niveau première) : futur, conditionnel, subjonctif. Les points qui ont coincé seront repris au fil des jours.",
+   "start": {
+    "grammar": "s3g01",
+    "vocab": "s3v01"
+   }
+  }
+ ]
+}

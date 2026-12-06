@@ -1,0 +1,211 @@
+{
+ "lessons": [
+  {
+   "id": "e3m1",
+   "kind": "mission",
+   "title": "Mission : débat sur la vie privée en ligne",
+   "emoji": "🔐",
+   "min": 14,
+   "after": "e3g03",
+   "intro": "Comprendre un article, puis argumenter avec des connecteurs. Axe : espace privé et espace public.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Every day, teenagers share photos, locations and opinions online. Most of them think their data is safe, but it has been estimated that a typical app collects information from your phone more than 100 times a day. Experts advise young people to check their privacy settings and to think twice before posting.",
+     "q": "Que conseillent les experts ?",
+     "c": [
+      "supprimer les réseaux sociaux",
+      "vérifier les paramètres de confidentialité",
+      "ne plus utiliser de téléphone"
+     ],
+     "a": 1,
+     "why": "check their privacy settings."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Every day, teenagers share photos, locations and opinions online. Most of them think their data is safe, but it has been estimated that a typical app collects information from your phone more than 100 times a day. Experts advise young people to check their privacy settings and to think twice before posting.",
+     "q": "Combien de fois par jour une appli collecte-t-elle des infos ?",
+     "c": [
+      "plus de 10 fois",
+      "plus de 100 fois",
+      "une fois"
+     ],
+     "a": 1,
+     "why": "more than 100 times a day."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "I don't mind sharing photos with my friends, but I would never post my address. In my opinion, schools should teach us how to protect our data.",
+     "q": "Que devrait faire l'école selon la personne ?",
+     "c": [
+      "interdire les téléphones",
+      "apprendre à protéger ses données",
+      "publier des photos"
+     ],
+     "a": 1,
+     "why": "schools should teach us how to protect our data."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "« Should teenagers be allowed to post whatever they want online? » Rédige un paragraphe argumenté de 120 à 150 mots, avec au moins 4 connecteurs.",
+     "hints": [
+      "It could be argued that…",
+      "On the one hand,…",
+      "On the other hand,…",
+      "Furthermore,…",
+      "Nevertheless,…",
+      "In conclusion,…"
+     ],
+     "model": "It could be argued that teenagers should be free to express themselves online. On the one hand, social media allow them to share their passions and to stay in touch with friends. Furthermore, learning to use these tools is essential nowadays. On the other hand, many young people do not realise that their posts can be seen by anyone and stay online forever. A photo posted at fifteen might be found by an employer ten years later. Nevertheless, banning everything would not be the solution. In conclusion, I believe teenagers should be allowed to post, provided that they are taught how to protect their privacy.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Débat : réponds à voix haute aux arguments d'un camarade anglais.",
+     "questions": [
+      "I think parents should check their kids' phones. What do you think?",
+      "But isn't it dangerous to post photos?",
+      "What would you do if someone posted a photo of you without asking?"
+     ],
+     "model": "I partly disagree. Parents should talk with their children rather than spy on them. Posting can be dangerous, so we need to be careful. If someone posted a photo of me without asking, I would ask them to delete it."
+    }
+   ]
+  },
+  {
+   "id": "e3m2",
+   "kind": "mission",
+   "title": "Mission : rapporter une interview",
+   "emoji": "🎙️",
+   "min": 13,
+   "after": "e3g05",
+   "intro": "Écouter une interview puis la rapporter : discours rapporté et pluperfect.",
+   "ex": [
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "I started painting when I was twelve. I had never been to a museum before, but one day my teacher took us to the Tate. Next year, I will open my own gallery.",
+     "q": "Quand a-t-elle commencé à peindre ?",
+     "c": [
+      "à 12 ans",
+      "à 20 ans",
+      "l'an dernier"
+     ],
+     "a": 0,
+     "why": "when I was twelve."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "I started painting when I was twelve. I had never been to a museum before, but one day my teacher took us to the Tate. Next year, I will open my own gallery.",
+     "q": "Quel est son projet ?",
+     "c": [
+      "ouvrir sa galerie",
+      "devenir prof",
+      "visiter la Tate"
+     ],
+     "a": 0,
+     "why": "I will open my own gallery."
+    },
+    {
+     "t": "mcq",
+     "skill": "CE",
+     "q": "Discours rapporté correct : « I will open my own gallery » →",
+     "c": [
+      "She said she would open her own gallery.",
+      "She said she will opened her gallery.",
+      "She told that she opens her gallery."
+     ],
+     "a": 0,
+     "why": "will → would ; my → her."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Rapporte ce que l'artiste a dit dans l'interview (5 à 7 phrases), en commençant par « She said that… ».",
+     "hints": [
+      "She said (that)…",
+      "She explained that…",
+      "She told the journalist…",
+      "She added that…",
+      "She had never…"
+     ],
+     "model": "The artist said that she had started painting when she was twelve. She explained that she had never been to a museum before. She told the journalist that her teacher had taken her class to the Tate one day. She added that this visit had changed her life. Finally, she said that she would open her own gallery the following year.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "EO",
+     "prompt": "Raconte à voix haute une conversation récente avec un proche, au discours rapporté (« My mum told me that… »).",
+     "model": "Yesterday my mum told me that she was proud of me. She said that I had worked hard and asked me if I wanted to go to the cinema."
+    }
+   ]
+  },
+  {
+   "id": "e3m3",
+   "kind": "mission",
+   "title": "Mission : et si… ?",
+   "emoji": "🌍",
+   "min": 13,
+   "after": "e3g08",
+   "intro": "Imaginer et regretter : conditionnel type 2, wish, should have. Axe : innovations scientifiques.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Imagine a world without the internet. We would write letters, we would read paper maps and we would spend more time with our families. Some people wish we could go back to that time; others say they couldn't live without their phones for a single day.",
+     "q": "Dans ce monde imaginaire, que ferait-on ?",
+     "c": [
+      "écrire des lettres",
+      "envoyer des e-mails",
+      "jouer en ligne"
+     ],
+     "a": 0,
+     "why": "We would write letters."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "If I could invent something, I would create a machine that cleans the oceans. I wish scientists had started working on it earlier.",
+     "q": "Quelle invention imagine la personne ?",
+     "c": [
+      "une machine qui nettoie les océans",
+      "un robot professeur",
+      "une voiture volante"
+     ],
+     "a": 0,
+     "why": "a machine that cleans the oceans."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "« If you could change one thing in the world, what would it be? » Réponds en 100 à 130 mots (conditionnel, wish, connecteurs).",
+     "hints": [
+      "If I could…, I would…",
+      "This would…",
+      "I wish…",
+      "However,…",
+      "As a result,…"
+     ],
+     "model": "If I could change one thing in the world, I would make education free for everyone. Millions of children cannot go to school because their families are too poor. If they could study, they would find better jobs and, as a result, their countries would develop faster. I wish governments had invested more in schools in the past. However, it is never too late: if everyone gave a little money, we could build thousands of schools. I think it would be the best investment for the future of humanity.",
+     "level": "B1"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Réponds à voix haute à ces questions d'un ami anglais.",
+     "questions": [
+      "What would you do if you were invisible for a day?",
+      "Is there anything you wish you had done differently?",
+      "What should scientists invent next?"
+     ],
+     "model": "If I were invisible, I would visit the backstage of a concert. I wish I had started English earlier. Scientists should invent a cure for cancer."
+    }
+   ]
+  }
+ ]
+}

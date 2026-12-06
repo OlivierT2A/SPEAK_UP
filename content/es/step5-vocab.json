@@ -1,0 +1,1837 @@
+{
+ "lessons": [
+  {
+   "id": "sv01",
+   "kind": "vocab",
+   "title": "Saluer et se présenter",
+   "emoji": "👋",
+   "words": [
+    [
+     "hola",
+     "bonjour, salut",
+     "👋",
+     "¡Hola! ¿Qué tal?",
+     "Salut ! Ça va ?"
+    ],
+    [
+     "adiós",
+     "au revoir",
+     "👋",
+     "Adiós, hasta mañana.",
+     "Au revoir, à demain."
+    ],
+    [
+     "buenos días",
+     "bonjour (le matin)",
+     "🌅",
+     "Buenos días, profesora.",
+     "Bonjour, madame."
+    ],
+    [
+     "buenas tardes",
+     "bonjour (l'après-midi)",
+     "🌤️",
+     "Buenas tardes a todos.",
+     "Bonjour à tous."
+    ],
+    [
+     "buenas noches",
+     "bonsoir, bonne nuit",
+     "🌙",
+     "Buenas noches, mamá.",
+     "Bonne nuit, maman."
+    ],
+    [
+     "¿qué tal?",
+     "ça va ?",
+     "🙂",
+     "Hola, Ana, ¿qué tal?",
+     "Salut Ana, ça va ?"
+    ],
+    [
+     "me llamo",
+     "je m'appelle",
+     "🏷️",
+     "Me llamo Manon.",
+     "Je m'appelle Manon."
+    ],
+    [
+     "encantado",
+     "enchanté(e)",
+     "🤝",
+     "Encantada de conocerte.",
+     "Enchantée de te connaître."
+    ],
+    [
+     "hasta luego",
+     "à plus tard",
+     "✌️",
+     "¡Hasta luego, chicos!",
+     "À plus tard, les amis !"
+    ],
+    [
+     "por favor",
+     "s'il te plaît",
+     "🥺",
+     "Un agua, por favor.",
+     "Une eau, s'il vous plaît."
+    ],
+    [
+     "gracias",
+     "merci",
+     "🙏",
+     "Muchas gracias.",
+     "Merci beaucoup."
+    ],
+    [
+     "de nada",
+     "de rien",
+     "😊",
+     "¡Gracias! De nada.",
+     "Merci ! De rien."
+    ]
+   ]
+  },
+  {
+   "id": "sv02",
+   "kind": "vocab",
+   "title": "Les nombres de 0 à 20",
+   "emoji": "🔢",
+   "words": [
+    [
+     "cero",
+     "zéro",
+     "0️⃣",
+     "Cero problemas.",
+     "Zéro problème."
+    ],
+    [
+     "uno",
+     "un",
+     "1️⃣",
+     "Tengo un hermano.",
+     "J'ai un frère."
+    ],
+    [
+     "dos",
+     "deux",
+     "2️⃣",
+     "Dos cafés, por favor.",
+     "Deux cafés, s'il vous plaît."
+    ],
+    [
+     "tres",
+     "trois",
+     "3️⃣",
+     "Tres amigas.",
+     "Trois amies."
+    ],
+    [
+     "cuatro",
+     "quatre",
+     "4️⃣",
+     "Cuatro gatos.",
+     "Quatre chats."
+    ],
+    [
+     "cinco",
+     "cinq",
+     "5️⃣",
+     "Cinco minutos.",
+     "Cinq minutes."
+    ],
+    [
+     "seis",
+     "six",
+     "6️⃣",
+     "A las seis.",
+     "À six heures."
+    ],
+    [
+     "siete",
+     "sept",
+     "7️⃣",
+     "Me levanto a las siete.",
+     "Je me lève à sept heures."
+    ],
+    [
+     "ocho",
+     "huit",
+     "8️⃣",
+     "Ocho horas de clase.",
+     "Huit heures de cours."
+    ],
+    [
+     "nueve",
+     "neuf",
+     "9️⃣",
+     "Nueve euros.",
+     "Neuf euros."
+    ],
+    [
+     "diez",
+     "dix",
+     "🔟",
+     "Diez minutos al día.",
+     "Dix minutes par jour."
+    ],
+    [
+     "quince",
+     "quinze",
+     "1️⃣5️⃣",
+     "Tengo quince años.",
+     "J'ai quinze ans."
+    ],
+    [
+     "dieciséis",
+     "seize",
+     "🎂",
+     "Tengo dieciséis años.",
+     "J'ai seize ans."
+    ],
+    [
+     "veinte",
+     "vingt",
+     "2️⃣0️⃣",
+     "Veinte alumnos.",
+     "Vingt élèves."
+    ]
+   ]
+  },
+  {
+   "id": "sv03",
+   "kind": "vocab",
+   "title": "Les nombres de 20 à 1000",
+   "emoji": "💯",
+   "words": [
+    [
+     "veintiuno",
+     "vingt et un",
+     "2️⃣1️⃣",
+     "El autobús veintiuno.",
+     "Le bus vingt et un."
+    ],
+    [
+     "treinta",
+     "trente",
+     "3️⃣0️⃣",
+     "Treinta alumnos.",
+     "Trente élèves."
+    ],
+    [
+     "cuarenta",
+     "quarante",
+     "4️⃣0️⃣",
+     "Mi madre tiene cuarenta años.",
+     "Ma mère a quarante ans."
+    ],
+    [
+     "cincuenta",
+     "cinquante",
+     "5️⃣0️⃣",
+     "Cincuenta euros.",
+     "Cinquante euros."
+    ],
+    [
+     "sesenta",
+     "soixante",
+     "6️⃣0️⃣",
+     "Sesenta minutos.",
+     "Soixante minutes."
+    ],
+    [
+     "setenta",
+     "soixante-dix",
+     "7️⃣0️⃣",
+     "Setenta por ciento.",
+     "Soixante-dix pour cent."
+    ],
+    [
+     "ochenta",
+     "quatre-vingts",
+     "8️⃣0️⃣",
+     "Mi abuelo tiene ochenta años.",
+     "Mon grand-père a quatre-vingts ans."
+    ],
+    [
+     "noventa",
+     "quatre-vingt-dix",
+     "9️⃣0️⃣",
+     "Noventa días.",
+     "Quatre-vingt-dix jours."
+    ],
+    [
+     "cien",
+     "cent",
+     "💯",
+     "Cien por cien.",
+     "À cent pour cent."
+    ],
+    [
+     "mil",
+     "mille",
+     "🔝",
+     "Mil gracias.",
+     "Mille mercis."
+    ],
+    [
+     "treinta y cinco",
+     "trente-cinq",
+     "3️⃣5️⃣",
+     "Cuesta treinta y cinco euros.",
+     "Ça coûte trente-cinq euros."
+    ]
+   ]
+  },
+  {
+   "id": "sv04",
+   "kind": "vocab",
+   "title": "Jours, mois et dates",
+   "emoji": "📅",
+   "words": [
+    [
+     "lunes",
+     "lundi",
+     "😩",
+     "Odio los lunes.",
+     "Je déteste les lundis."
+    ],
+    [
+     "martes",
+     "mardi",
+     "📘",
+     "El martes tengo inglés.",
+     "Le mardi j'ai anglais."
+    ],
+    [
+     "miércoles",
+     "mercredi",
+     "🛹",
+     "El miércoles por la tarde.",
+     "Le mercredi après-midi."
+    ],
+    [
+     "jueves",
+     "jeudi",
+     "📗",
+     "Hasta el jueves.",
+     "À jeudi."
+    ],
+    [
+     "viernes",
+     "vendredi",
+     "🥳",
+     "¡Por fin es viernes!",
+     "Enfin vendredi !"
+    ],
+    [
+     "sábado",
+     "samedi",
+     "🛍️",
+     "El sábado voy de compras.",
+     "Samedi je fais du shopping."
+    ],
+    [
+     "domingo",
+     "dimanche",
+     "😴",
+     "El domingo duermo.",
+     "Le dimanche je dors."
+    ],
+    [
+     "hoy",
+     "aujourd'hui",
+     "📍",
+     "Hoy es lunes.",
+     "Aujourd'hui c'est lundi."
+    ],
+    [
+     "mañana",
+     "demain",
+     "➡️",
+     "Hasta mañana.",
+     "À demain."
+    ],
+    [
+     "ayer",
+     "hier",
+     "⬅️",
+     "Ayer fue genial.",
+     "Hier c'était génial."
+    ],
+    [
+     "la semana",
+     "la semaine",
+     "🗓️",
+     "La semana que viene.",
+     "La semaine prochaine."
+    ],
+    [
+     "el mes",
+     "le mois",
+     "📆",
+     "Este mes.",
+     "Ce mois-ci."
+    ],
+    [
+     "el cumpleaños",
+     "l'anniversaire",
+     "🎉",
+     "¡Feliz cumpleaños!",
+     "Joyeux anniversaire !"
+    ]
+   ]
+  },
+  {
+   "id": "sv05",
+   "kind": "vocab",
+   "title": "La famille",
+   "emoji": "👨‍👩‍👧",
+   "words": [
+    [
+     "la madre",
+     "la mère",
+     "👩",
+     "Mi madre es enfermera.",
+     "Ma mère est infirmière."
+    ],
+    [
+     "el padre",
+     "le père",
+     "👨",
+     "Mi padre cocina bien.",
+     "Mon père cuisine bien."
+    ],
+    [
+     "los padres",
+     "les parents",
+     "👫",
+     "Mis padres son estrictos.",
+     "Mes parents sont stricts."
+    ],
+    [
+     "el hermano",
+     "le frère",
+     "👦",
+     "Mi hermano es pesado.",
+     "Mon frère est pénible."
+    ],
+    [
+     "la hermana",
+     "la sœur",
+     "👧",
+     "Mi hermana es mi mejor amiga.",
+     "Ma sœur est ma meilleure amie."
+    ],
+    [
+     "el abuelo",
+     "le grand-père",
+     "👴",
+     "Mi abuelo vive en el campo.",
+     "Mon grand-père vit à la campagne."
+    ],
+    [
+     "la abuela",
+     "la grand-mère",
+     "👵",
+     "Mi abuela hace pasteles.",
+     "Ma grand-mère fait des gâteaux."
+    ],
+    [
+     "el tío",
+     "l'oncle",
+     "🧔",
+     "Mi tío tiene un perro.",
+     "Mon oncle a un chien."
+    ],
+    [
+     "la tía",
+     "la tante",
+     "👩‍🦰",
+     "Mi tía es profesora.",
+     "Ma tante est prof."
+    ],
+    [
+     "el primo",
+     "le cousin",
+     "🧑‍🤝‍🧑",
+     "Mi primo tiene mi edad.",
+     "Mon cousin a mon âge."
+    ],
+    [
+     "la familia",
+     "la famille",
+     "👨‍👩‍👧‍👦",
+     "Quiero a mi familia.",
+     "J'aime ma famille."
+    ],
+    [
+     "hijo único",
+     "enfant unique",
+     "☝️",
+     "Soy hija única.",
+     "Je suis fille unique."
+    ]
+   ]
+  },
+  {
+   "id": "sv06",
+   "kind": "vocab",
+   "title": "Décrire quelqu'un",
+   "emoji": "🧍",
+   "words": [
+    [
+     "alto",
+     "grand",
+     "🦒",
+     "Mi hermano es alto.",
+     "Mon frère est grand."
+    ],
+    [
+     "bajo",
+     "petit (taille)",
+     "🐭",
+     "Soy bastante baja.",
+     "Je suis plutôt petite."
+    ],
+    [
+     "delgado",
+     "mince",
+     "🧍",
+     "Es delgada.",
+     "Elle est mince."
+    ],
+    [
+     "el pelo",
+     "les cheveux",
+     "💇",
+     "Tengo el pelo largo.",
+     "J'ai les cheveux longs."
+    ],
+    [
+     "rubio",
+     "blond",
+     "👱",
+     "Es rubio.",
+     "Il est blond."
+    ],
+    [
+     "moreno",
+     "brun",
+     "🧑",
+     "Tiene el pelo moreno.",
+     "Il a les cheveux bruns."
+    ],
+    [
+     "los ojos",
+     "les yeux",
+     "👀",
+     "Tiene los ojos azules.",
+     "Il a les yeux bleus."
+    ],
+    [
+     "simpático",
+     "sympa",
+     "😊",
+     "Mis amigos son simpáticos.",
+     "Mes amis sont sympas."
+    ],
+    [
+     "divertido",
+     "drôle",
+     "😂",
+     "Mi padre es muy divertido.",
+     "Mon père est très drôle."
+    ],
+    [
+     "tímido",
+     "timide",
+     "🙈",
+     "Soy un poco tímida.",
+     "Je suis un peu timide."
+    ],
+    [
+     "guapo",
+     "beau",
+     "😍",
+     "¡Qué guapa estás!",
+     "Que tu es belle !"
+    ],
+    [
+     "perezoso",
+     "paresseux",
+     "🦥",
+     "Soy perezosa los domingos.",
+     "Je suis paresseuse le dimanche."
+    ]
+   ]
+  },
+  {
+   "id": "sv07",
+   "kind": "vocab",
+   "title": "Les couleurs et les vêtements",
+   "emoji": "👕",
+   "words": [
+    [
+     "rojo",
+     "rouge",
+     "🔴",
+     "Un vestido rojo.",
+     "Une robe rouge."
+    ],
+    [
+     "azul",
+     "bleu",
+     "🔵",
+     "Unos vaqueros azules.",
+     "Un jean bleu."
+    ],
+    [
+     "verde",
+     "vert",
+     "🟢",
+     "Ojos verdes.",
+     "Des yeux verts."
+    ],
+    [
+     "amarillo",
+     "jaune",
+     "🟡",
+     "Un taxi amarillo.",
+     "Un taxi jaune."
+    ],
+    [
+     "negro",
+     "noir",
+     "⚫",
+     "Me gusta el negro.",
+     "J'aime le noir."
+    ],
+    [
+     "blanco",
+     "blanc",
+     "⚪",
+     "Zapatillas blancas.",
+     "Des baskets blanches."
+    ],
+    [
+     "la camiseta",
+     "le tee-shirt",
+     "👕",
+     "Una camiseta negra.",
+     "Un tee-shirt noir."
+    ],
+    [
+     "los vaqueros",
+     "le jean",
+     "👖",
+     "Llevo vaqueros.",
+     "Je porte un jean."
+    ],
+    [
+     "la falda",
+     "la jupe",
+     "👗",
+     "Una falda corta.",
+     "Une jupe courte."
+    ],
+    [
+     "las zapatillas",
+     "les baskets",
+     "👟",
+     "Quiero zapatillas nuevas.",
+     "Je veux de nouvelles baskets."
+    ],
+    [
+     "la chaqueta",
+     "la veste",
+     "🧥",
+     "¿Dónde está mi chaqueta?",
+     "Où est ma veste ?"
+    ],
+    [
+     "llevar",
+     "porter (un vêtement)",
+     "🧍",
+     "¿Qué llevas hoy?",
+     "Tu portes quoi aujourd'hui ?"
+    ]
+   ]
+  },
+  {
+   "id": "sv08",
+   "kind": "vocab",
+   "title": "Le lycée",
+   "emoji": "🏫",
+   "words": [
+    [
+     "el instituto",
+     "le lycée",
+     "🏫",
+     "Voy al instituto en autobús.",
+     "Je vais au lycée en bus."
+    ],
+    [
+     "la clase",
+     "la classe, le cours",
+     "👩‍🏫",
+     "Estamos en la misma clase.",
+     "On est dans la même classe."
+    ],
+    [
+     "el profesor",
+     "le professeur",
+     "🧑‍🏫",
+     "Mi profesor de español es genial.",
+     "Mon prof d'espagnol est génial."
+    ],
+    [
+     "el alumno",
+     "l'élève",
+     "🧑‍🎓",
+     "Hay treinta alumnos.",
+     "Il y a trente élèves."
+    ],
+    [
+     "los deberes",
+     "les devoirs",
+     "📝",
+     "Tengo muchos deberes.",
+     "J'ai beaucoup de devoirs."
+    ],
+    [
+     "el examen",
+     "le contrôle, l'examen",
+     "✍️",
+     "Tengo un examen el viernes.",
+     "J'ai un contrôle vendredi."
+    ],
+    [
+     "la nota",
+     "la note",
+     "💯",
+     "¡He sacado una buena nota!",
+     "J'ai eu une bonne note !"
+    ],
+    [
+     "el horario",
+     "l'emploi du temps",
+     "📋",
+     "Mi horario es horrible.",
+     "Mon emploi du temps est horrible."
+    ],
+    [
+     "el recreo",
+     "la récré",
+     "☕",
+     "Nos vemos en el recreo.",
+     "On se voit à la récré."
+    ],
+    [
+     "la asignatura",
+     "la matière",
+     "📚",
+     "¿Cuál es tu asignatura favorita?",
+     "C'est quoi ta matière préférée ?"
+    ],
+    [
+     "las matemáticas",
+     "les maths",
+     "➗",
+     "Odio las matemáticas.",
+     "Je déteste les maths."
+    ],
+    [
+     "el cuaderno",
+     "le cahier",
+     "📓",
+     "Abrid los cuadernos.",
+     "Ouvrez vos cahiers."
+    ]
+   ]
+  },
+  {
+   "id": "sv09",
+   "kind": "vocab",
+   "title": "La maison",
+   "emoji": "🏠",
+   "words": [
+    [
+     "la casa",
+     "la maison",
+     "🏠",
+     "Mi casa es pequeña.",
+     "Ma maison est petite."
+    ],
+    [
+     "el piso",
+     "l'appartement",
+     "🏢",
+     "Vivo en un piso.",
+     "J'habite dans un appartement."
+    ],
+    [
+     "el dormitorio",
+     "la chambre",
+     "🛏️",
+     "Mi dormitorio es mi refugio.",
+     "Ma chambre est mon refuge."
+    ],
+    [
+     "la cocina",
+     "la cuisine",
+     "🍳",
+     "Papá está en la cocina.",
+     "Papa est dans la cuisine."
+    ],
+    [
+     "el salón",
+     "le salon",
+     "🛋️",
+     "Vemos la tele en el salón.",
+     "On regarde la télé au salon."
+    ],
+    [
+     "el baño",
+     "la salle de bains",
+     "🛁",
+     "El baño está arriba.",
+     "La salle de bains est en haut."
+    ],
+    [
+     "el jardín",
+     "le jardin",
+     "🌳",
+     "El perro está en el jardín.",
+     "Le chien est dans le jardin."
+    ],
+    [
+     "la cama",
+     "le lit",
+     "🛏️",
+     "Quiero quedarme en la cama.",
+     "Je veux rester au lit."
+    ],
+    [
+     "la mesa",
+     "la table",
+     "🪑",
+     "La cena está en la mesa.",
+     "Le dîner est sur la table."
+    ],
+    [
+     "la ventana",
+     "la fenêtre",
+     "🪟",
+     "Abre la ventana.",
+     "Ouvre la fenêtre."
+    ],
+    [
+     "la puerta",
+     "la porte",
+     "🚪",
+     "Cierra la puerta, por favor.",
+     "Ferme la porte, s'il te plaît."
+    ],
+    [
+     "el sofá",
+     "le canapé",
+     "🛋️",
+     "El gato duerme en el sofá.",
+     "Le chat dort sur le canapé."
+    ]
+   ]
+  },
+  {
+   "id": "sv10",
+   "kind": "vocab",
+   "title": "Manger et boire",
+   "emoji": "🍽️",
+   "words": [
+    [
+     "el pan",
+     "le pain",
+     "🍞",
+     "Pan con tomate.",
+     "Du pain à la tomate."
+    ],
+    [
+     "el agua",
+     "l'eau",
+     "💧",
+     "Un vaso de agua.",
+     "Un verre d'eau."
+    ],
+    [
+     "la leche",
+     "le lait",
+     "🥛",
+     "Café con leche.",
+     "Café au lait."
+    ],
+    [
+     "el queso",
+     "le fromage",
+     "🧀",
+     "Un bocadillo de queso.",
+     "Un sandwich au fromage."
+    ],
+    [
+     "la carne",
+     "la viande",
+     "🥩",
+     "No como carne.",
+     "Je ne mange pas de viande."
+    ],
+    [
+     "el pescado",
+     "le poisson (à manger)",
+     "🐟",
+     "Pescado los viernes.",
+     "Du poisson le vendredi."
+    ],
+    [
+     "el pollo",
+     "le poulet",
+     "🍗",
+     "Pollo con patatas.",
+     "Poulet-frites."
+    ],
+    [
+     "la fruta",
+     "les fruits",
+     "🍎",
+     "Como mucha fruta.",
+     "Je mange beaucoup de fruits."
+    ],
+    [
+     "las patatas fritas",
+     "les frites, les chips",
+     "🍟",
+     "Me encantan las patatas fritas.",
+     "J'adore les frites."
+    ],
+    [
+     "el desayuno",
+     "le petit-déjeuner",
+     "🥣",
+     "El desayuno es a las siete.",
+     "Le petit-déjeuner est à sept heures."
+    ],
+    [
+     "la comida",
+     "le déjeuner, la nourriture",
+     "🍲",
+     "La comida es a las dos.",
+     "Le déjeuner est à deux heures."
+    ],
+    [
+     "la cena",
+     "le dîner",
+     "🍝",
+     "La cena está lista.",
+     "Le dîner est prêt."
+    ],
+    [
+     "tener hambre",
+     "avoir faim",
+     "😋",
+     "¡Tengo mucha hambre!",
+     "J'ai très faim !"
+    ]
+   ]
+  },
+  {
+   "id": "sv11",
+   "kind": "vocab",
+   "title": "La journée et l'heure",
+   "emoji": "⏰",
+   "words": [
+    [
+     "levantarse",
+     "se lever",
+     "⏰",
+     "Me levanto a las siete.",
+     "Je me lève à sept heures."
+    ],
+    [
+     "ducharse",
+     "se doucher",
+     "🚿",
+     "Me ducho por la mañana.",
+     "Je me douche le matin."
+    ],
+    [
+     "desayunar",
+     "prendre le petit-déj",
+     "🥐",
+     "Desayuno cereales.",
+     "Je mange des céréales le matin."
+    ],
+    [
+     "acostarse",
+     "se coucher",
+     "🛌",
+     "Me acuesto a las once.",
+     "Je me couche à onze heures."
+    ],
+    [
+     "¿qué hora es?",
+     "quelle heure est-il ?",
+     "🕐",
+     "Perdona, ¿qué hora es?",
+     "Pardon, quelle heure est-il ?"
+    ],
+    [
+     "es la una",
+     "il est une heure",
+     "🕐",
+     "Es la una y media.",
+     "Il est une heure et demie."
+    ],
+    [
+     "son las dos",
+     "il est deux heures",
+     "🕑",
+     "Son las dos y cuarto.",
+     "Il est deux heures et quart."
+    ],
+    [
+     "y media",
+     "et demie",
+     "🕢",
+     "A las siete y media.",
+     "À sept heures et demie."
+    ],
+    [
+     "menos cuarto",
+     "moins le quart",
+     "🕦",
+     "Son las doce menos cuarto.",
+     "Il est midi moins le quart."
+    ],
+    [
+     "por la mañana",
+     "le matin",
+     "🌅",
+     "Estudio por la mañana.",
+     "Je révise le matin."
+    ],
+    [
+     "por la tarde",
+     "l'après-midi, le soir",
+     "🌆",
+     "Por la tarde voy al gimnasio.",
+     "L'après-midi je vais à la salle."
+    ],
+    [
+     "por la noche",
+     "la nuit, le soir",
+     "🌙",
+     "Veo series por la noche.",
+     "Je regarde des séries le soir."
+    ]
+   ]
+  },
+  {
+   "id": "sv12",
+   "kind": "vocab",
+   "title": "Loisirs et goûts",
+   "emoji": "🎧",
+   "words": [
+    [
+     "la música",
+     "la musique",
+     "🎵",
+     "Me encanta la música.",
+     "J'adore la musique."
+    ],
+    [
+     "la canción",
+     "la chanson",
+     "🎶",
+     "Esta canción es genial.",
+     "Cette chanson est géniale."
+    ],
+    [
+     "el cine",
+     "le cinéma",
+     "🎬",
+     "¿Vamos al cine?",
+     "On va au ciné ?"
+    ],
+    [
+     "la película",
+     "le film",
+     "🎞️",
+     "Una película de terror.",
+     "Un film d'horreur."
+    ],
+    [
+     "la serie",
+     "la série",
+     "📺",
+     "¿Qué serie estás viendo?",
+     "Tu regardes quelle série ?"
+    ],
+    [
+     "leer",
+     "lire",
+     "📖",
+     "Me gusta leer.",
+     "J'aime lire."
+    ],
+    [
+     "bailar",
+     "danser",
+     "💃",
+     "¡Vamos a bailar!",
+     "Allons danser !"
+    ],
+    [
+     "cantar",
+     "chanter",
+     "🎤",
+     "Canto en la ducha.",
+     "Je chante sous la douche."
+    ],
+    [
+     "los videojuegos",
+     "les jeux vidéo",
+     "🎮",
+     "Juego a los videojuegos.",
+     "Je joue aux jeux vidéo."
+    ],
+    [
+     "salir con amigos",
+     "sortir avec des amis",
+     "🧑‍🤝‍🧑",
+     "El sábado salgo con mis amigos.",
+     "Samedi je sors avec mes amis."
+    ],
+    [
+     "ir de compras",
+     "faire du shopping",
+     "🛍️",
+     "Voy de compras con mi madre.",
+     "Je fais du shopping avec ma mère."
+    ],
+    [
+     "el tiempo libre",
+     "le temps libre",
+     "⏳",
+     "En mi tiempo libre, dibujo.",
+     "Pendant mon temps libre, je dessine."
+    ]
+   ]
+  },
+  {
+   "id": "sv13",
+   "kind": "vocab",
+   "title": "Le sport",
+   "emoji": "⚽",
+   "words": [
+    [
+     "el deporte",
+     "le sport",
+     "🏅",
+     "¿Haces deporte?",
+     "Tu fais du sport ?"
+    ],
+    [
+     "el fútbol",
+     "le foot",
+     "⚽",
+     "Juego al fútbol.",
+     "Je joue au foot."
+    ],
+    [
+     "el baloncesto",
+     "le basket",
+     "🏀",
+     "Me encanta el baloncesto.",
+     "J'adore le basket."
+    ],
+    [
+     "nadar",
+     "nager",
+     "🏊",
+     "Nado los domingos.",
+     "Je nage le dimanche."
+    ],
+    [
+     "correr",
+     "courir",
+     "🏃",
+     "Corro por el parque.",
+     "Je cours dans le parc."
+    ],
+    [
+     "el equipo",
+     "l'équipe",
+     "👥",
+     "Mi equipo es el mejor.",
+     "Mon équipe est la meilleure."
+    ],
+    [
+     "el partido",
+     "le match",
+     "🏟️",
+     "El partido empieza a las nueve.",
+     "Le match commence à neuf heures."
+    ],
+    [
+     "ganar",
+     "gagner",
+     "🏆",
+     "¡Hemos ganado!",
+     "On a gagné !"
+    ],
+    [
+     "perder",
+     "perdre",
+     "😞",
+     "Hemos perdido el partido.",
+     "On a perdu le match."
+    ],
+    [
+     "el gimnasio",
+     "la salle de sport",
+     "🏋️",
+     "Voy al gimnasio.",
+     "Je vais à la salle."
+    ],
+    [
+     "montar en bici",
+     "faire du vélo",
+     "🚲",
+     "Monto en bici los sábados.",
+     "Je fais du vélo le samedi."
+    ]
+   ]
+  },
+  {
+   "id": "sv14",
+   "kind": "vocab",
+   "title": "Les émotions",
+   "emoji": "😊",
+   "words": [
+    [
+     "contento",
+     "content",
+     "😄",
+     "Estoy muy contenta.",
+     "Je suis très contente."
+    ],
+    [
+     "triste",
+     "triste",
+     "😢",
+     "¿Por qué estás triste?",
+     "Pourquoi tu es triste ?"
+    ],
+    [
+     "cansado",
+     "fatigué",
+     "😩",
+     "Estoy cansadísima.",
+     "Je suis super fatiguée."
+    ],
+    [
+     "enfadado",
+     "en colère",
+     "😡",
+     "Mi madre está enfadada.",
+     "Ma mère est en colère."
+    ],
+    [
+     "nervioso",
+     "stressé, nerveux",
+     "😬",
+     "Estoy nerviosa por el examen.",
+     "Je stresse pour le contrôle."
+    ],
+    [
+     "aburrido",
+     "qui s'ennuie, ennuyeux",
+     "😑",
+     "Estoy aburrida.",
+     "Je m'ennuie."
+    ],
+    [
+     "tener miedo",
+     "avoir peur",
+     "😱",
+     "Tengo miedo de las arañas.",
+     "J'ai peur des araignées."
+    ],
+    [
+     "preocupado",
+     "inquiet",
+     "😟",
+     "Mi padre está preocupado.",
+     "Mon père est inquiet."
+    ],
+    [
+     "tranquilo",
+     "calme",
+     "😌",
+     "Tranquila, todo va bien.",
+     "Tranquille, tout va bien."
+    ],
+    [
+     "orgulloso",
+     "fier",
+     "🦁",
+     "Estoy orgullosa de ti.",
+     "Je suis fière de toi."
+    ],
+    [
+     "enamorado",
+     "amoureux",
+     "😍",
+     "Está enamorado de Lucía.",
+     "Il est amoureux de Lucía."
+    ]
+   ]
+  },
+  {
+   "id": "sv15",
+   "kind": "vocab",
+   "title": "En ville",
+   "emoji": "🏙️",
+   "words": [
+    [
+     "la ciudad",
+     "la ville",
+     "🌆",
+     "Madrid es una ciudad grande.",
+     "Madrid est une grande ville."
+    ],
+    [
+     "la calle",
+     "la rue",
+     "🛣️",
+     "Mi calle es tranquila.",
+     "Ma rue est calme."
+    ],
+    [
+     "la tienda",
+     "le magasin",
+     "🏪",
+     "La tienda está cerrada.",
+     "Le magasin est fermé."
+    ],
+    [
+     "el supermercado",
+     "le supermarché",
+     "🛒",
+     "Voy al supermercado.",
+     "Je vais au supermarché."
+    ],
+    [
+     "la plaza",
+     "la place",
+     "⛲",
+     "Nos vemos en la plaza.",
+     "On se retrouve sur la place."
+    ],
+    [
+     "la estación",
+     "la gare",
+     "🚉",
+     "¿Dónde está la estación?",
+     "Où est la gare ?"
+    ],
+    [
+     "el museo",
+     "le musée",
+     "🏛️",
+     "El museo es gratis.",
+     "Le musée est gratuit."
+    ],
+    [
+     "la biblioteca",
+     "la bibliothèque",
+     "📚",
+     "Estudio en la biblioteca.",
+     "Je révise à la bibliothèque."
+    ],
+    [
+     "a la derecha",
+     "à droite",
+     "➡️",
+     "Gira a la derecha.",
+     "Tourne à droite."
+    ],
+    [
+     "a la izquierda",
+     "à gauche",
+     "⬅️",
+     "Está a la izquierda.",
+     "C'est à gauche."
+    ],
+    [
+     "todo recto",
+     "tout droit",
+     "⬆️",
+     "Sigue todo recto.",
+     "Continue tout droit."
+    ],
+    [
+     "cerca",
+     "près",
+     "📍",
+     "¿Está cerca?",
+     "C'est près ?"
+    ],
+    [
+     "lejos",
+     "loin",
+     "🗺️",
+     "No está lejos.",
+     "Ce n'est pas loin."
+    ]
+   ]
+  },
+  {
+   "id": "sv16",
+   "kind": "vocab",
+   "title": "Transports et voyages",
+   "emoji": "✈️",
+   "words": [
+    [
+     "el autobús",
+     "le bus",
+     "🚌",
+     "Cojo el autobús.",
+     "Je prends le bus."
+    ],
+    [
+     "el tren",
+     "le train",
+     "🚆",
+     "El tren llega tarde.",
+     "Le train est en retard."
+    ],
+    [
+     "el coche",
+     "la voiture",
+     "🚗",
+     "El coche de mi madre.",
+     "La voiture de ma mère."
+    ],
+    [
+     "el avión",
+     "l'avion",
+     "✈️",
+     "Mi primer viaje en avión.",
+     "Mon premier voyage en avion."
+    ],
+    [
+     "el metro",
+     "le métro",
+     "🚇",
+     "Voy en metro.",
+     "J'y vais en métro."
+    ],
+    [
+     "a pie",
+     "à pied",
+     "🚶",
+     "Voy al instituto a pie.",
+     "Je vais au lycée à pied."
+    ],
+    [
+     "las vacaciones",
+     "les vacances",
+     "🌴",
+     "¡Necesito vacaciones!",
+     "J'ai besoin de vacances !"
+    ],
+    [
+     "el viaje",
+     "le voyage",
+     "🧳",
+     "Un viaje a México.",
+     "Un voyage au Mexique."
+    ],
+    [
+     "la playa",
+     "la plage",
+     "🏖️",
+     "Vamos a la playa.",
+     "Allons à la plage."
+    ],
+    [
+     "la montaña",
+     "la montagne",
+     "🏔️",
+     "Esquiamos en la montaña.",
+     "On skie à la montagne."
+    ],
+    [
+     "el billete",
+     "le billet",
+     "🎫",
+     "Dos billetes, por favor.",
+     "Deux billets, s'il vous plaît."
+    ],
+    [
+     "el hotel",
+     "l'hôtel",
+     "🏨",
+     "Un hotel cerca del mar.",
+     "Un hôtel près de la mer."
+    ]
+   ]
+  },
+  {
+   "id": "sv17",
+   "kind": "vocab",
+   "title": "Le temps et les saisons",
+   "emoji": "☀️",
+   "words": [
+    [
+     "¿qué tiempo hace?",
+     "quel temps fait-il ?",
+     "🌦️",
+     "¿Qué tiempo hace hoy?",
+     "Quel temps fait-il aujourd'hui ?"
+    ],
+    [
+     "hace sol",
+     "il fait soleil",
+     "☀️",
+     "Hoy hace sol.",
+     "Aujourd'hui il fait soleil."
+    ],
+    [
+     "hace calor",
+     "il fait chaud",
+     "🔥",
+     "En Sevilla hace mucho calor.",
+     "À Séville il fait très chaud."
+    ],
+    [
+     "hace frío",
+     "il fait froid",
+     "🥶",
+     "Hace frío, ponte el abrigo.",
+     "Il fait froid, mets ton manteau."
+    ],
+    [
+     "llueve",
+     "il pleut",
+     "🌧️",
+     "Llueve mucho en Galicia.",
+     "Il pleut beaucoup en Galice."
+    ],
+    [
+     "nieva",
+     "il neige",
+     "❄️",
+     "¡Mira, nieva!",
+     "Regarde, il neige !"
+    ],
+    [
+     "hace viento",
+     "il y a du vent",
+     "💨",
+     "Hace mucho viento.",
+     "Il y a beaucoup de vent."
+    ],
+    [
+     "la primavera",
+     "le printemps",
+     "🌷",
+     "Me encanta la primavera.",
+     "J'adore le printemps."
+    ],
+    [
+     "el verano",
+     "l'été",
+     "🏖️",
+     "En verano voy a la playa.",
+     "L'été je vais à la plage."
+    ],
+    [
+     "el otoño",
+     "l'automne",
+     "🍁",
+     "El otoño es bonito.",
+     "L'automne est beau."
+    ],
+    [
+     "el invierno",
+     "l'hiver",
+     "⛄",
+     "El invierno es frío.",
+     "L'hiver est froid."
+    ]
+   ]
+  },
+  {
+   "id": "sv18",
+   "kind": "vocab",
+   "title": "Le corps et la santé",
+   "emoji": "🤕",
+   "words": [
+    [
+     "la cabeza",
+     "la tête",
+     "🗣️",
+     "Me duele la cabeza.",
+     "J'ai mal à la tête."
+    ],
+    [
+     "el brazo",
+     "le bras",
+     "💪",
+     "Me he roto el brazo.",
+     "Je me suis cassé le bras."
+    ],
+    [
+     "la mano",
+     "la main",
+     "✋",
+     "Levanta la mano.",
+     "Lève la main."
+    ],
+    [
+     "la pierna",
+     "la jambe",
+     "🦵",
+     "Me duelen las piernas.",
+     "J'ai mal aux jambes."
+    ],
+    [
+     "el pie",
+     "le pied",
+     "🦶",
+     "Me duele el pie.",
+     "J'ai mal au pied."
+    ],
+    [
+     "el estómago",
+     "le ventre, l'estomac",
+     "🫃",
+     "Me duele el estómago.",
+     "J'ai mal au ventre."
+    ],
+    [
+     "la espalda",
+     "le dos",
+     "🔙",
+     "Me duele la espalda.",
+     "J'ai mal au dos."
+    ],
+    [
+     "me duele",
+     "j'ai mal à",
+     "🤕",
+     "¿Te duele?",
+     "Ça te fait mal ?"
+    ],
+    [
+     "enfermo",
+     "malade",
+     "🤒",
+     "Hoy estoy enferma.",
+     "Aujourd'hui je suis malade."
+    ],
+    [
+     "el médico",
+     "le médecin",
+     "👩‍⚕️",
+     "Tengo que ir al médico.",
+     "Je dois aller chez le médecin."
+    ],
+    [
+     "la fiebre",
+     "la fièvre",
+     "🌡️",
+     "Tengo fiebre.",
+     "J'ai de la fièvre."
+    ]
+   ]
+  },
+  {
+   "id": "sv19",
+   "kind": "vocab",
+   "title": "Le portable et les réseaux",
+   "emoji": "📱",
+   "words": [
+    [
+     "el móvil",
+     "le portable",
+     "📱",
+     "Mi móvil no tiene batería.",
+     "Mon portable n'a plus de batterie."
+    ],
+    [
+     "la pantalla",
+     "l'écran",
+     "🖥️",
+     "Tengo la pantalla rota.",
+     "J'ai l'écran cassé."
+    ],
+    [
+     "el mensaje",
+     "le message",
+     "💬",
+     "Te mando un mensaje.",
+     "Je t'envoie un message."
+    ],
+    [
+     "las redes sociales",
+     "les réseaux sociaux",
+     "🌐",
+     "Paso mucho tiempo en las redes sociales.",
+     "Je passe beaucoup de temps sur les réseaux."
+    ],
+    [
+     "el seguidor",
+     "l'abonné",
+     "👥",
+     "Tiene muchos seguidores.",
+     "Il a beaucoup d'abonnés."
+    ],
+    [
+     "subir una foto",
+     "poster une photo",
+     "🖼️",
+     "He subido una foto.",
+     "J'ai posté une photo."
+    ],
+    [
+     "la contraseña",
+     "le mot de passe",
+     "🔐",
+     "He olvidado mi contraseña.",
+     "J'ai oublié mon mot de passe."
+    ],
+    [
+     "descargar",
+     "télécharger",
+     "⬇️",
+     "Descarga la aplicación.",
+     "Télécharge l'appli."
+    ],
+    [
+     "compartir",
+     "partager",
+     "🔁",
+     "¡Comparte el vídeo!",
+     "Partage la vidéo !"
+    ],
+    [
+     "el cargador",
+     "le chargeur",
+     "🔌",
+     "¿Me prestas tu cargador?",
+     "Tu me prêtes ton chargeur ?"
+    ],
+    [
+     "chatear",
+     "discuter (en ligne)",
+     "⌨️",
+     "Chateo con mis amigos.",
+     "Je discute avec mes amis."
+    ]
+   ]
+  },
+  {
+   "id": "sv20",
+   "kind": "vocab",
+   "title": "Les petits mots qui relient tout",
+   "emoji": "🧩",
+   "words": [
+    [
+     "y",
+     "et",
+     "➕",
+     "Pan y chocolate.",
+     "Du pain et du chocolat."
+    ],
+    [
+     "pero",
+     "mais",
+     "↪️",
+     "Estoy cansada pero contenta.",
+     "Je suis fatiguée mais contente."
+    ],
+    [
+     "porque",
+     "parce que",
+     "💡",
+     "Estoy contenta porque es viernes.",
+     "Je suis contente parce que c'est vendredi."
+    ],
+    [
+     "o",
+     "ou",
+     "🔀",
+     "¿Té o café?",
+     "Thé ou café ?"
+    ],
+    [
+     "con",
+     "avec",
+     "🤝",
+     "Ven conmigo.",
+     "Viens avec moi."
+    ],
+    [
+     "sin",
+     "sans",
+     "🚫",
+     "Café sin azúcar.",
+     "Café sans sucre."
+    ],
+    [
+     "muy",
+     "très",
+     "‼️",
+     "Es muy bueno.",
+     "C'est très bon."
+    ],
+    [
+     "mucho",
+     "beaucoup",
+     "📈",
+     "Me gusta mucho.",
+     "J'aime beaucoup."
+    ],
+    [
+     "también",
+     "aussi",
+     "➕",
+     "Yo también.",
+     "Moi aussi."
+    ],
+    [
+     "siempre",
+     "toujours",
+     "♾️",
+     "Siempre llega tarde.",
+     "Il arrive toujours en retard."
+    ],
+    [
+     "nunca",
+     "jamais",
+     "🚫",
+     "Nunca como pescado.",
+     "Je ne mange jamais de poisson."
+    ],
+    [
+     "a veces",
+     "parfois",
+     "🔄",
+     "A veces voy a pie.",
+     "Parfois j'y vais à pied."
+    ]
+   ]
+  }
+ ]
+}

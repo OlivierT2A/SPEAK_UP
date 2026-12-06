@@ -1,0 +1,1108 @@
+{
+ "lessons": [
+  {
+   "id": "e2v01",
+   "kind": "vocab",
+   "title": "Vivre entre générations",
+   "emoji": "👵",
+   "words": [
+    [
+     "generation",
+     "génération",
+     "👨‍👩‍👧",
+     "My generation grew up with phones.",
+     "Ma génération a grandi avec les téléphones."
+    ],
+    [
+     "teenager",
+     "adolescent(e)",
+     "🧑",
+     "Teenagers need sleep.",
+     "Les ados ont besoin de sommeil."
+    ],
+    [
+     "childhood",
+     "enfance",
+     "🧸",
+     "I had a happy childhood.",
+     "J'ai eu une enfance heureuse."
+    ],
+    [
+     "the elderly",
+     "les personnes âgées",
+     "🧓",
+     "We should help the elderly.",
+     "On devrait aider les personnes âgées."
+    ],
+    [
+     "generation gap",
+     "fossé des générations",
+     "↔️",
+     "There's a generation gap with my parents.",
+     "Il y a un fossé des générations avec mes parents."
+    ],
+    [
+     "grow up",
+     "grandir",
+     "🌱",
+     "I grew up in a small town.",
+     "J'ai grandi dans une petite ville."
+    ],
+    [
+     "bring up",
+     "élever (un enfant)",
+     "🍼",
+     "My grandmother brought me up.",
+     "C'est ma grand-mère qui m'a élevée."
+    ],
+    [
+     "advice",
+     "conseil(s)",
+     "💬",
+     "My grandfather gives good advice.",
+     "Mon grand-père donne de bons conseils."
+    ],
+    [
+     "argue",
+     "se disputer",
+     "😤",
+     "I sometimes argue with my mum.",
+     "Je me dispute parfois avec ma mère."
+    ],
+    [
+     "respect",
+     "respecter, respect",
+     "🙏",
+     "Respect your elders.",
+     "Respecte tes aînés."
+    ],
+    [
+     "memory",
+     "souvenir, mémoire",
+     "💭",
+     "A great memory.",
+     "Un super souvenir."
+    ],
+    [
+     "nowadays",
+     "de nos jours",
+     "📱",
+     "Nowadays, everybody has a phone.",
+     "De nos jours, tout le monde a un téléphone."
+    ]
+   ]
+  },
+  {
+   "id": "e2v02",
+   "kind": "vocab",
+   "title": "Le monde du travail",
+   "emoji": "💼",
+   "words": [
+    [
+     "career",
+     "carrière",
+     "📈",
+     "A career in medicine.",
+     "Une carrière dans la médecine."
+    ],
+    [
+     "apply for",
+     "postuler à",
+     "📨",
+     "I applied for a summer job.",
+     "J'ai postulé pour un job d'été."
+    ],
+    [
+     "job interview",
+     "entretien d'embauche",
+     "🤝",
+     "I have a job interview tomorrow.",
+     "J'ai un entretien d'embauche demain."
+    ],
+    [
+     "skill",
+     "compétence",
+     "🛠️",
+     "Languages are useful skills.",
+     "Les langues sont des compétences utiles."
+    ],
+    [
+     "employee",
+     "salarié(e)",
+     "🧑‍💼",
+     "The company has 50 employees.",
+     "L'entreprise a 50 salariés."
+    ],
+    [
+     "employer",
+     "employeur",
+     "🏢",
+     "My employer is very fair.",
+     "Mon employeur est très juste."
+    ],
+    [
+     "wages",
+     "salaire (payé à l'heure)",
+     "💶",
+     "The wages are low.",
+     "Le salaire est bas."
+    ],
+    [
+     "unemployed",
+     "au chômage",
+     "📉",
+     "He's been unemployed for a year.",
+     "Il est au chômage depuis un an."
+    ],
+    [
+     "internship",
+     "stage",
+     "🎓",
+     "I did an internship in a bakery.",
+     "J'ai fait un stage dans une boulangerie."
+    ],
+    [
+     "part-time",
+     "à temps partiel",
+     "⏱️",
+     "A part-time job.",
+     "Un travail à temps partiel."
+    ],
+    [
+     "earn",
+     "gagner (de l'argent)",
+     "💰",
+     "She earns a good salary.",
+     "Elle gagne un bon salaire."
+    ],
+    [
+     "CV",
+     "CV",
+     "📄",
+     "Send your CV.",
+     "Envoie ton CV."
+    ]
+   ]
+  },
+  {
+   "id": "e2v03",
+   "kind": "vocab",
+   "title": "Le village, le quartier, la ville",
+   "emoji": "🏘️",
+   "words": [
+    [
+     "neighbourhood",
+     "quartier",
+     "🏘️",
+     "My neighbourhood is quiet.",
+     "Mon quartier est calme."
+    ],
+    [
+     "suburbs",
+     "banlieue",
+     "🏙️",
+     "They live in the suburbs.",
+     "Ils habitent en banlieue."
+    ],
+    [
+     "countryside",
+     "campagne",
+     "🌾",
+     "I love the countryside.",
+     "J'adore la campagne."
+    ],
+    [
+     "crowded",
+     "bondé",
+     "👥",
+     "The bus was crowded.",
+     "Le bus était bondé."
+    ],
+    [
+     "noisy",
+     "bruyant",
+     "🔊",
+     "The city is noisy.",
+     "La ville est bruyante."
+    ],
+    [
+     "pollution",
+     "pollution",
+     "🏭",
+     "Air pollution is a problem.",
+     "La pollution de l'air est un problème."
+    ],
+    [
+     "traffic",
+     "circulation",
+     "🚗",
+     "There's a lot of traffic.",
+     "Il y a beaucoup de circulation."
+    ],
+    [
+     "public transport",
+     "transports en commun",
+     "🚇",
+     "I use public transport.",
+     "Je prends les transports en commun."
+    ],
+    [
+     "housing",
+     "logement",
+     "🏠",
+     "Housing is expensive in London.",
+     "Le logement est cher à Londres."
+    ],
+    [
+     "rent",
+     "loyer, louer",
+     "🔑",
+     "The rent is too high.",
+     "Le loyer est trop élevé."
+    ],
+    [
+     "community",
+     "communauté",
+     "🤝",
+     "A friendly community.",
+     "Une communauté sympa."
+    ],
+    [
+     "neighbour",
+     "voisin(e)",
+     "👋",
+     "My neighbour is lovely.",
+     "Ma voisine est adorable."
+    ]
+   ]
+  },
+  {
+   "id": "e2v04",
+   "kind": "vocab",
+   "title": "Représentation de soi et rapport aux autres",
+   "emoji": "🪞",
+   "words": [
+    [
+     "self-confidence",
+     "confiance en soi",
+     "💪",
+     "She lacks self-confidence.",
+     "Elle manque de confiance en elle."
+    ],
+    [
+     "appearance",
+     "apparence",
+     "🪞",
+     "Don't judge people on appearance.",
+     "Ne juge pas les gens sur l'apparence."
+    ],
+    [
+     "peer pressure",
+     "pression des autres (ados)",
+     "👥",
+     "Peer pressure is hard at school.",
+     "La pression du groupe est dure au lycée."
+    ],
+    [
+     "judge",
+     "juger",
+     "⚖️",
+     "Don't judge me!",
+     "Ne me juge pas !"
+    ],
+    [
+     "look like",
+     "ressembler à",
+     "👯",
+     "You look like your mum.",
+     "Tu ressembles à ta mère."
+    ],
+    [
+     "stereotype",
+     "stéréotype",
+     "🏷️",
+     "It's just a stereotype.",
+     "C'est juste un stéréotype."
+    ],
+    [
+     "fit in",
+     "s'intégrer",
+     "🧩",
+     "It's hard to fit in at a new school.",
+     "C'est dur de s'intégrer dans un nouveau lycée."
+    ],
+    [
+     "be yourself",
+     "être soi-même",
+     "🌟",
+     "Just be yourself.",
+     "Sois simplement toi-même."
+    ],
+    [
+     "shy",
+     "timide",
+     "🙈",
+     "I used to be shy.",
+     "Avant, j'étais timide."
+    ],
+    [
+     "get on well with",
+     "bien s'entendre avec",
+     "🤗",
+     "I get on well with my sister.",
+     "Je m'entends bien avec ma sœur."
+    ],
+    [
+     "bully",
+     "harceler, harceleur",
+     "🚫",
+     "Bullying is unacceptable.",
+     "Le harcèlement est inacceptable."
+    ],
+    [
+     "trust",
+     "confiance, faire confiance",
+     "🤝",
+     "I trust my best friend.",
+     "J'ai confiance en ma meilleure amie."
+    ]
+   ]
+  },
+  {
+   "id": "e2v05",
+   "kind": "vocab",
+   "title": "Sports et société",
+   "emoji": "🏅",
+   "words": [
+    [
+     "competition",
+     "compétition",
+     "🏆",
+     "A national competition.",
+     "Une compétition nationale."
+    ],
+    [
+     "coach",
+     "entraîneur",
+     "📣",
+     "Our coach is strict.",
+     "Notre entraîneur est strict."
+    ],
+    [
+     "training",
+     "entraînement",
+     "🏋️",
+     "Training is on Wednesday.",
+     "L'entraînement, c'est le mercredi."
+    ],
+    [
+     "achieve",
+     "accomplir, réussir",
+     "🎯",
+     "She achieved her dream.",
+     "Elle a réalisé son rêve."
+    ],
+    [
+     "fair play",
+     "fair-play, esprit sportif",
+     "🤝",
+     "Fair play is important.",
+     "Le fair-play est important."
+    ],
+    [
+     "cheat",
+     "tricher",
+     "🙅",
+     "Never cheat.",
+     "Ne triche jamais."
+    ],
+    [
+     "doping",
+     "dopage",
+     "💉",
+     "Doping is a scandal.",
+     "Le dopage est un scandale."
+    ],
+    [
+     "fan",
+     "supporter, fan",
+     "📣",
+     "Thousands of fans.",
+     "Des milliers de supporters."
+    ],
+    [
+     "the Olympic Games",
+     "les Jeux olympiques",
+     "🥇",
+     "The Olympic Games in Paris.",
+     "Les Jeux olympiques de Paris."
+    ],
+    [
+     "injury",
+     "blessure",
+     "🤕",
+     "A knee injury.",
+     "Une blessure au genou."
+    ],
+    [
+     "break a record",
+     "battre un record",
+     "⏱️",
+     "He broke the world record.",
+     "Il a battu le record du monde."
+    ],
+    [
+     "team spirit",
+     "esprit d'équipe",
+     "👥",
+     "Our team spirit is great.",
+     "Notre esprit d'équipe est génial."
+    ]
+   ]
+  },
+  {
+   "id": "e2v06",
+   "kind": "vocab",
+   "title": "La création et les arts",
+   "emoji": "🎨",
+   "words": [
+    [
+     "artist",
+     "artiste",
+     "🧑‍🎨",
+     "My favourite artist is Banksy.",
+     "Mon artiste préféré, c'est Banksy."
+    ],
+    [
+     "painting",
+     "tableau, peinture",
+     "🖼️",
+     "A famous painting.",
+     "Un tableau célèbre."
+    ],
+    [
+     "exhibition",
+     "exposition",
+     "🏛️",
+     "An exhibition at the museum.",
+     "Une exposition au musée."
+    ],
+    [
+     "masterpiece",
+     "chef-d'œuvre",
+     "✨",
+     "It's a masterpiece!",
+     "C'est un chef-d'œuvre !"
+    ],
+    [
+     "inspiration",
+     "inspiration",
+     "💡",
+     "Nature is her inspiration.",
+     "La nature est son inspiration."
+    ],
+    [
+     "street art",
+     "art urbain",
+     "🎨",
+     "Street art is everywhere in Bristol.",
+     "L'art urbain est partout à Bristol."
+    ],
+    [
+     "perform",
+     "jouer, se produire",
+     "🎭",
+     "The band performed live.",
+     "Le groupe a joué en live."
+    ],
+    [
+     "audience",
+     "public, spectateurs",
+     "👏",
+     "The audience loved it.",
+     "Le public a adoré."
+    ],
+    [
+     "review",
+     "critique (d'une œuvre)",
+     "⭐",
+     "The film got good reviews.",
+     "Le film a eu de bonnes critiques."
+    ],
+    [
+     "draw",
+     "dessiner",
+     "✏️",
+     "I love drawing manga.",
+     "J'adore dessiner des mangas."
+    ],
+    [
+     "creative",
+     "créatif",
+     "🌈",
+     "She's very creative.",
+     "Elle est très créative."
+    ],
+    [
+     "novel",
+     "roman",
+     "📕",
+     "A novel by Jane Austen.",
+     "Un roman de Jane Austen."
+    ]
+   ]
+  },
+  {
+   "id": "e2v07",
+   "kind": "vocab",
+   "title": "Saisir le monde : médias et planète",
+   "emoji": "🌍",
+   "words": [
+    [
+     "the news",
+     "les informations",
+     "📰",
+     "I watch the news.",
+     "Je regarde les infos."
+    ],
+    [
+     "headline",
+     "gros titre",
+     "🗞️",
+     "Today's headlines.",
+     "Les gros titres du jour."
+    ],
+    [
+     "fake news",
+     "fausses informations",
+     "🤥",
+     "Be careful with fake news.",
+     "Fais attention aux fausses infos."
+    ],
+    [
+     "source",
+     "source",
+     "🔎",
+     "Check your sources.",
+     "Vérifie tes sources."
+    ],
+    [
+     "climate change",
+     "changement climatique",
+     "🌡️",
+     "Climate change is a real threat.",
+     "Le changement climatique est une vraie menace."
+    ],
+    [
+     "environment",
+     "environnement",
+     "🌳",
+     "Protect the environment.",
+     "Protège l'environnement."
+    ],
+    [
+     "waste",
+     "déchets, gaspiller",
+     "🗑️",
+     "Don't waste food.",
+     "Ne gaspille pas la nourriture."
+    ],
+    [
+     "recycle",
+     "recycler",
+     "♻️",
+     "We recycle plastic.",
+     "On recycle le plastique."
+    ],
+    [
+     "global warming",
+     "réchauffement climatique",
+     "🔥",
+     "Global warming is getting worse.",
+     "Le réchauffement s'aggrave."
+    ],
+    [
+     "protest",
+     "manifester, manifestation",
+     "✊",
+     "Students protested for the climate.",
+     "Des élèves ont manifesté pour le climat."
+    ],
+    [
+     "endangered species",
+     "espèce menacée",
+     "🐼",
+     "Pandas are an endangered species.",
+     "Le panda est une espèce menacée."
+    ],
+    [
+     "influence",
+     "influencer, influence",
+     "📲",
+     "Social media influence young people.",
+     "Les réseaux influencent les jeunes."
+    ]
+   ]
+  },
+  {
+   "id": "e2v08",
+   "kind": "vocab",
+   "title": "Le passé dans le présent",
+   "emoji": "🏰",
+   "words": [
+    [
+     "history",
+     "histoire (passé)",
+     "📜",
+     "I love British history.",
+     "J'adore l'histoire britannique."
+    ],
+    [
+     "century",
+     "siècle",
+     "💯",
+     "In the 19th century.",
+     "Au XIXe siècle."
+    ],
+    [
+     "heritage",
+     "patrimoine",
+     "🏰",
+     "Our cultural heritage.",
+     "Notre patrimoine culturel."
+    ],
+    [
+     "monument",
+     "monument",
+     "🗽",
+     "A famous monument.",
+     "Un monument célèbre."
+    ],
+    [
+     "war",
+     "guerre",
+     "⚔️",
+     "The Second World War.",
+     "La Seconde Guerre mondiale."
+    ],
+    [
+     "peace",
+     "paix",
+     "🕊️",
+     "We want peace.",
+     "On veut la paix."
+    ],
+    [
+     "king",
+     "roi",
+     "🤴",
+     "The king lives in a palace.",
+     "Le roi vit dans un palais."
+    ],
+    [
+     "queen",
+     "reine",
+     "👸",
+     "Queen Elizabeth II.",
+     "La reine Élisabeth II."
+    ],
+    [
+     "tradition",
+     "tradition",
+     "🎎",
+     "A family tradition.",
+     "Une tradition familiale."
+    ],
+    [
+     "celebrate",
+     "fêter, célébrer",
+     "🎉",
+     "We celebrate Christmas.",
+     "On fête Noël."
+    ],
+    [
+     "ancestors",
+     "ancêtres",
+     "🌳",
+     "My ancestors came from Ireland.",
+     "Mes ancêtres venaient d'Irlande."
+    ],
+    [
+     "slavery",
+     "esclavage",
+     "⛓️",
+     "The abolition of slavery.",
+     "L'abolition de l'esclavage."
+    ]
+   ]
+  },
+  {
+   "id": "e2v09",
+   "kind": "vocab",
+   "title": "Verbes irréguliers indispensables",
+   "emoji": "🔁",
+   "words": [
+    [
+     "began",
+     "a commencé (begin)",
+     "🏁",
+     "The film began at 8.",
+     "Le film a commencé à 8 h."
+    ],
+    [
+     "brought",
+     "a apporté (bring)",
+     "🎁",
+     "She brought a cake.",
+     "Elle a apporté un gâteau."
+    ],
+    [
+     "chose",
+     "a choisi (choose)",
+     "☝️",
+     "I chose the red one.",
+     "J'ai choisi le rouge."
+    ],
+    [
+     "felt",
+     "a ressenti (feel)",
+     "💗",
+     "I felt sad.",
+     "Je me suis sentie triste."
+    ],
+    [
+     "found",
+     "a trouvé (find)",
+     "🔎",
+     "I found my keys.",
+     "J'ai trouvé mes clés."
+    ],
+    [
+     "forgot",
+     "a oublié (forget)",
+     "🙈",
+     "I forgot my bag.",
+     "J'ai oublié mon sac."
+    ],
+    [
+     "gave",
+     "a donné (give)",
+     "🤲",
+     "He gave me a book.",
+     "Il m'a donné un livre."
+    ],
+    [
+     "knew",
+     "savait (know)",
+     "🧠",
+     "I knew it!",
+     "Je le savais !"
+    ],
+    [
+     "left",
+     "est parti (leave)",
+     "🚪",
+     "She left early.",
+     "Elle est partie tôt."
+    ],
+    [
+     "lost",
+     "a perdu (lose)",
+     "😞",
+     "We lost the match.",
+     "On a perdu le match."
+    ],
+    [
+     "paid",
+     "a payé (pay)",
+     "💳",
+     "I paid by card.",
+     "J'ai payé par carte."
+    ],
+    [
+     "wrote",
+     "a écrit (write)",
+     "✍️",
+     "He wrote a song.",
+     "Il a écrit une chanson."
+    ]
+   ]
+  },
+  {
+   "id": "e2v10",
+   "kind": "vocab",
+   "title": "Connecteurs pour argumenter",
+   "emoji": "🧱",
+   "words": [
+    [
+     "first of all",
+     "tout d'abord",
+     "1️⃣",
+     "First of all, let me explain.",
+     "Tout d'abord, laissez-moi expliquer."
+    ],
+    [
+     "then",
+     "ensuite",
+     "2️⃣",
+     "Then, we went home.",
+     "Ensuite, on est rentrés."
+    ],
+    [
+     "finally",
+     "enfin, finalement",
+     "🏁",
+     "Finally, I'd like to say thanks.",
+     "Enfin, j'aimerais dire merci."
+    ],
+    [
+     "however",
+     "cependant",
+     "↪️",
+     "It's cheap. However, it's ugly.",
+     "C'est pas cher. Cependant, c'est moche."
+    ],
+    [
+     "although",
+     "bien que",
+     "🤔",
+     "Although it was cold, we swam.",
+     "Bien qu'il fasse froid, on a nagé."
+    ],
+    [
+     "moreover",
+     "de plus",
+     "➕",
+     "Moreover, it's free.",
+     "De plus, c'est gratuit."
+    ],
+    [
+     "therefore",
+     "par conséquent",
+     "➡️",
+     "It rained; therefore, we stayed in.",
+     "Il a plu ; donc, on est restés dedans."
+    ],
+    [
+     "on the one hand",
+     "d'un côté",
+     "🤲",
+     "On the one hand, it's useful…",
+     "D'un côté, c'est utile…"
+    ],
+    [
+     "on the other hand",
+     "d'un autre côté",
+     "🔄",
+     "…on the other hand, it's expensive.",
+     "… d'un autre côté, c'est cher."
+    ],
+    [
+     "whereas",
+     "alors que (opposition)",
+     "⚖️",
+     "I love cats, whereas my sister loves dogs.",
+     "J'aime les chats, alors que ma sœur aime les chiens."
+    ],
+    [
+     "because of",
+     "à cause de",
+     "⚠️",
+     "Because of the rain, the match was cancelled.",
+     "À cause de la pluie, le match a été annulé."
+    ],
+    [
+     "for example",
+     "par exemple",
+     "📌",
+     "For example, I play the guitar.",
+     "Par exemple, je joue de la guitare."
+    ]
+   ]
+  },
+  {
+   "id": "e2v11",
+   "kind": "vocab",
+   "title": "Donner son avis",
+   "emoji": "🗣️",
+   "words": [
+    [
+     "in my opinion",
+     "à mon avis",
+     "💭",
+     "In my opinion, it's a good idea.",
+     "À mon avis, c'est une bonne idée."
+    ],
+    [
+     "I think that",
+     "je pense que",
+     "🤔",
+     "I think that you're right.",
+     "Je pense que tu as raison."
+    ],
+    [
+     "I agree",
+     "je suis d'accord",
+     "👍",
+     "I agree with you.",
+     "Je suis d'accord avec toi."
+    ],
+    [
+     "I disagree",
+     "je ne suis pas d'accord",
+     "👎",
+     "Sorry, I disagree.",
+     "Désolée, je ne suis pas d'accord."
+    ],
+    [
+     "you're right",
+     "tu as raison",
+     "✅",
+     "Yes, you're right.",
+     "Oui, tu as raison."
+    ],
+    [
+     "you're wrong",
+     "tu as tort",
+     "❌",
+     "I think you're wrong.",
+     "Je pense que tu as tort."
+    ],
+    [
+     "it depends",
+     "ça dépend",
+     "🤷",
+     "It depends on the weather.",
+     "Ça dépend du temps."
+    ],
+    [
+     "to be honest",
+     "pour être honnête",
+     "😅",
+     "To be honest, I don't like it.",
+     "Pour être honnête, je n'aime pas."
+    ],
+    [
+     "I'm not sure",
+     "je ne suis pas sûre",
+     "❓",
+     "I'm not sure about that.",
+     "Je n'en suis pas sûre."
+    ],
+    [
+     "it seems to me",
+     "il me semble",
+     "👀",
+     "It seems to me that it's unfair.",
+     "Il me semble que c'est injuste."
+    ],
+    [
+     "as far as I'm concerned",
+     "en ce qui me concerne",
+     "🙋",
+     "As far as I'm concerned, it's fine.",
+     "En ce qui me concerne, ça va."
+    ],
+    [
+     "point of view",
+     "point de vue",
+     "🔭",
+     "From my point of view…",
+     "De mon point de vue…"
+    ]
+   ]
+  },
+  {
+   "id": "e2v12",
+   "kind": "vocab",
+   "title": "Relations et sentiments",
+   "emoji": "💞",
+   "words": [
+    [
+     "friendship",
+     "amitié",
+     "🫶",
+     "Our friendship is important.",
+     "Notre amitié est importante."
+    ],
+    [
+     "relationship",
+     "relation",
+     "💑",
+     "A good relationship with my parents.",
+     "Une bonne relation avec mes parents."
+    ],
+    [
+     "jealous",
+     "jaloux",
+     "😒",
+     "Don't be jealous.",
+     "Ne sois pas jalouse."
+    ],
+    [
+     "support",
+     "soutenir, soutien",
+     "🤗",
+     "My friends support me.",
+     "Mes amis me soutiennent."
+    ],
+    [
+     "lonely",
+     "seul (qui se sent seul)",
+     "🥺",
+     "She feels lonely.",
+     "Elle se sent seule."
+    ],
+    [
+     "fall out with",
+     "se brouiller avec",
+     "💔",
+     "I fell out with my best friend.",
+     "Je me suis brouillée avec ma meilleure amie."
+    ],
+    [
+     "make up",
+     "se réconcilier",
+     "🤝",
+     "We made up the next day.",
+     "On s'est réconciliées le lendemain."
+    ],
+    [
+     "apologize",
+     "s'excuser",
+     "🙏",
+     "He apologized to me.",
+     "Il s'est excusé auprès de moi."
+    ],
+    [
+     "forgive",
+     "pardonner",
+     "🕊️",
+     "I forgive you.",
+     "Je te pardonne."
+    ],
+    [
+     "share",
+     "partager",
+     "🔁",
+     "We share everything.",
+     "On partage tout."
+    ],
+    [
+     "care about",
+     "tenir à, se soucier de",
+     "💗",
+     "I care about you.",
+     "Je tiens à toi."
+    ],
+    [
+     "rely on",
+     "compter sur",
+     "🫂",
+     "You can rely on me.",
+     "Tu peux compter sur moi."
+    ]
+   ]
+  }
+ ]
+}

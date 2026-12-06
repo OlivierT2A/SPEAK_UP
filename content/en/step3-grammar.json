@@ -1,0 +1,1136 @@
+{
+ "lessons": [
+  {
+   "id": "e3g01",
+   "kind": "grammar",
+   "title": "Le passif",
+   "emoji": "🔄",
+   "min": 8,
+   "explain": [
+    "Le **passif** met en avant ce qui **subit** l'action : **be + participe passé**. *The Mona Lisa **was painted** by Leonardo da Vinci.*",
+    "On conjugue **be** au temps voulu : présent *is made*, prétérit *was built*, present perfect *has been sold*, futur *will be announced*, modal *can be seen*.",
+    "L'agent (celui qui fait l'action) est introduit par **by**, mais on l'omet souvent : *English is spoken all over the world.*",
+    "Très utile pour les documents de presse et de science : *A new vaccine has been developed.*"
+   ],
+   "examples": [
+    [
+     "This film was directed by Greta Gerwig.",
+     "Ce film a été réalisé par Greta Gerwig."
+    ],
+    [
+     "Phones are made in China.",
+     "Les téléphones sont fabriqués en Chine."
+    ],
+    [
+     "The results will be published tomorrow.",
+     "Les résultats seront publiés demain."
+    ],
+    [
+     "My bike has been stolen!",
+     "On m'a volé mon vélo !"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "The Eiffel Tower ___ in 1889.",
+     "c": [
+      "built",
+      "was built",
+      "has built"
+     ],
+     "a": 1,
+     "why": "Passif au prétérit : was + built."
+    },
+    {
+     "t": "mcq",
+     "q": "English ___ in many countries.",
+     "c": [
+      "is spoken",
+      "speaks",
+      "is speaking"
+     ],
+     "a": 0,
+     "why": "Passif au présent : is + spoken."
+    },
+    {
+     "t": "input",
+     "q": "The match ___ (cancel) yesterday because of the rain.",
+     "a": [
+      "was cancelled",
+      "was canceled"
+     ],
+     "why": "was + participe."
+    },
+    {
+     "t": "mcq",
+     "q": "A new law ___ next year.",
+     "c": [
+      "will be voted",
+      "will vote",
+      "is voted"
+     ],
+     "a": 0,
+     "why": "Passif futur : will be + participe."
+    },
+    {
+     "t": "mcq",
+     "q": "« On m'a offert un livre » →",
+     "c": [
+      "I was given a book.",
+      "I gave a book.",
+      "A book gave me."
+     ],
+     "a": 0,
+     "why": "« On » se traduit souvent par un passif."
+    },
+    {
+     "t": "input",
+     "q": "My phone has ___ (steal)!",
+     "a": [
+      "been stolen"
+     ],
+     "why": "Present perfect passif : has been + stolen."
+    },
+    {
+     "t": "order",
+     "q": "« Ce roman a été écrit par une jeune autrice. »",
+     "a": "This novel was written by a young author.",
+     "why": "was written by…"
+    },
+    {
+     "t": "read",
+     "text": "A new species of frog has been discovered in Peru. It was found by a team of students during a research trip. The frog is only 1 cm long and it is believed to be endangered.",
+     "q": "Qui a trouvé la grenouille ?",
+     "c": [
+      "des étudiants",
+      "des touristes",
+      "un photographe"
+     ],
+     "a": 0,
+     "why": "It was found by a team of students."
+    }
+   ]
+  },
+  {
+   "id": "e3g02",
+   "kind": "grammar",
+   "title": "Le discours rapporté",
+   "emoji": "💬",
+   "min": 9,
+   "explain": [
+    "Pour rapporter les paroles de quelqu'un : **say (that)…** ou **tell somebody (that)…**. *She said (that) she was tired.* *He told me (that) he was late.*",
+    "Avec un verbe introducteur au passé, on recule d'un temps : présent → **prétérit**, prétérit/present perfect → **pluperfect** (had + participe), will → **would**, can → **could**.",
+    "Questions : **asked if/whether** (oui/non) ou **asked + mot interrogatif**, avec l'ordre sujet-verbe : *She asked where I lived.* (pas « where did I live »)",
+    "Ordres : **told/asked somebody to + verbe** : *He told me to sit down.* Les repères bougent aussi : now → then, today → that day, tomorrow → the next day."
+   ],
+   "examples": [
+    [
+     "\"I'm hungry.\" → She said she was hungry.",
+     "Elle a dit qu'elle avait faim."
+    ],
+    [
+     "\"I'll call you.\" → He said he would call me.",
+     "Il a dit qu'il m'appellerait."
+    ],
+    [
+     "\"Do you like jazz?\" → She asked if I liked jazz.",
+     "Elle m'a demandé si j'aimais le jazz."
+    ],
+    [
+     "\"Close the door!\" → He told me to close the door.",
+     "Il m'a dit de fermer la porte."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "\"I am tired.\" → She said she ___ tired.",
+     "c": [
+      "is",
+      "was",
+      "has been"
+     ],
+     "a": 1,
+     "why": "présent → prétérit."
+    },
+    {
+     "t": "mcq",
+     "q": "\"I will help you.\" → He said he ___ help me.",
+     "c": [
+      "will",
+      "would",
+      "can"
+     ],
+     "a": 1,
+     "why": "will → would."
+    },
+    {
+     "t": "mcq",
+     "q": "He ___ me that he was leaving.",
+     "c": [
+      "said",
+      "told"
+     ],
+     "a": 1,
+     "why": "tell + personne ; say sans personne."
+    },
+    {
+     "t": "mcq",
+     "q": "\"Where do you live?\" → She asked me where ___ .",
+     "c": [
+      "did I live",
+      "I lived",
+      "do I live"
+     ],
+     "a": 1,
+     "why": "Question rapportée : ordre sujet + verbe."
+    },
+    {
+     "t": "input",
+     "q": "\"Can you swim?\" → He asked ___ I could swim.",
+     "a": [
+      "if",
+      "whether"
+     ],
+     "why": "Question oui/non → if / whether."
+    },
+    {
+     "t": "mcq",
+     "q": "\"Be quiet!\" → The teacher told us ___ quiet.",
+     "c": [
+      "to be",
+      "be",
+      "being"
+     ],
+     "a": 0,
+     "why": "Ordre → told + to + verbe."
+    },
+    {
+     "t": "order",
+     "q": "« Elle m'a dit qu'elle avait perdu son téléphone. »",
+     "a": "She told me she had lost her phone.",
+     "why": "prétérit → pluperfect (had lost)."
+    },
+    {
+     "t": "listen",
+     "say": "My brother said he would come home late.",
+     "q": "Qu'a dit le frère ?",
+     "c": [
+      "qu'il rentrerait tard",
+      "qu'il était en retard",
+      "qu'il ne viendrait pas"
+     ],
+     "a": 0,
+     "why": "he would come home late."
+    }
+   ]
+  },
+  {
+   "id": "e3g03",
+   "kind": "grammar",
+   "title": "Les phrasal verbs indispensables",
+   "emoji": "🧲",
+   "min": 8,
+   "explain": [
+    "Un **phrasal verb** = verbe + particule (up, out, off, on…). Le sens change complètement : *look* (regarder) → *look after* (s'occuper de), *look for* (chercher), *look forward to* (avoir hâte de).",
+    "Les plus fréquents : **give up** (abandonner), **find out** (découvrir), **carry on** (continuer), **turn down** (refuser / baisser), **put off** (reporter), **get over** (se remettre de), **set up** (créer, installer), **run out of** (manquer de), **come up with** (trouver une idée), **take after** (ressembler à un parent).",
+    "Avec un pronom complément, il se place **au milieu** : *Turn it down!* (pas « turn down it »).",
+    "💡 Apprends-les dans une phrase, pas en liste : c'est plus facile à retenir."
+   ],
+   "examples": [
+    [
+     "Don't give up!",
+     "N'abandonne pas !"
+    ],
+    [
+     "I found out the truth.",
+     "J'ai découvert la vérité."
+    ],
+    [
+     "We've run out of milk.",
+     "On n'a plus de lait."
+    ],
+    [
+     "I'm looking forward to the holidays.",
+     "J'ai hâte d'être en vacances."
+    ],
+    [
+     "She takes after her dad.",
+     "Elle ressemble à son père."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I'm ___ my keys. Have you seen them?",
+     "c": [
+      "looking for",
+      "looking after",
+      "looking up"
+     ],
+     "a": 0,
+     "why": "look for = chercher."
+    },
+    {
+     "t": "mcq",
+     "q": "She ___ her little brother after school.",
+     "c": [
+      "looks after",
+      "looks for",
+      "gives up"
+     ],
+     "a": 0,
+     "why": "look after = s'occuper de."
+    },
+    {
+     "t": "mcq",
+     "q": "Never ___ your dreams!",
+     "c": [
+      "give up",
+      "give in to",
+      "give out"
+     ],
+     "a": 0,
+     "why": "give up = abandonner."
+    },
+    {
+     "t": "mcq",
+     "q": "We've ___ bread. Can you buy some?",
+     "c": [
+      "run out of",
+      "run into",
+      "run away"
+     ],
+     "a": 0,
+     "why": "run out of = ne plus avoir de."
+    },
+    {
+     "t": "mcq",
+     "q": "The music is too loud. Please turn ___ .",
+     "c": [
+      "it down",
+      "down it"
+     ],
+     "a": 0,
+     "why": "Pronom au milieu : turn it down."
+    },
+    {
+     "t": "mcq",
+     "q": "I'm looking forward to ___ you.",
+     "c": [
+      "see",
+      "seeing"
+     ],
+     "a": 1,
+     "why": "look forward to + -ing (to est une préposition)."
+    },
+    {
+     "t": "input",
+     "q": "Elle a trouvé une super idée : She came ___ with a great idea.",
+     "a": [
+      "up"
+     ],
+     "why": "come up with = trouver (une idée)."
+    },
+    {
+     "t": "order",
+     "q": "« Il a mis longtemps à s'en remettre. »",
+     "a": "It took him a long time to get over it.",
+     "why": "get over = se remettre de."
+    }
+   ]
+  },
+  {
+   "id": "e3g04",
+   "kind": "grammar",
+   "title": "Depuis quand ? have been + -ing",
+   "emoji": "⏳",
+   "min": 7,
+   "explain": [
+    "Pour une action **commencée dans le passé et qui dure encore**, en insistant sur l'activité : **have/has been + -ing** + **for/since**. *I've been learning Spanish for five years.*",
+    "Questions : **How long have you been…?** *How long have you been waiting?* (Ça fait combien de temps que tu attends ?)",
+    "Avec les verbes d'état (know, be, have, like), on garde la forme simple : *I've known her since 2018.*",
+    "Il explique aussi un résultat visible : *You're out of breath! — I've been running.*"
+   ],
+   "examples": [
+    [
+     "I've been waiting for twenty minutes!",
+     "J'attends depuis vingt minutes !"
+    ],
+    [
+     "She's been working here since June.",
+     "Elle travaille ici depuis juin."
+    ],
+    [
+     "How long have you been living in Lyon?",
+     "Depuis combien de temps tu habites à Lyon ?"
+    ],
+    [
+     "It's been raining all day.",
+     "Il pleut depuis ce matin."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I ___ English for ten years.",
+     "c": [
+      "learn",
+      "have been learning",
+      "am learning"
+     ],
+     "a": 1,
+     "why": "Depuis + dure encore → have been + -ing."
+    },
+    {
+     "t": "mcq",
+     "q": "How long ___ you been waiting?",
+     "c": [
+      "have",
+      "are",
+      "did"
+     ],
+     "a": 0,
+     "why": "How long have you been…?"
+    },
+    {
+     "t": "mcq",
+     "q": "I've ___ him since primary school.",
+     "c": [
+      "been knowing",
+      "known"
+     ],
+     "a": 1,
+     "why": "know = verbe d'état → forme simple."
+    },
+    {
+     "t": "input",
+     "q": "She has been ___ (play) the piano since she was six.",
+     "a": [
+      "playing"
+     ],
+     "why": "has been + playing."
+    },
+    {
+     "t": "mcq",
+     "q": "Your eyes are red! — I ___ .",
+     "c": [
+      "have been crying",
+      "cry",
+      "am cried"
+     ],
+     "a": 0,
+     "why": "Résultat visible d'une activité → have been + -ing."
+    },
+    {
+     "t": "order",
+     "q": "« Depuis combien de temps apprends-tu l'espagnol ? »",
+     "a": "How long have you been learning Spanish?",
+     "why": "How long + have + you + been + -ing."
+    },
+    {
+     "t": "listen",
+     "say": "We've been living here for three years.",
+     "q": "Depuis combien de temps habitent-ils là ?",
+     "c": [
+      "3 ans",
+      "3 mois",
+      "13 ans"
+     ],
+     "a": 0,
+     "why": "for three years."
+    },
+    {
+     "t": "input",
+     "q": "It has ___ raining since this morning.",
+     "a": [
+      "been"
+     ],
+     "why": "has been + -ing."
+    }
+   ]
+  },
+  {
+   "id": "e3g05",
+   "kind": "grammar",
+   "title": "Le pluperfect : un passé dans le passé",
+   "emoji": "⏮️",
+   "min": 7,
+   "explain": [
+    "**had + participe passé** = une action **antérieure** à une autre action passée. *When I arrived, the film **had** already **started**.* (le film avait déjà commencé)",
+    "Idéal pour raconter : on revient en arrière dans l'histoire. *She was sad because she had lost her cat.*",
+    "Même forme à toutes les personnes : I had, she had, they had. Contraction : **'d** (*I'd forgotten*).",
+    "Mots fréquents : already, just, never, before, after, by the time."
+   ],
+   "examples": [
+    [
+     "When we got to the station, the train had left.",
+     "Quand on est arrivés à la gare, le train était parti."
+    ],
+    [
+     "I had never seen the sea before.",
+     "Je n'avais jamais vu la mer avant."
+    ],
+    [
+     "She had just finished when I called.",
+     "Elle venait de finir quand j'ai appelé."
+    ],
+    [
+     "They'd already eaten.",
+     "Ils avaient déjà mangé."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "When I arrived, the lesson ___ .",
+     "c": [
+      "has started",
+      "had started",
+      "starts"
+     ],
+     "a": 1,
+     "why": "Antérieur à « I arrived » → had started."
+    },
+    {
+     "t": "mcq",
+     "q": "I ___ never ___ snow before that trip.",
+     "c": [
+      "had / seen",
+      "have / saw",
+      "did / see"
+     ],
+     "a": 0,
+     "why": "had + seen."
+    },
+    {
+     "t": "input",
+     "q": "She was upset because she ___ (fail) her exam.",
+     "a": [
+      "had failed",
+      "'d failed"
+     ],
+     "why": "had + failed."
+    },
+    {
+     "t": "mcq",
+     "q": "By the time we got there, everybody ___ .",
+     "c": [
+      "had left",
+      "left",
+      "has left"
+     ],
+     "a": 0,
+     "why": "by the time → pluperfect."
+    },
+    {
+     "t": "mcq",
+     "q": "*I'd forgotten my keys* =",
+     "c": [
+      "J'avais oublié mes clés.",
+      "J'oublierais mes clés.",
+      "J'ai oublié mes clés."
+     ],
+     "a": 0,
+     "why": "'d + participe = had."
+    },
+    {
+     "t": "order",
+     "q": "« Il n'avait jamais pris l'avion. »",
+     "a": "He had never taken a plane.",
+     "why": "had never + taken."
+    },
+    {
+     "t": "read",
+     "text": "When Emma opened the door, she couldn't believe her eyes. Her friends had prepared a surprise party. They had decorated the whole flat and they had baked a huge cake.",
+     "q": "Qu'avaient fait les amis d'Emma ?",
+     "c": [
+      "Ils avaient préparé une fête surprise.",
+      "Ils avaient oublié son anniversaire.",
+      "Ils étaient partis en vacances."
+     ],
+     "a": 0,
+     "why": "Her friends had prepared a surprise party."
+    },
+    {
+     "t": "listen",
+     "say": "When I woke up, my parents had already left.",
+     "q": "Que s'était-il passé ?",
+     "c": [
+      "Les parents étaient déjà partis.",
+      "Les parents dormaient encore.",
+      "Les parents arrivaient."
+     ],
+     "a": 0,
+     "why": "had already left = étaient déjà partis."
+    }
+   ]
+  },
+  {
+   "id": "e3g06",
+   "kind": "grammar",
+   "title": "If… would : imaginer (conditionnel type 2)",
+   "emoji": "💭",
+   "min": 8,
+   "explain": [
+    "Pour une situation **imaginaire ou peu probable** : **If + prétérit, would + verbe**. *If I had more money, I would travel.* (Si j'avais plus d'argent, je voyagerais.)",
+    "Avec be, on dit souvent **were** à toutes les personnes : *If I were you, I would talk to her.* (À ta place…)",
+    "Jamais de would après if : *If I **knew**…* (pas « if I would know »). On peut aussi utiliser **could** ou **might** : *If you trained, you could win.*",
+    "Comparer : *If it rains, I'll stay home* (possible) / *If I were a bird, I would fly* (imaginaire)."
+   ],
+   "examples": [
+    [
+     "If I won the lottery, I would buy a house.",
+     "Si je gagnais au loto, j'achèterais une maison."
+    ],
+    [
+     "If I were you, I wouldn't do that.",
+     "À ta place, je ne ferais pas ça."
+    ],
+    [
+     "What would you do if you could fly?",
+     "Que ferais-tu si tu pouvais voler ?"
+    ],
+    [
+     "I'd be happier if I slept more.",
+     "Je serais plus heureuse si je dormais plus."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "If I ___ rich, I would travel the world.",
+     "c": [
+      "am",
+      "were",
+      "would be"
+     ],
+     "a": 1,
+     "why": "If + prétérit (were)."
+    },
+    {
+     "t": "mcq",
+     "q": "If she studied more, she ___ better marks.",
+     "c": [
+      "will get",
+      "would get",
+      "gets"
+     ],
+     "a": 1,
+     "why": "would + verbe."
+    },
+    {
+     "t": "input",
+     "q": "If I ___ (have) a car, I would drive to the beach.",
+     "a": [
+      "had"
+     ],
+     "why": "If + prétérit : had."
+    },
+    {
+     "t": "mcq",
+     "q": "« À ta place, je lui parlerais »",
+     "c": [
+      "If I were you, I would talk to him.",
+      "If I am you, I will talk to him.",
+      "If I would be you, I talk to him."
+     ],
+     "a": 0,
+     "why": "If I were you, I would…"
+    },
+    {
+     "t": "mcq",
+     "q": "What ___ you do if you met your idol?",
+     "c": [
+      "will",
+      "would",
+      "did"
+     ],
+     "a": 1,
+     "why": "Situation imaginaire → would."
+    },
+    {
+     "t": "mcq",
+     "q": "If it rains tomorrow, we ___ stay at home. (c'est possible)",
+     "c": [
+      "will",
+      "would"
+     ],
+     "a": 0,
+     "why": "Possible → type 1 : will."
+    },
+    {
+     "t": "order",
+     "q": "« Si je pouvais, je t'aiderais. »",
+     "a": "If I could, I would help you.",
+     "why": "If + could, would + verbe."
+    },
+    {
+     "t": "listen",
+     "say": "If I lived in London, I would go to concerts every week.",
+     "q": "Que ferait la personne si elle vivait à Londres ?",
+     "c": [
+      "aller à des concerts",
+      "apprendre l'anglais",
+      "travailler"
+     ],
+     "a": 0,
+     "why": "I would go to concerts."
+    }
+   ]
+  },
+  {
+   "id": "e3g07",
+   "kind": "grammar",
+   "title": "Regrets et déductions : should have, could have, must have",
+   "emoji": "🔍",
+   "min": 8,
+   "explain": [
+    "**Modal + have + participe passé** pour parler du **passé**.",
+    "**should have** = aurait dû (reproche, regret) : *I should have revised.* **shouldn't have** = n'aurait pas dû.",
+    "**could have** = aurait pu : *You could have told me!* ; **might have** = a peut-être : *She might have missed the bus.*",
+    "**must have** = a sûrement (déduction logique) : *He must have forgotten.* ; **can't have** = n'a sûrement pas : *She can't have seen us.*"
+   ],
+   "examples": [
+    [
+     "I should have listened to you.",
+     "J'aurais dû t'écouter."
+    ],
+    [
+     "You shouldn't have said that.",
+     "Tu n'aurais pas dû dire ça."
+    ],
+    [
+     "They must have left early.",
+     "Ils ont dû partir tôt."
+    ],
+    [
+     "You could have died!",
+     "Tu aurais pu mourir !"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I failed the test. I ___ more.",
+     "c": [
+      "should have studied",
+      "should study",
+      "must study"
+     ],
+     "a": 0,
+     "why": "Regret passé → should have + participe."
+    },
+    {
+     "t": "mcq",
+     "q": "The ground is wet. It ___ rained.",
+     "c": [
+      "must have",
+      "should have",
+      "can have"
+     ],
+     "a": 0,
+     "why": "Déduction → must have."
+    },
+    {
+     "t": "mcq",
+     "q": "She ___ seen us, she was facing the other way.",
+     "c": [
+      "can't have",
+      "must have"
+     ],
+     "a": 0,
+     "why": "Déduction négative → can't have."
+    },
+    {
+     "t": "input",
+     "q": "Tu aurais pu m'appeler ! You ___ have called me!",
+     "a": [
+      "could"
+     ],
+     "why": "aurait pu = could have."
+    },
+    {
+     "t": "mcq",
+     "q": "I'm sorry, I ___ have shouted at you.",
+     "c": [
+      "shouldn't",
+      "mustn't",
+      "couldn't"
+     ],
+     "a": 0,
+     "why": "n'aurait pas dû → shouldn't have."
+    },
+    {
+     "t": "mcq",
+     "q": "He isn't answering. He ___ have gone to bed. (peut-être)",
+     "c": [
+      "might",
+      "must",
+      "should"
+     ],
+     "a": 0,
+     "why": "peut-être → might have."
+    },
+    {
+     "t": "order",
+     "q": "« J'aurais dû partir plus tôt. »",
+     "a": "I should have left earlier.",
+     "why": "should have + left."
+    },
+    {
+     "t": "mcq",
+     "q": "You must have ___ tired after the trip.",
+     "c": [
+      "been",
+      "be",
+      "being"
+     ],
+     "a": 0,
+     "why": "must have + participe (been)."
+    }
+   ]
+  },
+  {
+   "id": "e3g08",
+   "kind": "grammar",
+   "title": "Exprimer un souhait : I wish, if only",
+   "emoji": "🌠",
+   "min": 7,
+   "base": "e3g06",
+   "explain": [
+    "**I wish + prétérit** = regret sur le **présent** : *I wish I had more time.* (Si seulement j'avais plus de temps.) Avec be : *I wish I were taller.*",
+    "**I wish + pluperfect** = regret sur le **passé** : *I wish I had gone to the party.* (J'aurais aimé y aller.)",
+    "**I wish + would** = agacement, souhait qu'une personne change : *I wish you would stop talking!*",
+    "**If only…** a le même sens, en plus fort : *If only I knew!*"
+   ],
+   "examples": [
+    [
+     "I wish I could speak Japanese.",
+     "J'aimerais savoir parler japonais."
+    ],
+    [
+     "I wish I had listened.",
+     "J'aurais dû écouter (je regrette)."
+    ],
+    [
+     "If only it were the weekend!",
+     "Si seulement c'était le week-end !"
+    ],
+    [
+     "I wish it would stop raining.",
+     "J'aimerais qu'il arrête de pleuvoir."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I wish I ___ taller.",
+     "c": [
+      "am",
+      "were",
+      "will be"
+     ],
+     "a": 1,
+     "why": "Souhait présent → prétérit (were)."
+    },
+    {
+     "t": "mcq",
+     "q": "I wish I ___ to the concert last night. (regret)",
+     "c": [
+      "went",
+      "had gone",
+      "would go"
+     ],
+     "a": 1,
+     "why": "Regret passé → had + participe."
+    },
+    {
+     "t": "mcq",
+     "q": "I wish you ___ stop interrupting me!",
+     "c": [
+      "would",
+      "will",
+      "had"
+     ],
+     "a": 0,
+     "why": "Agacement → wish + would."
+    },
+    {
+     "t": "input",
+     "q": "J'aimerais avoir un chien : I wish I ___ a dog.",
+     "a": [
+      "had"
+     ],
+     "why": "wish + prétérit."
+    },
+    {
+     "t": "mcq",
+     "q": "If only I ___ the answer!",
+     "c": [
+      "knew",
+      "know",
+      "have known"
+     ],
+     "a": 0,
+     "why": "If only + prétérit."
+    },
+    {
+     "t": "order",
+     "q": "« J'aimerais pouvoir voler. »",
+     "a": "I wish I could fly.",
+     "why": "wish + could."
+    },
+    {
+     "t": "listen",
+     "say": "I wish I had studied harder last year.",
+     "q": "Que regrette la personne ?",
+     "c": [
+      "de ne pas avoir assez travaillé",
+      "d'avoir trop travaillé",
+      "de ne pas être partie"
+     ],
+     "a": 0,
+     "why": "I wish I had studied harder."
+    },
+    {
+     "t": "mcq",
+     "q": "*I wish I hadn't said that* =",
+     "c": [
+      "Je regrette d'avoir dit ça.",
+      "J'aimerais dire ça.",
+      "Je n'ai pas dit ça."
+     ],
+     "a": 0,
+     "why": "wish + had not = regret d'une action passée."
+    }
+   ]
+  },
+  {
+   "id": "e3g09",
+   "kind": "grammar",
+   "title": "But et concession : so that, in order to, despite, although",
+   "emoji": "🎯",
+   "min": 8,
+   "explain": [
+    "**But** : **to / in order to + verbe** (*I study in order to pass*), **so that + sujet + can/could/will** (*I speak slowly so that you can understand*).",
+    "**Concession** (malgré, bien que) : **although / even though + phrase** (*Although it was late, we went out*) ; **despite / in spite of + nom ou -ing** (*Despite the rain, we went out*).",
+    "Opposition : **whereas / while** (alors que), **however** (cependant, en début de phrase suivie d'une virgule).",
+    "Ces connecteurs font gagner beaucoup de points en expression écrite !"
+   ],
+   "examples": [
+    [
+     "I'm saving money in order to travel.",
+     "J'économise pour voyager."
+    ],
+    [
+     "Speak louder so that everyone can hear.",
+     "Parle plus fort pour que tout le monde entende."
+    ],
+    [
+     "Although she was tired, she kept running.",
+     "Bien qu'elle soit fatiguée, elle a continué à courir."
+    ],
+    [
+     "Despite the cold, we went swimming.",
+     "Malgré le froid, on est allés nager."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "___ it was raining, we played the match.",
+     "c": [
+      "Although",
+      "Despite"
+     ],
+     "a": 0,
+     "why": "Although + phrase."
+    },
+    {
+     "t": "mcq",
+     "q": "___ the rain, we played the match.",
+     "c": [
+      "Although",
+      "Despite"
+     ],
+     "a": 1,
+     "why": "Despite + nom."
+    },
+    {
+     "t": "mcq",
+     "q": "She went to London ___ improve her English.",
+     "c": [
+      "to",
+      "for",
+      "so that"
+     ],
+     "a": 0,
+     "why": "But + verbe → to (jamais « for improve »)."
+    },
+    {
+     "t": "mcq",
+     "q": "I'll explain again so that you ___ understand.",
+     "c": [
+      "can",
+      "to",
+      "for"
+     ],
+     "a": 0,
+     "why": "so that + sujet + can."
+    },
+    {
+     "t": "input",
+     "q": "In spite ___ his injury, he won the race.",
+     "a": [
+      "of"
+     ],
+     "why": "in spite of + nom."
+    },
+    {
+     "t": "mcq",
+     "q": "My brother loves sport ___ I prefer reading.",
+     "c": [
+      "whereas",
+      "despite",
+      "so that"
+     ],
+     "a": 0,
+     "why": "Opposition → whereas."
+    },
+    {
+     "t": "order",
+     "q": "« Malgré ses efforts, elle a échoué. »",
+     "a": "Despite her efforts, she failed.",
+     "why": "Despite + nom."
+    },
+    {
+     "t": "mcq",
+     "q": "Despite ___ hard, he didn't pass.",
+     "c": [
+      "working",
+      "he worked",
+      "work"
+     ],
+     "a": 0,
+     "why": "Despite + -ing."
+    }
+   ]
+  },
+  {
+   "id": "e3g10",
+   "kind": "grammar",
+   "title": "Faire faire : make, let, have something done",
+   "emoji": "🧑‍🔧",
+   "min": 7,
+   "explain": [
+    "**make somebody do** = obliger quelqu'un à faire : *My parents make me do the dishes.* (sans to)",
+    "**let somebody do** = laisser, permettre : *They let me go out on Saturdays.* (sans to)",
+    "**be allowed to** = avoir le droit de : *I'm not allowed to use my phone at dinner.*",
+    "**have/get something done** = faire faire par quelqu'un d'autre : *I had my hair cut.* (Je me suis fait couper les cheveux.)"
+   ],
+   "examples": [
+    [
+     "The teacher made us rewrite the essay.",
+     "Le prof nous a fait réécrire la rédaction."
+    ],
+    [
+     "Let me help you.",
+     "Laisse-moi t'aider."
+    ],
+    [
+     "Are you allowed to go out at night?",
+     "Tu as le droit de sortir le soir ?"
+    ],
+    [
+     "We're having our kitchen painted.",
+     "On fait repeindre notre cuisine."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "My mum makes me ___ my room every Saturday.",
+     "c": [
+      "clean",
+      "to clean",
+      "cleaning"
+     ],
+     "a": 0,
+     "why": "make + personne + verbe sans to."
+    },
+    {
+     "t": "mcq",
+     "q": "My parents let me ___ to the party.",
+     "c": [
+      "go",
+      "to go",
+      "going"
+     ],
+     "a": 0,
+     "why": "let + verbe sans to."
+    },
+    {
+     "t": "mcq",
+     "q": "We aren't ___ to wear make-up at school.",
+     "c": [
+      "let",
+      "allowed",
+      "made"
+     ],
+     "a": 1,
+     "why": "be allowed to = avoir le droit de."
+    },
+    {
+     "t": "mcq",
+     "q": "« Je me suis fait couper les cheveux »",
+     "c": [
+      "I had my hair cut.",
+      "I cut my hair by someone.",
+      "I made my hair cut."
+     ],
+     "a": 0,
+     "why": "have something done."
+    },
+    {
+     "t": "input",
+     "q": "Laisse-moi tranquille ! ___ me alone!",
+     "a": [
+      "Leave",
+      "Let"
+     ],
+     "why": "leave me alone (laisse-moi tranquille) — ou let me be."
+    },
+    {
+     "t": "mcq",
+     "q": "The film made me ___ .",
+     "c": [
+      "cry",
+      "to cry",
+      "crying"
+     ],
+     "a": 0,
+     "why": "make + verbe sans to."
+    },
+    {
+     "t": "order",
+     "q": "« Mes parents ne me laissent pas sortir. »",
+     "a": "My parents don't let me go out.",
+     "why": "let + me + go out."
+    },
+    {
+     "t": "mcq",
+     "q": "I'm going to have my phone ___ .",
+     "c": [
+      "repair",
+      "repaired",
+      "repairing"
+     ],
+     "a": 1,
+     "why": "have + objet + participe passé."
+    }
+   ]
+  }
+ ]
+}

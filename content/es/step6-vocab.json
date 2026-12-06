@@ -1,0 +1,924 @@
+{
+ "lessons": [
+  {
+   "id": "s2v01",
+   "kind": "vocab",
+   "title": "Entre générations",
+   "emoji": "👵",
+   "words": [
+    [
+     "la generación",
+     "la génération",
+     "👨‍👩‍👧",
+     "Mi generación creció con internet.",
+     "Ma génération a grandi avec internet."
+    ],
+    [
+     "los mayores",
+     "les personnes âgées",
+     "🧓",
+     "Hay que respetar a los mayores.",
+     "Il faut respecter les personnes âgées."
+    ],
+    [
+     "la infancia",
+     "l'enfance",
+     "🧸",
+     "Tuve una infancia feliz.",
+     "J'ai eu une enfance heureuse."
+    ],
+    [
+     "el adolescente",
+     "l'adolescent",
+     "🧑",
+     "Los adolescentes duermen poco.",
+     "Les ados dorment peu."
+    ],
+    [
+     "crecer",
+     "grandir",
+     "🌱",
+     "Crecí en un pueblo.",
+     "J'ai grandi dans un village."
+    ],
+    [
+     "criar",
+     "élever",
+     "🍼",
+     "Mi abuela me crió.",
+     "Ma grand-mère m'a élevée."
+    ],
+    [
+     "discutir",
+     "se disputer, discuter",
+     "😤",
+     "Discuto con mi madre.",
+     "Je me dispute avec ma mère."
+    ],
+    [
+     "el consejo",
+     "le conseil",
+     "💬",
+     "Mi abuelo da buenos consejos.",
+     "Mon grand-père donne de bons conseils."
+    ],
+    [
+     "el recuerdo",
+     "le souvenir",
+     "💭",
+     "Un recuerdo bonito.",
+     "Un beau souvenir."
+    ],
+    [
+     "hoy en día",
+     "de nos jours",
+     "📱",
+     "Hoy en día todos tienen móvil.",
+     "De nos jours tout le monde a un portable."
+    ],
+    [
+     "la brecha generacional",
+     "le fossé des générations",
+     "↔️",
+     "Existe una brecha generacional.",
+     "Il existe un fossé des générations."
+    ],
+    [
+     "llevarse bien con",
+     "bien s'entendre avec",
+     "🤗",
+     "Me llevo bien con mis padres.",
+     "Je m'entends bien avec mes parents."
+    ]
+   ]
+  },
+  {
+   "id": "s2v02",
+   "kind": "vocab",
+   "title": "El mundo laboral",
+   "emoji": "💼",
+   "words": [
+    [
+     "el trabajo",
+     "le travail",
+     "💼",
+     "Busco trabajo.",
+     "Je cherche du travail."
+    ],
+    [
+     "el oficio",
+     "le métier",
+     "🛠️",
+     "Un oficio artesanal.",
+     "Un métier artisanal."
+    ],
+    [
+     "el sueldo",
+     "le salaire",
+     "💶",
+     "Un buen sueldo.",
+     "Un bon salaire."
+    ],
+    [
+     "el paro",
+     "le chômage",
+     "📉",
+     "Mi tío está en paro.",
+     "Mon oncle est au chômage."
+    ],
+    [
+     "las prácticas",
+     "le stage",
+     "🎓",
+     "Hice prácticas en un hotel.",
+     "J'ai fait un stage dans un hôtel."
+    ],
+    [
+     "la entrevista",
+     "l'entretien",
+     "🤝",
+     "Tengo una entrevista.",
+     "J'ai un entretien."
+    ],
+    [
+     "el currículum",
+     "le CV",
+     "📄",
+     "Envía tu currículum.",
+     "Envoie ton CV."
+    ],
+    [
+     "la empresa",
+     "l'entreprise",
+     "🏢",
+     "Una empresa grande.",
+     "Une grande entreprise."
+    ],
+    [
+     "el jefe",
+     "le chef, le patron",
+     "😤",
+     "Mi jefe es estricto.",
+     "Mon chef est strict."
+    ],
+    [
+     "ganar dinero",
+     "gagner de l'argent",
+     "💰",
+     "Quiero ganar dinero.",
+     "Je veux gagner de l'argent."
+    ],
+    [
+     "a tiempo parcial",
+     "à temps partiel",
+     "⏱️",
+     "Trabajo a tiempo parcial.",
+     "Je travaille à temps partiel."
+    ],
+    [
+     "solicitar",
+     "postuler, demander",
+     "📨",
+     "Solicité un puesto.",
+     "J'ai postulé à un poste."
+    ]
+   ]
+  },
+  {
+   "id": "s2v03",
+   "kind": "vocab",
+   "title": "La ciudad y el barrio",
+   "emoji": "🏙️",
+   "words": [
+    [
+     "el barrio",
+     "le quartier",
+     "🏘️",
+     "Mi barrio es tranquilo.",
+     "Mon quartier est calme."
+    ],
+    [
+     "las afueras",
+     "la banlieue",
+     "🏙️",
+     "Vivimos en las afueras.",
+     "On habite en banlieue."
+    ],
+    [
+     "el campo",
+     "la campagne",
+     "🌾",
+     "Prefiero el campo.",
+     "Je préfère la campagne."
+    ],
+    [
+     "el pueblo",
+     "le village",
+     "🏡",
+     "Un pueblo blanco andaluz.",
+     "Un village blanc andalou."
+    ],
+    [
+     "ruidoso",
+     "bruyant",
+     "🔊",
+     "La ciudad es ruidosa.",
+     "La ville est bruyante."
+    ],
+    [
+     "la contaminación",
+     "la pollution",
+     "🏭",
+     "Hay mucha contaminación.",
+     "Il y a beaucoup de pollution."
+    ],
+    [
+     "el tráfico",
+     "la circulation",
+     "🚗",
+     "¡Cuánto tráfico!",
+     "Que de circulation !"
+    ],
+    [
+     "el transporte público",
+     "les transports en commun",
+     "🚇",
+     "Uso el transporte público.",
+     "Je prends les transports en commun."
+    ],
+    [
+     "la vivienda",
+     "le logement",
+     "🏠",
+     "La vivienda es cara.",
+     "Le logement est cher."
+    ],
+    [
+     "el alquiler",
+     "le loyer",
+     "🔑",
+     "El alquiler sube.",
+     "Le loyer augmente."
+    ],
+    [
+     "el vecino",
+     "le voisin",
+     "👋",
+     "Mi vecino es simpático.",
+     "Mon voisin est sympa."
+    ],
+    [
+     "el ayuntamiento",
+     "la mairie",
+     "🏛️",
+     "El ayuntamiento está en la plaza.",
+     "La mairie est sur la place."
+    ]
+   ]
+  },
+  {
+   "id": "s2v04",
+   "kind": "vocab",
+   "title": "Representación de sí",
+   "emoji": "🪞",
+   "words": [
+    [
+     "la autoestima",
+     "l'estime de soi",
+     "💪",
+     "Tener autoestima es importante.",
+     "Avoir de l'estime de soi est important."
+    ],
+    [
+     "la apariencia",
+     "l'apparence",
+     "🪞",
+     "No juzgues por la apariencia.",
+     "Ne juge pas sur l'apparence."
+    ],
+    [
+     "el aspecto físico",
+     "l'apparence physique",
+     "🧍",
+     "Le importa mucho el aspecto físico.",
+     "L'apparence compte beaucoup pour lui."
+    ],
+    [
+     "parecerse a",
+     "ressembler à",
+     "👯",
+     "Me parezco a mi madre.",
+     "Je ressemble à ma mère."
+    ],
+    [
+     "el estereotipo",
+     "le stéréotype",
+     "🏷️",
+     "Es un estereotipo.",
+     "C'est un stéréotype."
+    ],
+    [
+     "juzgar",
+     "juger",
+     "⚖️",
+     "No me juzgues.",
+     "Ne me juge pas."
+    ],
+    [
+     "sentirse",
+     "se sentir",
+     "💗",
+     "Me siento bien.",
+     "Je me sens bien."
+    ],
+    [
+     "la presión",
+     "la pression",
+     "👥",
+     "La presión del grupo.",
+     "La pression du groupe."
+    ],
+    [
+     "el acoso escolar",
+     "le harcèlement scolaire",
+     "🚫",
+     "Hay que luchar contra el acoso escolar.",
+     "Il faut lutter contre le harcèlement scolaire."
+    ],
+    [
+     "la confianza",
+     "la confiance",
+     "🤝",
+     "Tengo confianza en ti.",
+     "J'ai confiance en toi."
+    ],
+    [
+     "ser uno mismo",
+     "être soi-même",
+     "🌟",
+     "Hay que ser una misma.",
+     "Il faut être soi-même."
+    ],
+    [
+     "el reflejo",
+     "le reflet",
+     "🪞",
+     "Mi reflejo en el espejo.",
+     "Mon reflet dans le miroir."
+    ]
+   ]
+  },
+  {
+   "id": "s2v05",
+   "kind": "vocab",
+   "title": "Deporte y sociedad",
+   "emoji": "🏅",
+   "words": [
+    [
+     "la competición",
+     "la compétition",
+     "🏆",
+     "Una competición nacional.",
+     "Une compétition nationale."
+    ],
+    [
+     "el entrenador",
+     "l'entraîneur",
+     "📣",
+     "Mi entrenador es exigente.",
+     "Mon entraîneur est exigeant."
+    ],
+    [
+     "entrenar",
+     "s'entraîner",
+     "🏋️",
+     "Entreno tres veces por semana.",
+     "Je m'entraîne trois fois par semaine."
+    ],
+    [
+     "el aficionado",
+     "le supporter",
+     "📣",
+     "Los aficionados cantan.",
+     "Les supporters chantent."
+    ],
+    [
+     "el campeón",
+     "le champion",
+     "🥇",
+     "Nadal es un gran campeón.",
+     "Nadal est un grand champion."
+    ],
+    [
+     "los Juegos Olímpicos",
+     "les Jeux olympiques",
+     "🏅",
+     "Los Juegos Olímpicos de Barcelona.",
+     "Les JO de Barcelone."
+    ],
+    [
+     "la lesión",
+     "la blessure",
+     "🤕",
+     "Tiene una lesión en la rodilla.",
+     "Il a une blessure au genou."
+    ],
+    [
+     "el dopaje",
+     "le dopage",
+     "💉",
+     "El dopaje es trampa.",
+     "Le dopage, c'est de la triche."
+    ],
+    [
+     "el juego limpio",
+     "le fair-play",
+     "🤝",
+     "El juego limpio es fundamental.",
+     "Le fair-play est fondamental."
+    ],
+    [
+     "superarse",
+     "se dépasser",
+     "🚀",
+     "El deporte ayuda a superarse.",
+     "Le sport aide à se dépasser."
+    ],
+    [
+     "el récord",
+     "le record",
+     "⏱️",
+     "Batió el récord.",
+     "Il a battu le record."
+    ],
+    [
+     "el espíritu de equipo",
+     "l'esprit d'équipe",
+     "👥",
+     "Tenemos espíritu de equipo.",
+     "On a l'esprit d'équipe."
+    ]
+   ]
+  },
+  {
+   "id": "s2v06",
+   "kind": "vocab",
+   "title": "Creación y artes",
+   "emoji": "🎨",
+   "words": [
+    [
+     "el cuadro",
+     "le tableau",
+     "🖼️",
+     "Un cuadro de Picasso.",
+     "Un tableau de Picasso."
+    ],
+    [
+     "el pintor",
+     "le peintre",
+     "🧑‍🎨",
+     "Frida Kahlo fue una gran pintora.",
+     "Frida Kahlo fut une grande peintre."
+    ],
+    [
+     "la exposición",
+     "l'exposition",
+     "🏛️",
+     "Una exposición en el Prado.",
+     "Une exposition au Prado."
+    ],
+    [
+     "la obra maestra",
+     "le chef-d'œuvre",
+     "✨",
+     "El Guernica es una obra maestra.",
+     "Guernica est un chef-d'œuvre."
+    ],
+    [
+     "el grafiti",
+     "le graffiti",
+     "🎨",
+     "Los grafitis de Valparaíso.",
+     "Les graffitis de Valparaíso."
+    ],
+    [
+     "el escritor",
+     "l'écrivain",
+     "✍️",
+     "Un escritor colombiano.",
+     "Un écrivain colombien."
+    ],
+    [
+     "la novela",
+     "le roman",
+     "📕",
+     "Una novela de García Márquez.",
+     "Un roman de García Márquez."
+    ],
+    [
+     "el cantante",
+     "le chanteur",
+     "🎤",
+     "Mi cantante favorita es Rosalía.",
+     "Ma chanteuse préférée est Rosalía."
+    ],
+    [
+     "el público",
+     "le public",
+     "👏",
+     "Al público le encantó.",
+     "Le public a adoré."
+    ],
+    [
+     "actuar",
+     "jouer (un rôle), agir",
+     "🎭",
+     "Actúa en una serie.",
+     "Elle joue dans une série."
+    ],
+    [
+     "el museo",
+     "le musée",
+     "🏛️",
+     "El museo Reina Sofía.",
+     "Le musée Reina Sofía."
+    ],
+    [
+     "inspirarse en",
+     "s'inspirer de",
+     "💡",
+     "Se inspira en la naturaleza.",
+     "Il s'inspire de la nature."
+    ]
+   ]
+  },
+  {
+   "id": "s2v07",
+   "kind": "vocab",
+   "title": "Medio ambiente y medios",
+   "emoji": "🌍",
+   "words": [
+    [
+     "el medio ambiente",
+     "l'environnement",
+     "🌳",
+     "Proteger el medio ambiente.",
+     "Protéger l'environnement."
+    ],
+    [
+     "el cambio climático",
+     "le changement climatique",
+     "🌡️",
+     "El cambio climático nos afecta.",
+     "Le changement climatique nous touche."
+    ],
+    [
+     "reciclar",
+     "recycler",
+     "♻️",
+     "Reciclo el plástico.",
+     "Je recycle le plastique."
+    ],
+    [
+     "los residuos",
+     "les déchets",
+     "🗑️",
+     "Producimos muchos residuos.",
+     "On produit beaucoup de déchets."
+    ],
+    [
+     "malgastar",
+     "gaspiller",
+     "💸",
+     "No malgastes el agua.",
+     "Ne gaspille pas l'eau."
+    ],
+    [
+     "la sequía",
+     "la sécheresse",
+     "🏜️",
+     "España sufre la sequía.",
+     "L'Espagne souffre de la sécheresse."
+    ],
+    [
+     "las noticias",
+     "les informations",
+     "📰",
+     "Veo las noticias.",
+     "Je regarde les infos."
+    ],
+    [
+     "el periódico",
+     "le journal",
+     "🗞️",
+     "Leo el periódico.",
+     "Je lis le journal."
+    ],
+    [
+     "el titular",
+     "le gros titre",
+     "📰",
+     "Un titular impactante.",
+     "Un titre choc."
+    ],
+    [
+     "los bulos",
+     "les fausses infos",
+     "🤥",
+     "Cuidado con los bulos.",
+     "Attention aux fausses infos."
+    ],
+    [
+     "la manifestación",
+     "la manifestation",
+     "✊",
+     "Una manifestación por el clima.",
+     "Une manifestation pour le climat."
+    ],
+    [
+     "el planeta",
+     "la planète",
+     "🌎",
+     "Salvemos el planeta.",
+     "Sauvons la planète."
+    ]
+   ]
+  },
+  {
+   "id": "s2v08",
+   "kind": "vocab",
+   "title": "El pasado en el presente",
+   "emoji": "🏰",
+   "words": [
+    [
+     "la historia",
+     "l'histoire",
+     "📜",
+     "Me gusta la historia de España.",
+     "J'aime l'histoire de l'Espagne."
+    ],
+    [
+     "el siglo",
+     "le siècle",
+     "💯",
+     "En el siglo XX.",
+     "Au XXe siècle."
+    ],
+    [
+     "la guerra civil",
+     "la guerre civile",
+     "⚔️",
+     "La guerra civil española.",
+     "La guerre civile espagnole."
+    ],
+    [
+     "la dictadura",
+     "la dictature",
+     "⛓️",
+     "La dictadura de Franco.",
+     "La dictature de Franco."
+    ],
+    [
+     "la democracia",
+     "la démocratie",
+     "🗳️",
+     "La llegada de la democracia.",
+     "L'arrivée de la démocratie."
+    ],
+    [
+     "el rey",
+     "le roi",
+     "🤴",
+     "El rey de España.",
+     "Le roi d'Espagne."
+    ],
+    [
+     "el patrimonio",
+     "le patrimoine",
+     "🏰",
+     "La Alhambra es patrimonio mundial.",
+     "L'Alhambra est au patrimoine mondial."
+    ],
+    [
+     "la memoria",
+     "la mémoire",
+     "💭",
+     "La memoria histórica.",
+     "La mémoire historique."
+    ],
+    [
+     "la tradición",
+     "la tradition",
+     "🎎",
+     "Una tradición familiar.",
+     "Une tradition familiale."
+    ],
+    [
+     "celebrar",
+     "fêter",
+     "🎉",
+     "Celebramos el Día de Muertos.",
+     "On fête le Jour des morts."
+    ],
+    [
+     "los antepasados",
+     "les ancêtres",
+     "🌳",
+     "Mis antepasados eran gallegos.",
+     "Mes ancêtres étaient galiciens."
+    ],
+    [
+     "la conquista",
+     "la conquête",
+     "⛵",
+     "La conquista de América.",
+     "La conquête de l'Amérique."
+    ]
+   ]
+  },
+  {
+   "id": "s2v09",
+   "kind": "vocab",
+   "title": "Verbes irréguliers au passé",
+   "emoji": "🔁",
+   "words": [
+    [
+     "fui",
+     "je suis allé(e) / j'ai été",
+     "🚶",
+     "Fui a Madrid.",
+     "Je suis allée à Madrid."
+    ],
+    [
+     "tuve",
+     "j'ai eu",
+     "🎁",
+     "Tuve suerte.",
+     "J'ai eu de la chance."
+    ],
+    [
+     "hice",
+     "j'ai fait",
+     "✅",
+     "Hice los deberes.",
+     "J'ai fait mes devoirs."
+    ],
+    [
+     "estuve",
+     "j'ai été (lieu, état)",
+     "📍",
+     "Estuve en Roma.",
+     "J'ai été à Rome."
+    ],
+    [
+     "pude",
+     "j'ai pu",
+     "💪",
+     "No pude dormir.",
+     "Je n'ai pas pu dormir."
+    ],
+    [
+     "dije",
+     "j'ai dit",
+     "💬",
+     "Le dije la verdad.",
+     "Je lui ai dit la vérité."
+    ],
+    [
+     "vine",
+     "je suis venu(e)",
+     "👉",
+     "Vine en tren.",
+     "Je suis venue en train."
+    ],
+    [
+     "puse",
+     "j'ai mis",
+     "🧥",
+     "Me puse el abrigo.",
+     "J'ai mis mon manteau."
+    ],
+    [
+     "era",
+     "c'était, j'étais (imparfait)",
+     "🕰️",
+     "Era muy tímida.",
+     "J'étais très timide."
+    ],
+    [
+     "iba",
+     "j'allais (imparfait)",
+     "🚌",
+     "Iba al colegio en bus.",
+     "J'allais à l'école en bus."
+    ],
+    [
+     "había",
+     "il y avait",
+     "📦",
+     "Había mucha gente.",
+     "Il y avait beaucoup de monde."
+    ],
+    [
+     "vi",
+     "j'ai vu",
+     "👀",
+     "Vi una película.",
+     "J'ai vu un film."
+    ]
+   ]
+  },
+  {
+   "id": "s2v10",
+   "kind": "vocab",
+   "title": "Connecteurs pour raconter et argumenter",
+   "emoji": "🧱",
+   "words": [
+    [
+     "primero",
+     "d'abord",
+     "1️⃣",
+     "Primero, desayuné.",
+     "D'abord, j'ai pris le petit-déj."
+    ],
+    [
+     "luego",
+     "ensuite",
+     "2️⃣",
+     "Luego, salí.",
+     "Ensuite, je suis sortie."
+    ],
+    [
+     "después",
+     "après",
+     "➡️",
+     "Después de comer.",
+     "Après avoir mangé."
+    ],
+    [
+     "al final",
+     "à la fin",
+     "🏁",
+     "Al final, ganamos.",
+     "À la fin, on a gagné."
+    ],
+    [
+     "de repente",
+     "tout à coup",
+     "⚡",
+     "De repente, se fue la luz.",
+     "Tout à coup, la lumière s'est coupée."
+    ],
+    [
+     "mientras",
+     "pendant que",
+     "⏳",
+     "Mientras estudiaba, llovía.",
+     "Pendant que j'étudiais, il pleuvait."
+    ],
+    [
+     "sin embargo",
+     "cependant",
+     "↪️",
+     "Sin embargo, no estoy de acuerdo.",
+     "Cependant, je ne suis pas d'accord."
+    ],
+    [
+     "además",
+     "de plus",
+     "➕",
+     "Además, es barato.",
+     "De plus, c'est bon marché."
+    ],
+    [
+     "por eso",
+     "c'est pourquoi",
+     "➡️",
+     "Estaba cansada, por eso me acosté.",
+     "J'étais fatiguée, c'est pourquoi je me suis couchée."
+    ],
+    [
+     "aunque",
+     "bien que, même si",
+     "🤔",
+     "Aunque llueve, salgo.",
+     "Même s'il pleut, je sors."
+    ],
+    [
+     "en mi opinión",
+     "à mon avis",
+     "💭",
+     "En mi opinión, es injusto.",
+     "À mon avis, c'est injuste."
+    ],
+    [
+     "por un lado… por otro lado",
+     "d'un côté… de l'autre",
+     "⚖️",
+     "Por un lado es útil, por otro lado es caro.",
+     "D'un côté c'est utile, de l'autre c'est cher."
+    ]
+   ]
+  }
+ ]
+}

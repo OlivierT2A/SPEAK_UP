@@ -1,0 +1,264 @@
+{
+ "lessons": [
+  {
+   "id": "sm1",
+   "kind": "mission",
+   "title": "Mission : te présenter",
+   "emoji": "🙋",
+   "min": 12,
+   "after": "sg04",
+   "intro": "Les 5 compétences en espagnol : écouter, lire, écrire, parler et dialoguer.",
+   "ex": [
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "¡Hola! Me llamo Carmen. Tengo dieciséis años y vivo en Málaga. Tengo un hermano y una gata.",
+     "q": "Quel âge a Carmen ?",
+     "c": [
+      "15 ans",
+      "16 ans",
+      "17 ans"
+     ],
+     "a": 1,
+     "why": "dieciséis = 16."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "¡Hola! Me llamo Carmen. Tengo dieciséis años y vivo en Málaga. Tengo un hermano y una gata.",
+     "q": "Quel animal a-t-elle ?",
+     "c": [
+      "un chien",
+      "une chatte",
+      "un cheval"
+     ],
+     "a": 1,
+     "why": "una gata = une chatte."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "¡Hola! Soy Diego, soy de Buenos Aires, en Argentina. Tengo diecisiete años. Soy alto y moreno. Soy un poco tímido, pero muy simpático. ¡Me encanta el fútbol!",
+     "q": "D'où vient Diego ?",
+     "c": [
+      "d'Espagne",
+      "d'Argentine",
+      "du Mexique"
+     ],
+     "a": 1,
+     "why": "Buenos Aires, en Argentina."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "¡Hola! Soy Diego, soy de Buenos Aires, en Argentina. Tengo diecisiete años. Soy alto y moreno. Soy un poco tímido, pero muy simpático. ¡Me encanta el fútbol!",
+     "q": "Comment est Diego ?",
+     "c": [
+      "petit et blond",
+      "grand et brun",
+      "grand et blond"
+     ],
+     "a": 1,
+     "why": "alto y moreno = grand et brun."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Présente-toi en espagnol en 3 à 5 phrases : prénom, âge, ville, famille, un trait de caractère.",
+     "hints": [
+      "Me llamo…",
+      "Tengo … años.",
+      "Vivo en…",
+      "Tengo un hermano / una hermana…",
+      "Soy…"
+     ],
+     "model": "¡Hola! Me llamo Lina. Tengo dieciséis años. Vivo en Nantes, en Francia. Tengo una hermana y un perro. Soy simpática y un poco tímida.",
+     "level": "A1"
+    },
+    {
+     "t": "speak",
+     "skill": "EO",
+     "prompt": "Dis ta présentation à voix haute. Enregistre-toi, réécoute-toi, recommence si tu veux.",
+     "model": "¡Hola! Me llamo Lina. Tengo dieciséis años. Vivo en Nantes. Soy simpática."
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Conversation : écoute chaque question et réponds à voix haute.",
+     "questions": [
+      "¿Cómo te llamas?",
+      "¿Cuántos años tienes?",
+      "¿Dónde vives?",
+      "¿Tienes hermanos?"
+     ],
+     "model": "Me llamo Lina. Tengo dieciséis años. Vivo en Nantes. Sí, tengo una hermana."
+    }
+   ]
+  },
+  {
+   "id": "sm2",
+   "kind": "mission",
+   "title": "Mission : ta journée et tes goûts",
+   "emoji": "📆",
+   "min": 12,
+   "after": "sg08",
+   "intro": "Raconter ses habitudes et dire ce qu'on aime : le présent et gustar en action.",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Me llamo Sofía y vivo en Bilbao. Me levanto a las siete y voy al instituto en metro. Me gustan las ciencias, pero no me gustan nada las matemáticas. Por la tarde, hago deporte: ¡me encanta el baloncesto!",
+     "q": "Comment Sofía va-t-elle au lycée ?",
+     "c": [
+      "en bus",
+      "en métro",
+      "à pied"
+     ],
+     "a": 1,
+     "why": "voy al instituto en metro."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "Me llamo Sofía y vivo en Bilbao. Me levanto a las siete y voy al instituto en metro. Me gustan las ciencias, pero no me gustan nada las matemáticas. Por la tarde, hago deporte: ¡me encanta el baloncesto!",
+     "q": "Quelle matière n'aime-t-elle pas ?",
+     "c": [
+      "les sciences",
+      "les maths",
+      "l'espagnol"
+     ],
+     "a": 1,
+     "why": "no me gustan nada las matemáticas."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Normalmente me levanto a las siete y media. Desayuno pan con tomate y voy al instituto a pie.",
+     "q": "À quelle heure se lève la personne ?",
+     "c": [
+      "7 h",
+      "7 h 30",
+      "8 h 30"
+     ],
+     "a": 1,
+     "why": "a las siete y media = 7 h 30."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Normalmente me levanto a las siete y media. Desayuno pan con tomate y voy al instituto a pie.",
+     "q": "Comment va-t-elle au lycée ?",
+     "c": [
+      "à pied",
+      "en bus",
+      "à vélo"
+     ],
+     "a": 0,
+     "why": "a pie = à pied."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Décris ta journée type et ce que tu aimes en 4 à 6 phrases.",
+     "hints": [
+      "Me levanto a las…",
+      "Voy al instituto en…",
+      "Me gusta / me gustan…",
+      "No me gusta…",
+      "Por la tarde…",
+      "Me acuesto a las…"
+     ],
+     "model": "Me levanto a las siete. Voy al instituto en autobús. Me gustan el inglés y la música, pero no me gustan las matemáticas. Por la tarde, veo series o salgo con mis amigos. Me acuesto a las once.",
+     "level": "A1-A2"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Conversation : réponds à voix haute à chaque question.",
+     "questions": [
+      "¿A qué hora te levantas?",
+      "¿Cómo vas al instituto?",
+      "¿Qué te gusta hacer?",
+      "¿Qué asignatura no te gusta?"
+     ],
+     "model": "Me levanto a las siete. Voy en autobús. Me gusta escuchar música. No me gustan las matemáticas."
+    }
+   ]
+  },
+  {
+   "id": "sm3",
+   "kind": "mission",
+   "title": "Mission : raconte ta semaine",
+   "emoji": "🎉",
+   "min": 13,
+   "after": "sg11",
+   "intro": "Ce que tu as fait cette semaine (passé composé) et ce que tu vas faire (ir a).",
+   "ex": [
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "¡Hola, Marta! Esta semana he tenido tres exámenes… ¡estoy cansadísima! Pero hoy he sacado un diez en inglés. Este fin de semana voy a ir a la playa con mi familia. ¿Quieres venir? Besos, Laura",
+     "q": "Qu'est-ce que Laura a eu aujourd'hui ?",
+     "c": [
+      "un 10 en anglais",
+      "un 10 en espagnol",
+      "trois contrôles"
+     ],
+     "a": 0,
+     "why": "hoy he sacado un diez en inglés."
+    },
+    {
+     "t": "read",
+     "skill": "CE",
+     "text": "¡Hola, Marta! Esta semana he tenido tres exámenes… ¡estoy cansadísima! Pero hoy he sacado un diez en inglés. Este fin de semana voy a ir a la playa con mi familia. ¿Quieres venir? Besos, Laura",
+     "q": "Ce week-end, Laura va…",
+     "c": [
+      "réviser",
+      "aller à la plage",
+      "rester chez elle"
+     ],
+     "a": 1,
+     "why": "voy a ir a la playa."
+    },
+    {
+     "t": "listen",
+     "skill": "CO",
+     "say": "Hoy he ido al cine con mis amigos. Hemos visto una película de terror. Mañana voy a dormir mucho.",
+     "q": "Quel film ont-ils vu ?",
+     "c": [
+      "une comédie",
+      "un film d'horreur",
+      "un dessin animé"
+     ],
+     "a": 1,
+     "why": "una película de terror = un film d'horreur."
+    },
+    {
+     "t": "write",
+     "skill": "EE",
+     "prompt": "Écris un message à un(e) ami(e) : ce que tu as fait cette semaine et ce que tu vas faire ce week-end.",
+     "hints": [
+      "Esta semana he…",
+      "Hoy he…",
+      "Estoy…",
+      "Este fin de semana voy a…",
+      "¿Quieres…?"
+     ],
+     "model": "¡Hola, Pablo! Esta semana he estudiado mucho y he tenido un examen de español. Hoy he jugado al baloncesto con mis amigos. Este fin de semana voy a ver una película y voy a dormir mucho. ¿Quieres venir al cine el sábado?",
+     "level": "A2"
+    },
+    {
+     "t": "speak",
+     "skill": "IO",
+     "prompt": "Un ami espagnol te pose ces questions. Réponds à voix haute.",
+     "questions": [
+      "¿Qué has hecho hoy?",
+      "¿Qué vas a hacer este fin de semana?",
+      "¿Estás cansada?"
+     ],
+     "model": "Hoy he ido al instituto y he hecho mis deberes. Este fin de semana voy a salir con mis amigos. Sí, estoy un poco cansada."
+    }
+   ]
+  }
+ ]
+}

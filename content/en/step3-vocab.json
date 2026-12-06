@@ -1,0 +1,924 @@
+{
+ "lessons": [
+  {
+   "id": "e3v01",
+   "kind": "vocab",
+   "title": "Identités et échanges",
+   "emoji": "🌐",
+   "words": [
+    [
+     "migration",
+     "migration",
+     "🧳",
+     "Migration has shaped Britain.",
+     "Les migrations ont façonné la Grande-Bretagne."
+    ],
+    [
+     "immigrant",
+     "immigré(e)",
+     "🛬",
+     "His grandparents were Irish immigrants.",
+     "Ses grands-parents étaient des immigrés irlandais."
+    ],
+    [
+     "border",
+     "frontière",
+     "🛂",
+     "They crossed the border at night.",
+     "Ils ont traversé la frontière de nuit."
+    ],
+    [
+     "refugee",
+     "réfugié(e)",
+     "⛺",
+     "Refugees fled the war.",
+     "Des réfugiés ont fui la guerre."
+    ],
+    [
+     "belong",
+     "appartenir, se sentir chez soi",
+     "🏡",
+     "I feel I belong here.",
+     "J'ai le sentiment d'être chez moi ici."
+    ],
+    [
+     "roots",
+     "racines",
+     "🌳",
+     "She went back to her roots.",
+     "Elle est retournée à ses racines."
+    ],
+    [
+     "abroad",
+     "à l'étranger",
+     "✈️",
+     "I'd like to study abroad.",
+     "J'aimerais étudier à l'étranger."
+    ],
+    [
+     "exchange",
+     "échange",
+     "🔄",
+     "A school exchange with Canada.",
+     "Un échange scolaire avec le Canada."
+    ],
+    [
+     "multicultural",
+     "multiculturel",
+     "🌍",
+     "London is very multicultural.",
+     "Londres est très multiculturelle."
+    ],
+    [
+     "integrate",
+     "s'intégrer",
+     "🧩",
+     "It takes time to integrate.",
+     "Il faut du temps pour s'intégrer."
+    ],
+    [
+     "homesick",
+     "qui a le mal du pays",
+     "🥺",
+     "I was homesick in Dublin.",
+     "J'avais le mal du pays à Dublin."
+    ],
+    [
+     "mother tongue",
+     "langue maternelle",
+     "👅",
+     "French is my mother tongue.",
+     "Le français est ma langue maternelle."
+    ]
+   ]
+  },
+  {
+   "id": "e3v02",
+   "kind": "vocab",
+   "title": "Espace privé, espace public",
+   "emoji": "🔐",
+   "words": [
+    [
+     "privacy",
+     "vie privée",
+     "🔒",
+     "Respect my privacy!",
+     "Respecte ma vie privée !"
+    ],
+    [
+     "personal data",
+     "données personnelles",
+     "📊",
+     "Apps collect personal data.",
+     "Les applis collectent des données personnelles."
+    ],
+    [
+     "surveillance",
+     "surveillance",
+     "📹",
+     "Mass surveillance worries people.",
+     "La surveillance de masse inquiète."
+    ],
+    [
+     "CCTV",
+     "vidéosurveillance",
+     "🎥",
+     "There are CCTV cameras everywhere.",
+     "Il y a des caméras partout."
+    ],
+    [
+     "public space",
+     "espace public",
+     "🏙️",
+     "Women should feel safe in public spaces.",
+     "Les femmes devraient se sentir en sécurité dans l'espace public."
+    ],
+    [
+     "freedom",
+     "liberté",
+     "🕊️",
+     "Freedom of expression.",
+     "La liberté d'expression."
+    ],
+    [
+     "rights",
+     "droits",
+     "⚖️",
+     "Human rights.",
+     "Les droits humains."
+    ],
+    [
+     "law",
+     "loi",
+     "📜",
+     "It's against the law.",
+     "C'est illégal."
+    ],
+    [
+     "harassment",
+     "harcèlement",
+     "🚫",
+     "Street harassment must stop.",
+     "Le harcèlement de rue doit cesser."
+    ],
+    [
+     "consent",
+     "consentement",
+     "✅",
+     "Without your consent.",
+     "Sans ton consentement."
+    ],
+    [
+     "intimacy",
+     "intimité",
+     "🫂",
+     "The intimacy of the home.",
+     "L'intimité du foyer."
+    ],
+    [
+     "neighbourhood watch",
+     "vigilance de quartier",
+     "👀",
+     "A neighbourhood watch group.",
+     "Un groupe de voisins vigilants."
+    ]
+   ]
+  },
+  {
+   "id": "e3v03",
+   "kind": "vocab",
+   "title": "Art et pouvoir",
+   "emoji": "🎭",
+   "words": [
+    [
+     "power",
+     "pouvoir",
+     "👑",
+     "Art can challenge power.",
+     "L'art peut défier le pouvoir."
+    ],
+    [
+     "propaganda",
+     "propagande",
+     "📢",
+     "War propaganda posters.",
+     "Des affiches de propagande de guerre."
+    ],
+    [
+     "censorship",
+     "censure",
+     "🚫",
+     "Censorship of the press.",
+     "La censure de la presse."
+    ],
+    [
+     "protest song",
+     "chanson engagée",
+     "🎸",
+     "Bob Dylan wrote protest songs.",
+     "Bob Dylan a écrit des chansons engagées."
+    ],
+    [
+     "satire",
+     "satire",
+     "😏",
+     "Political satire.",
+     "La satire politique."
+    ],
+    [
+     "cartoon",
+     "dessin de presse, caricature",
+     "✏️",
+     "A cartoon in the newspaper.",
+     "Un dessin dans le journal."
+    ],
+    [
+     "freedom of speech",
+     "liberté d'expression",
+     "🗣️",
+     "Freedom of speech is essential.",
+     "La liberté d'expression est essentielle."
+    ],
+    [
+     "government",
+     "gouvernement",
+     "🏛️",
+     "The government banned the book.",
+     "Le gouvernement a interdit le livre."
+    ],
+    [
+     "ban",
+     "interdire, interdiction",
+     "⛔",
+     "The film was banned.",
+     "Le film a été interdit."
+    ],
+    [
+     "criticize",
+     "critiquer",
+     "👎",
+     "He criticized the president.",
+     "Il a critiqué le président."
+    ],
+    [
+     "portrait",
+     "portrait",
+     "🖼️",
+     "A portrait of the Queen.",
+     "Un portrait de la reine."
+    ],
+    [
+     "committed",
+     "engagé",
+     "✊",
+     "A committed artist.",
+     "Un artiste engagé."
+    ]
+   ]
+  },
+  {
+   "id": "e3v04",
+   "kind": "vocab",
+   "title": "Citoyenneté et mondes virtuels",
+   "emoji": "🖥️",
+   "words": [
+    [
+     "citizen",
+     "citoyen(ne)",
+     "🧑‍🤝‍🧑",
+     "Every citizen can vote.",
+     "Chaque citoyen peut voter."
+    ],
+    [
+     "vote",
+     "voter, vote",
+     "🗳️",
+     "I'll vote next year.",
+     "Je voterai l'année prochaine."
+    ],
+    [
+     "election",
+     "élection",
+     "🗳️",
+     "The general election.",
+     "Les élections législatives."
+    ],
+    [
+     "virtual reality",
+     "réalité virtuelle",
+     "🥽",
+     "A virtual reality headset.",
+     "Un casque de réalité virtuelle."
+    ],
+    [
+     "avatar",
+     "avatar",
+     "👤",
+     "Create your avatar.",
+     "Crée ton avatar."
+    ],
+    [
+     "cyberbullying",
+     "cyberharcèlement",
+     "📵",
+     "Cyberbullying can destroy lives.",
+     "Le cyberharcèlement peut détruire des vies."
+    ],
+    [
+     "screen time",
+     "temps d'écran",
+     "⏱️",
+     "Reduce your screen time.",
+     "Réduis ton temps d'écran."
+    ],
+    [
+     "addicted",
+     "accro, dépendant",
+     "📱",
+     "He's addicted to his phone.",
+     "Il est accro à son téléphone."
+    ],
+    [
+     "algorithm",
+     "algorithme",
+     "🧮",
+     "The algorithm chooses what you see.",
+     "L'algorithme choisit ce que tu vois."
+    ],
+    [
+     "hacker",
+     "pirate informatique",
+     "💻",
+     "A hacker stole the data.",
+     "Un pirate a volé les données."
+    ],
+    [
+     "online",
+     "en ligne",
+     "🌐",
+     "I shop online.",
+     "J'achète en ligne."
+    ],
+    [
+     "digital",
+     "numérique",
+     "🔢",
+     "The digital world.",
+     "Le monde numérique."
+    ]
+   ]
+  },
+  {
+   "id": "e3v05",
+   "kind": "vocab",
+   "title": "Fictions et réalités",
+   "emoji": "📚",
+   "words": [
+    [
+     "fiction",
+     "fiction",
+     "📖",
+     "Is it fiction or reality?",
+     "Fiction ou réalité ?"
+    ],
+    [
+     "plot",
+     "intrigue",
+     "🧵",
+     "The plot is complicated.",
+     "L'intrigue est compliquée."
+    ],
+    [
+     "character",
+     "personnage",
+     "🦸",
+     "The main character is a girl.",
+     "Le personnage principal est une fille."
+    ],
+    [
+     "novel",
+     "roman",
+     "📕",
+     "A dystopian novel.",
+     "Un roman dystopique."
+    ],
+    [
+     "dystopia",
+     "dystopie",
+     "🌑",
+     "1984 is a famous dystopia.",
+     "1984 est une dystopie célèbre."
+    ],
+    [
+     "utopia",
+     "utopie",
+     "🌈",
+     "A perfect society: a utopia.",
+     "Une société parfaite : une utopie."
+    ],
+    [
+     "hero",
+     "héros",
+     "🦸",
+     "An unlikely hero.",
+     "Un héros improbable."
+    ],
+    [
+     "villain",
+     "méchant",
+     "🦹",
+     "The villain wants power.",
+     "Le méchant veut le pouvoir."
+    ],
+    [
+     "ending",
+     "fin (d'une histoire)",
+     "🔚",
+     "I hated the ending.",
+     "J'ai détesté la fin."
+    ],
+    [
+     "based on a true story",
+     "inspiré d'une histoire vraie",
+     "📰",
+     "The film is based on a true story.",
+     "Le film est inspiré d'une histoire vraie."
+    ],
+    [
+     "setting",
+     "cadre (lieu, époque)",
+     "🏞️",
+     "The setting is 1920s New York.",
+     "L'histoire se passe à New York dans les années 1920."
+    ],
+    [
+     "narrator",
+     "narrateur",
+     "🎙️",
+     "The narrator is a child.",
+     "Le narrateur est un enfant."
+    ]
+   ]
+  },
+  {
+   "id": "e3v06",
+   "kind": "vocab",
+   "title": "Innovations scientifiques et responsabilité",
+   "emoji": "🧬",
+   "words": [
+    [
+     "innovation",
+     "innovation",
+     "💡",
+     "A major innovation.",
+     "Une innovation majeure."
+    ],
+    [
+     "research",
+     "recherche",
+     "🔬",
+     "Medical research.",
+     "La recherche médicale."
+    ],
+    [
+     "scientist",
+     "scientifique",
+     "👩‍🔬",
+     "She's a famous scientist.",
+     "C'est une scientifique célèbre."
+    ],
+    [
+     "artificial intelligence",
+     "intelligence artificielle",
+     "🤖",
+     "Artificial intelligence is changing jobs.",
+     "L'IA transforme les métiers."
+    ],
+    [
+     "discovery",
+     "découverte",
+     "🔭",
+     "An important discovery.",
+     "Une découverte importante."
+    ],
+    [
+     "invention",
+     "invention",
+     "⚙️",
+     "The invention of the printing press.",
+     "L'invention de l'imprimerie."
+    ],
+    [
+     "ethics",
+     "éthique",
+     "⚖️",
+     "The ethics of genetic engineering.",
+     "L'éthique du génie génétique."
+    ],
+    [
+     "genetic",
+     "génétique",
+     "🧬",
+     "Genetic tests.",
+     "Des tests génétiques."
+    ],
+    [
+     "risk",
+     "risque",
+     "⚠️",
+     "There are risks.",
+     "Il y a des risques."
+    ],
+    [
+     "benefit",
+     "avantage, bénéfice",
+     "➕",
+     "The benefits of technology.",
+     "Les avantages de la technologie."
+    ],
+    [
+     "breakthrough",
+     "avancée majeure",
+     "🚀",
+     "A medical breakthrough.",
+     "Une avancée médicale majeure."
+    ],
+    [
+     "side effect",
+     "effet secondaire",
+     "💊",
+     "No side effects.",
+     "Pas d'effets secondaires."
+    ]
+   ]
+  },
+  {
+   "id": "e3v07",
+   "kind": "vocab",
+   "title": "Diversité et inclusion",
+   "emoji": "🤝",
+   "words": [
+    [
+     "diversity",
+     "diversité",
+     "🌈",
+     "We celebrate diversity.",
+     "On célèbre la diversité."
+    ],
+    [
+     "inclusion",
+     "inclusion",
+     "🫶",
+     "Inclusion at school.",
+     "L'inclusion à l'école."
+    ],
+    [
+     "equality",
+     "égalité",
+     "🟰",
+     "Gender equality.",
+     "L'égalité femmes-hommes."
+    ],
+    [
+     "discrimination",
+     "discrimination",
+     "🚫",
+     "Discrimination is illegal.",
+     "La discrimination est illégale."
+    ],
+    [
+     "racism",
+     "racisme",
+     "✋",
+     "Fight against racism.",
+     "Lutter contre le racisme."
+    ],
+    [
+     "disability",
+     "handicap",
+     "♿",
+     "People with disabilities.",
+     "Les personnes en situation de handicap."
+    ],
+    [
+     "minority",
+     "minorité",
+     "👥",
+     "Ethnic minorities.",
+     "Les minorités ethniques."
+    ],
+    [
+     "prejudice",
+     "préjugé",
+     "🏷️",
+     "Prejudice comes from ignorance.",
+     "Les préjugés viennent de l'ignorance."
+    ],
+    [
+     "tolerance",
+     "tolérance",
+     "☮️",
+     "Tolerance and respect.",
+     "Tolérance et respect."
+    ],
+    [
+     "accessible",
+     "accessible",
+     "🛗",
+     "The building is accessible.",
+     "Le bâtiment est accessible."
+    ],
+    [
+     "fight for",
+     "se battre pour",
+     "✊",
+     "She fights for equal rights.",
+     "Elle se bat pour l'égalité des droits."
+    ],
+    [
+     "civil rights",
+     "droits civiques",
+     "📜",
+     "The civil rights movement.",
+     "Le mouvement des droits civiques."
+    ]
+   ]
+  },
+  {
+   "id": "e3v08",
+   "kind": "vocab",
+   "title": "Territoire et mémoire",
+   "emoji": "🗺️",
+   "words": [
+    [
+     "territory",
+     "territoire",
+     "🗺️",
+     "A disputed territory.",
+     "Un territoire disputé."
+    ],
+    [
+     "memory",
+     "mémoire, souvenir",
+     "💭",
+     "The memory of the war.",
+     "La mémoire de la guerre."
+    ],
+    [
+     "memorial",
+     "mémorial",
+     "🕯️",
+     "A war memorial.",
+     "Un monument aux morts."
+    ],
+    [
+     "commemorate",
+     "commémorer",
+     "🎖️",
+     "We commemorate the victims.",
+     "On commémore les victimes."
+    ],
+    [
+     "colony",
+     "colonie",
+     "🚢",
+     "America was a British colony.",
+     "L'Amérique était une colonie britannique."
+    ],
+    [
+     "independence",
+     "indépendance",
+     "🎆",
+     "Independence Day.",
+     "Le jour de l'Indépendance."
+    ],
+    [
+     "landmark",
+     "site emblématique",
+     "🗽",
+     "A famous landmark.",
+     "Un site célèbre."
+    ],
+    [
+     "heritage",
+     "patrimoine",
+     "🏰",
+     "World heritage.",
+     "Le patrimoine mondial."
+    ],
+    [
+     "nation",
+     "nation",
+     "🏳️",
+     "A young nation.",
+     "Une jeune nation."
+    ],
+    [
+     "Native Americans",
+     "Amérindiens",
+     "🪶",
+     "The history of Native Americans.",
+     "L'histoire des Amérindiens."
+    ],
+    [
+     "empire",
+     "empire",
+     "👑",
+     "The British Empire.",
+     "L'Empire britannique."
+    ],
+    [
+     "the countryside",
+     "la campagne",
+     "🌾",
+     "The English countryside.",
+     "La campagne anglaise."
+    ]
+   ]
+  },
+  {
+   "id": "e3v09",
+   "kind": "vocab",
+   "title": "Phrasal verbs du quotidien",
+   "emoji": "🧲",
+   "words": [
+    [
+     "give up",
+     "abandonner",
+     "🏳️",
+     "Don't give up!",
+     "N'abandonne pas !"
+    ],
+    [
+     "look after",
+     "s'occuper de",
+     "🧸",
+     "I look after my sister.",
+     "Je garde ma sœur."
+    ],
+    [
+     "find out",
+     "découvrir, apprendre",
+     "🔎",
+     "I found out the truth.",
+     "J'ai découvert la vérité."
+    ],
+    [
+     "turn down",
+     "refuser, baisser",
+     "🔉",
+     "She turned down the offer.",
+     "Elle a refusé l'offre."
+    ],
+    [
+     "carry on",
+     "continuer",
+     "▶️",
+     "Carry on!",
+     "Continue !"
+    ],
+    [
+     "put off",
+     "reporter",
+     "📅",
+     "Don't put it off.",
+     "Ne le reporte pas."
+    ],
+    [
+     "get over",
+     "se remettre de",
+     "🩹",
+     "I got over it.",
+     "Je m'en suis remise."
+    ],
+    [
+     "look forward to",
+     "avoir hâte de",
+     "🤩",
+     "I look forward to seeing you.",
+     "J'ai hâte de te voir."
+    ],
+    [
+     "set up",
+     "créer, installer",
+     "🏗️",
+     "They set up a company.",
+     "Ils ont créé une entreprise."
+    ],
+    [
+     "run out of",
+     "ne plus avoir de",
+     "🫙",
+     "We ran out of time.",
+     "On a manqué de temps."
+    ],
+    [
+     "come up with",
+     "trouver (une idée)",
+     "💡",
+     "She came up with a plan.",
+     "Elle a trouvé un plan."
+    ],
+    [
+     "take after",
+     "ressembler à (un parent)",
+     "👪",
+     "I take after my mum.",
+     "Je tiens de ma mère."
+    ]
+   ]
+  },
+  {
+   "id": "e3v10",
+   "kind": "vocab",
+   "title": "Nuancer et argumenter",
+   "emoji": "⚖️",
+   "words": [
+    [
+     "furthermore",
+     "de plus",
+     "➕",
+     "Furthermore, it's cheaper.",
+     "De plus, c'est moins cher."
+    ],
+    [
+     "nevertheless",
+     "néanmoins",
+     "↪️",
+     "Nevertheless, there are risks.",
+     "Néanmoins, il y a des risques."
+    ],
+    [
+     "as a result",
+     "par conséquent",
+     "➡️",
+     "As a result, prices rose.",
+     "En conséquence, les prix ont augmenté."
+    ],
+    [
+     "to some extent",
+     "dans une certaine mesure",
+     "📏",
+     "I agree to some extent.",
+     "Je suis d'accord dans une certaine mesure."
+    ],
+    [
+     "it could be argued that",
+     "on pourrait dire que",
+     "🗨️",
+     "It could be argued that phones help.",
+     "On pourrait dire que les téléphones aident."
+    ],
+    [
+     "on the contrary",
+     "au contraire",
+     "🔄",
+     "On the contrary, it's useful.",
+     "Au contraire, c'est utile."
+    ],
+    [
+     "unlike",
+     "contrairement à",
+     "≠",
+     "Unlike my sister, I love maths.",
+     "Contrairement à ma sœur, j'adore les maths."
+    ],
+    [
+     "similarly",
+     "de même",
+     "🟰",
+     "Similarly, boys…",
+     "De même, les garçons…"
+    ],
+    [
+     "provided that",
+     "à condition que",
+     "✔️",
+     "You can go provided that you're back by 10.",
+     "Tu peux y aller à condition d'être rentrée à 22 h."
+    ],
+    [
+     "all in all",
+     "tout compte fait",
+     "🧾",
+     "All in all, it was a success.",
+     "Tout compte fait, c'était un succès."
+    ],
+    [
+     "in conclusion",
+     "en conclusion",
+     "🏁",
+     "In conclusion, I believe…",
+     "En conclusion, je pense…"
+    ],
+    [
+     "whereas",
+     "alors que",
+     "⚖️",
+     "He likes rap whereas I prefer pop.",
+     "Il aime le rap alors que je préfère la pop."
+    ]
+   ]
+  }
+ ]
+}

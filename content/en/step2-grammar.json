@@ -1,0 +1,1352 @@
+{
+ "lessons": [
+  {
+   "id": "e2g01",
+   "kind": "grammar",
+   "title": "Le prétérit : réviser et maîtriser les irréguliers",
+   "emoji": "⏪",
+   "min": 9,
+   "explain": [
+    "Rappel : le **prétérit** raconte une action **terminée**, coupée du présent : *yesterday*, *last year*, *in 2015*, *two days ago*.",
+    "Réguliers : **-ed** (worked, played, studied, stopped). Négation et question avec **did** + verbe simple : *I didn't go.* *Did you see it?*",
+    "Les irréguliers à connaître par cœur pour la seconde : begin → **began**, bring → **brought**, choose → **chose**, feel → **felt**, find → **found**, forget → **forgot**, give → **gave**, know → **knew**, leave → **left**, lose → **lost**, meet → **met**, pay → **paid**, think → **thought**, win → **won**, write → **wrote**.",
+    "💡 Astuce : apprends-les par familles de sons : bring/buy/think → brought/bought/thought."
+   ],
+   "examples": [
+    [
+     "I met my best friend in 2019.",
+     "J'ai rencontré ma meilleure amie en 2019."
+    ],
+    [
+     "We won the match last Saturday.",
+     "On a gagné le match samedi dernier."
+    ],
+    [
+     "She left school two years ago.",
+     "Elle a quitté l'école il y a deux ans."
+    ],
+    [
+     "Did you find your keys?",
+     "Tu as retrouvé tes clés ?"
+    ],
+    [
+     "I didn't know the answer.",
+     "Je ne connaissais pas la réponse."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "input",
+     "q": "think → ___ (prétérit)",
+     "a": [
+      "thought"
+     ],
+     "why": "think → thought."
+    },
+    {
+     "t": "input",
+     "q": "leave → ___ (prétérit)",
+     "a": [
+      "left"
+     ],
+     "why": "leave → left."
+    },
+    {
+     "t": "mcq",
+     "q": "We ___ the final last year.",
+     "c": [
+      "win",
+      "won",
+      "winned"
+     ],
+     "a": 1,
+     "why": "win → won."
+    },
+    {
+     "t": "mcq",
+     "q": "I ___ my phone at the party.",
+     "c": [
+      "lost",
+      "losed",
+      "lose"
+     ],
+     "a": 0,
+     "why": "lose → lost."
+    },
+    {
+     "t": "mcq",
+     "q": "___ she write to you?",
+     "c": [
+      "Did",
+      "Does",
+      "Was"
+     ],
+     "a": 0,
+     "why": "Question au prétérit → Did + verbe simple."
+    },
+    {
+     "t": "input",
+     "q": "They ___ (meet) in London in 2020.",
+     "a": [
+      "met"
+     ],
+     "why": "meet → met."
+    },
+    {
+     "t": "order",
+     "q": "« Je ne l'ai pas choisi. »",
+     "a": "I didn't choose it.",
+     "why": "didn't + verbe simple."
+    },
+    {
+     "t": "read",
+     "text": "When my grandmother was young, she left her village and found a job in Manchester. She met my grandfather at a concert. They didn't have much money, but they were happy.",
+     "q": "Où la grand-mère a-t-elle rencontré le grand-père ?",
+     "c": [
+      "au travail",
+      "à un concert",
+      "dans son village"
+     ],
+     "a": 1,
+     "why": "She met my grandfather at a concert."
+    }
+   ]
+  },
+  {
+   "id": "e2g02",
+   "kind": "grammar",
+   "title": "Raconter : prétérit simple ou en be + -ing",
+   "emoji": "🎬",
+   "min": 8,
+   "base": "e2g01",
+   "explain": [
+    "**Was/were + -ing** = une action **en cours** à un moment du passé, le décor : *At 8 pm, I was watching TV.*",
+    "**Prétérit simple** = une action **ponctuelle**, l'événement : *The phone rang.*",
+    "Ensemble, ils racontent une histoire : *I was walking home when it started to rain.* (Je rentrais quand il s'est mis à pleuvoir.)",
+    "**when** + action courte, **while** + action longue : *While she was cooking, the cat jumped on the table.*"
+   ],
+   "examples": [
+    [
+     "I was sleeping when you called.",
+     "Je dormais quand tu as appelé."
+    ],
+    [
+     "What were you doing at midnight?",
+     "Qu'est-ce que tu faisais à minuit ?"
+    ],
+    [
+     "While we were waiting, it started to snow.",
+     "Pendant qu'on attendait, il s'est mis à neiger."
+    ],
+    [
+     "They weren't listening.",
+     "Ils n'écoutaient pas."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I ___ TV when the lights went out.",
+     "c": [
+      "watched",
+      "was watching",
+      "am watching"
+     ],
+     "a": 1,
+     "why": "Action en cours (décor) → was + -ing."
+    },
+    {
+     "t": "mcq",
+     "q": "She was reading when somebody ___ the door.",
+     "c": [
+      "knocked",
+      "was knocking"
+     ],
+     "a": 0,
+     "why": "Action courte qui interrompt → prétérit simple."
+    },
+    {
+     "t": "input",
+     "q": "We ___ (play) football when it began to rain.",
+     "a": [
+      "were playing"
+     ],
+     "why": "we → were + playing."
+    },
+    {
+     "t": "mcq",
+     "q": "___ you sleeping when I called?",
+     "c": [
+      "Was",
+      "Were",
+      "Did"
+     ],
+     "a": 1,
+     "why": "you → were."
+    },
+    {
+     "t": "mcq",
+     "q": "___ I was walking home, I saw an accident.",
+     "c": [
+      "While",
+      "During"
+     ],
+     "a": 0,
+     "why": "while + phrase ; during + nom (during the film)."
+    },
+    {
+     "t": "order",
+     "q": "« Il ne faisait pas attention. »",
+     "a": "He wasn't paying attention.",
+     "why": "wasn't + paying."
+    },
+    {
+     "t": "listen",
+     "say": "I was having a shower when my phone rang.",
+     "q": "Que faisait la personne ?",
+     "c": [
+      "Elle prenait une douche.",
+      "Elle téléphonait.",
+      "Elle dormait."
+     ],
+     "a": 0,
+     "why": "I was having a shower = je prenais une douche."
+    },
+    {
+     "t": "mcq",
+     "q": "« Que faisais-tu hier à 10 h ? »",
+     "c": [
+      "What were you doing yesterday at 10?",
+      "What did you do yesterday at 10?",
+      "What you were doing yesterday at 10?"
+     ],
+     "a": 0,
+     "why": "Action en cours à un moment précis → were you doing."
+    }
+   ]
+  },
+  {
+   "id": "e2g03",
+   "kind": "grammar",
+   "title": "Le present perfect",
+   "emoji": "🔗",
+   "min": 9,
+   "explain": [
+    "Le **present perfect** fait le lien entre le passé et le présent : **have/has + participe passé**. *I have finished.* *She has lost her keys* (elle ne les a toujours pas).",
+    "On l'utilise pour une **expérience** (dans toute sa vie, sans date) : *Have you ever been to London?* *I've never eaten sushi.*",
+    "… et pour un **résultat présent** : *I've broken my phone* (il est cassé maintenant).",
+    "Mots-signaux : **ever** (déjà, dans une question), **never** (jamais), **already** (déjà), **yet** (pas encore / déjà, en fin de phrase négative ou interrogative), **just** (venir de).",
+    "Participes : réguliers en -ed ; irréguliers : been, done, gone, seen, eaten, written, taken, given, bought…"
+   ],
+   "examples": [
+    [
+     "I've just finished my homework.",
+     "Je viens de finir mes devoirs."
+    ],
+    [
+     "Have you ever been to the USA?",
+     "Tu es déjà allée aux États-Unis ?"
+    ],
+    [
+     "She has never seen snow.",
+     "Elle n'a jamais vu la neige."
+    ],
+    [
+     "I haven't finished yet.",
+     "Je n'ai pas encore fini."
+    ],
+    [
+     "They've already left.",
+     "Ils sont déjà partis."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I ___ never been to Spain.",
+     "c": [
+      "have",
+      "am",
+      "did"
+     ],
+     "a": 0,
+     "why": "Present perfect → have + been."
+    },
+    {
+     "t": "mcq",
+     "q": "She ___ lost her bag.",
+     "c": [
+      "have",
+      "has",
+      "is"
+     ],
+     "a": 1,
+     "why": "she → has."
+    },
+    {
+     "t": "input",
+     "q": "see → participe passé : ___",
+     "a": [
+      "seen"
+     ],
+     "why": "see, saw, seen."
+    },
+    {
+     "t": "input",
+     "q": "write → participe passé : ___",
+     "a": [
+      "written"
+     ],
+     "why": "write, wrote, written."
+    },
+    {
+     "t": "mcq",
+     "q": "Have you finished ___ ?",
+     "c": [
+      "yet",
+      "already",
+      "ever"
+     ],
+     "a": 0,
+     "why": "yet en fin de question."
+    },
+    {
+     "t": "mcq",
+     "q": "« Je viens de manger »",
+     "c": [
+      "I've just eaten.",
+      "I just ate now.",
+      "I come to eat."
+     ],
+     "a": 0,
+     "why": "venir de = have just + participe."
+    },
+    {
+     "t": "order",
+     "q": "« As-tu déjà vu ce film ? »",
+     "a": "Have you ever seen this film?",
+     "why": "Have + you + ever + seen."
+    },
+    {
+     "t": "listen",
+     "say": "I've already done my homework.",
+     "q": "Qu'as-tu entendu ?",
+     "c": [
+      "I've already done my homework.",
+      "I already do my homework.",
+      "I'll do my homework."
+     ],
+     "a": 0,
+     "why": "I've already done = j'ai déjà fait."
+    }
+   ]
+  },
+  {
+   "id": "e2g04",
+   "kind": "grammar",
+   "title": "Present perfect ou prétérit ? for, since, ago",
+   "emoji": "⚖️",
+   "min": 9,
+   "base": "e2g03",
+   "explain": [
+    "**Prétérit** = moment **daté**, terminé : *I saw him yesterday.* **Present perfect** = sans date, lien avec maintenant : *I've seen him.*",
+    "Piège n°1 : « depuis ». L'action **dure encore** → **present perfect** (pas le présent !) : *I've lived here for five years.* (J'habite ici depuis cinq ans.)",
+    "**for** + durée (for two years, for a week) ; **since** + point de départ (since 2020, since Monday).",
+    "**ago** = il y a, toujours avec le **prétérit** : *I moved here two years ago.*"
+   ],
+   "examples": [
+    [
+     "I've known her for ten years.",
+     "Je la connais depuis dix ans."
+    ],
+    [
+     "She's been ill since Monday.",
+     "Elle est malade depuis lundi."
+    ],
+    [
+     "We moved here three years ago.",
+     "On a emménagé ici il y a trois ans."
+    ],
+    [
+     "Did you see the match last night?",
+     "Tu as vu le match hier soir ?"
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I ___ in Lyon for five years. (et j'y habite toujours)",
+     "c": [
+      "live",
+      "have lived",
+      "lived"
+     ],
+     "a": 1,
+     "why": "depuis + l'action continue → present perfect."
+    },
+    {
+     "t": "mcq",
+     "q": "She has worked here ___ 2021.",
+     "c": [
+      "for",
+      "since",
+      "ago"
+     ],
+     "a": 1,
+     "why": "since + point de départ."
+    },
+    {
+     "t": "mcq",
+     "q": "I've had this phone ___ two years.",
+     "c": [
+      "for",
+      "since",
+      "ago"
+     ],
+     "a": 0,
+     "why": "for + durée."
+    },
+    {
+     "t": "mcq",
+     "q": "We ___ to Italy last summer.",
+     "c": [
+      "have been",
+      "went"
+     ],
+     "a": 1,
+     "why": "last summer = daté → prétérit."
+    },
+    {
+     "t": "mcq",
+     "q": "He left two hours ___ .",
+     "c": [
+      "ago",
+      "for",
+      "since"
+     ],
+     "a": 0,
+     "why": "ago = il y a, avec le prétérit."
+    },
+    {
+     "t": "input",
+     "q": "« Je la connais depuis 2019 » : I've known her ___ 2019.",
+     "a": [
+      "since"
+     ],
+     "why": "since + date."
+    },
+    {
+     "t": "mcq",
+     "q": "___ you ever ___ a horse?",
+     "c": [
+      "Have / ridden",
+      "Did / ride",
+      "Have / rode"
+     ],
+     "a": 0,
+     "why": "Expérience → present perfect : have + ridden."
+    },
+    {
+     "t": "order",
+     "q": "« J'habite ici depuis 2015. »",
+     "a": "I have lived here since 2015.",
+     "why": "depuis + action qui continue → present perfect + since."
+    }
+   ]
+  },
+  {
+   "id": "e2g05",
+   "kind": "grammar",
+   "title": "Le futur : will et be going to",
+   "emoji": "🔮",
+   "min": 8,
+   "explain": [
+    "**will + verbe** : prédiction, décision prise sur le moment, promesse. *It will be sunny tomorrow.* *I'll help you!*",
+    "**be going to + verbe** : projet déjà décidé, ou prédiction évidente. *I'm going to study medicine.* *Look at the clouds! It's going to rain.*",
+    "Négation : **won't** (= will not) ; *I'm not going to…*",
+    "⚠️ Après **when** et **if**, pas de will : *When I am 18, I will travel.* (Quand j'aurai 18 ans…)"
+   ],
+   "examples": [
+    [
+     "I think it will be fine.",
+     "Je pense que ça ira."
+    ],
+    [
+     "I'm going to visit my cousin next week.",
+     "Je vais rendre visite à mon cousin la semaine prochaine."
+    ],
+    [
+     "Don't worry, I won't tell anyone.",
+     "T'inquiète, je ne le dirai à personne."
+    ],
+    [
+     "When I finish school, I'll travel.",
+     "Quand j'aurai fini le lycée, je voyagerai."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "Look at those clouds! It ___ rain.",
+     "c": [
+      "is going to",
+      "will to",
+      "goes"
+     ],
+     "a": 0,
+     "why": "Prédiction évidente → going to."
+    },
+    {
+     "t": "mcq",
+     "q": "The phone is ringing. — OK, I ___ answer it.",
+     "c": [
+      "'ll",
+      "'m going to"
+     ],
+     "a": 0,
+     "why": "Décision prise sur le moment → will."
+    },
+    {
+     "t": "input",
+     "q": "I promise I ___ be late. (négatif, will)",
+     "a": [
+      "won't",
+      "will not"
+     ],
+     "why": "will not = won't."
+    },
+    {
+     "t": "mcq",
+     "q": "When I ___ 18, I'll learn to drive.",
+     "c": [
+      "will be",
+      "am",
+      "be"
+     ],
+     "a": 1,
+     "why": "Après when → présent."
+    },
+    {
+     "t": "mcq",
+     "q": "Next year, she ___ study in Ireland. (c'est décidé)",
+     "c": [
+      "is going to",
+      "goes to"
+     ],
+     "a": 0,
+     "why": "Projet décidé → going to."
+    },
+    {
+     "t": "order",
+     "q": "« Je pense que tu vas réussir. »",
+     "a": "I think you will succeed.",
+     "why": "Prédiction → will."
+    },
+    {
+     "t": "listen",
+     "say": "I'm going to work in a hospital.",
+     "q": "Quel est le projet ?",
+     "c": [
+      "travailler dans un hôpital",
+      "visiter un hôpital",
+      "aller chez le médecin"
+     ],
+     "a": 0,
+     "why": "going to work in a hospital."
+    },
+    {
+     "t": "mcq",
+     "q": "« Je t'aiderai »",
+     "c": [
+      "I'll help you.",
+      "I help you tomorrow.",
+      "I'm help you."
+     ],
+     "a": 0,
+     "why": "Promesse → will."
+    }
+   ]
+  },
+  {
+   "id": "e2g06",
+   "kind": "grammar",
+   "title": "Comparer : comparatifs et superlatifs",
+   "emoji": "📊",
+   "min": 8,
+   "explain": [
+    "**Adjectifs courts** (1 syllabe, ou 2 en -y) : **-er than** / **the -est**. *tall → taller than → the tallest* ; *happy → happier → the happiest*.",
+    "**Adjectifs longs** : **more … than** / **the most …**. *interesting → more interesting → the most interesting*.",
+    "Irréguliers : good → **better** → **the best** ; bad → **worse** → **the worst** ; far → **further** → **the furthest**.",
+    "Égalité : **as … as** (*as tall as*). Infériorité : **less … than** ou *not as … as*."
+   ],
+   "examples": [
+    [
+     "My brother is taller than me.",
+     "Mon frère est plus grand que moi."
+    ],
+    [
+     "This is the best day of my life!",
+     "C'est le plus beau jour de ma vie !"
+    ],
+    [
+     "Maths is more difficult than English.",
+     "Les maths, c'est plus dur que l'anglais."
+    ],
+    [
+     "She's as funny as her mother.",
+     "Elle est aussi drôle que sa mère."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "She is ___ than her brother.",
+     "c": [
+      "tall",
+      "taller",
+      "more tall"
+     ],
+     "a": 1,
+     "why": "Adjectif court → -er."
+    },
+    {
+     "t": "mcq",
+     "q": "This film is ___ than the book.",
+     "c": [
+      "interestinger",
+      "more interesting"
+     ],
+     "a": 1,
+     "why": "Adjectif long → more."
+    },
+    {
+     "t": "input",
+     "q": "good → comparatif : ___",
+     "a": [
+      "better"
+     ],
+     "why": "good → better (irrégulier)."
+    },
+    {
+     "t": "input",
+     "q": "bad → superlatif : the ___",
+     "a": [
+      "worst"
+     ],
+     "why": "bad → worse → the worst."
+    },
+    {
+     "t": "mcq",
+     "q": "It's the ___ day of the year.",
+     "c": [
+      "hotter",
+      "hottest",
+      "most hot"
+     ],
+     "a": 1,
+     "why": "Superlatif court : the + -est (hot → hottest)."
+    },
+    {
+     "t": "mcq",
+     "q": "« Je suis aussi grande que toi »",
+     "c": [
+      "I'm as tall as you.",
+      "I'm so tall than you.",
+      "I'm tall as you."
+     ],
+     "a": 0,
+     "why": "as … as."
+    },
+    {
+     "t": "order",
+     "q": "« Londres est plus chère que Paris. »",
+     "a": "London is more expensive than Paris.",
+     "why": "more + adjectif long + than."
+    },
+    {
+     "t": "input",
+     "q": "happy → comparatif : ___",
+     "a": [
+      "happier"
+     ],
+     "why": "-y → -ier."
+    }
+   ]
+  },
+  {
+   "id": "e2g07",
+   "kind": "grammar",
+   "title": "Les modaux : conseiller, permettre, supposer",
+   "emoji": "🧭",
+   "min": 8,
+   "explain": [
+    "**should** = devrait (conseil) : *You should sleep more.* ; **shouldn't** = ne devrait pas.",
+    "**could** = pourrait (possibilité, demande polie) et pouvait (capacité passée) : *Could you help me?* *I could swim at five.*",
+    "**might / may** = peut-être (probabilité faible) : *It might rain.*",
+    "**have to** = obligation extérieure ; **don't have to** = ce n'est pas nécessaire (≠ **mustn't** = c'est interdit !). *You don't have to come* (tu n'es pas obligée) / *You mustn't come* (tu n'as pas le droit).",
+    "Rappel : modal + **verbe simple**, pas de -s, pas de to (sauf have to)."
+   ],
+   "examples": [
+    [
+     "You should talk to her.",
+     "Tu devrais lui parler."
+    ],
+    [
+     "Could you open the window, please?",
+     "Tu pourrais ouvrir la fenêtre ?"
+    ],
+    [
+     "I might be late.",
+     "Je serai peut-être en retard."
+    ],
+    [
+     "We don't have to wear a uniform.",
+     "On n'est pas obligés de porter un uniforme."
+    ],
+    [
+     "You mustn't cheat.",
+     "Il est interdit de tricher."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "You look tired. You ___ go to bed.",
+     "c": [
+      "should",
+      "might",
+      "could to"
+     ],
+     "a": 0,
+     "why": "Conseil → should."
+    },
+    {
+     "t": "mcq",
+     "q": "Take an umbrella, it ___ rain.",
+     "c": [
+      "might",
+      "should",
+      "must"
+     ],
+     "a": 0,
+     "why": "Probabilité → might."
+    },
+    {
+     "t": "mcq",
+     "q": "It's Sunday: you ___ get up early. (pas nécessaire)",
+     "c": [
+      "mustn't",
+      "don't have to"
+     ],
+     "a": 1,
+     "why": "Pas nécessaire → don't have to."
+    },
+    {
+     "t": "mcq",
+     "q": "You ___ smoke here. (interdit)",
+     "c": [
+      "mustn't",
+      "don't have to"
+     ],
+     "a": 0,
+     "why": "Interdiction → mustn't."
+    },
+    {
+     "t": "mcq",
+     "q": "When I was five, I ___ read.",
+     "c": [
+      "could",
+      "can",
+      "might"
+     ],
+     "a": 0,
+     "why": "Capacité passée → could."
+    },
+    {
+     "t": "input",
+     "q": "Tu ne devrais pas manger autant : You ___ eat so much.",
+     "a": [
+      "shouldn't",
+      "should not"
+     ],
+     "why": "Conseil négatif → shouldn't."
+    },
+    {
+     "t": "order",
+     "q": "« Pourrais-tu m'aider, s'il te plaît ? »",
+     "a": "Could you help me, please?",
+     "why": "Demande polie → Could you…?"
+    },
+    {
+     "t": "mcq",
+     "q": "She ___ to work on Saturdays.",
+     "c": [
+      "has",
+      "must",
+      "should"
+     ],
+     "a": 0,
+     "why": "have to → she has to."
+    }
+   ]
+  },
+  {
+   "id": "e2g08",
+   "kind": "grammar",
+   "title": "Quantités : much, many, a lot of, few, little",
+   "emoji": "🧮",
+   "min": 7,
+   "explain": [
+    "**Indénombrable** (water, money, time, homework, information) → **much**, **(a) little**. **Dénombrable** (friends, books, people) → **many**, **(a) few**.",
+    "**a lot of / lots of** marche avec les deux, surtout à l'affirmative : *a lot of friends*, *a lot of time*.",
+    "**How much…?** (combien de + indénombrable / prix) ; **How many…?** (combien de + pluriel).",
+    "**a few / a little** = quelques, un peu (positif) ; **few / little** = peu (négatif) : *I have few friends* (presque pas)."
+   ],
+   "examples": [
+    [
+     "How much money do you have?",
+     "Combien d'argent as-tu ?"
+    ],
+    [
+     "How many followers has she got?",
+     "Combien d'abonnés a-t-elle ?"
+    ],
+    [
+     "I don't have much time.",
+     "Je n'ai pas beaucoup de temps."
+    ],
+    [
+     "There were a lot of people.",
+     "Il y avait beaucoup de monde."
+    ],
+    [
+     "I need a little help.",
+     "J'ai besoin d'un peu d'aide."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "How ___ brothers do you have?",
+     "c": [
+      "much",
+      "many"
+     ],
+     "a": 1,
+     "why": "brothers = dénombrable → many."
+    },
+    {
+     "t": "mcq",
+     "q": "I don't have ___ homework today.",
+     "c": [
+      "much",
+      "many"
+     ],
+     "a": 0,
+     "why": "homework = indénombrable → much."
+    },
+    {
+     "t": "mcq",
+     "q": "How ___ is this T-shirt? Ten pounds.",
+     "c": [
+      "much",
+      "many"
+     ],
+     "a": 0,
+     "why": "Prix → How much."
+    },
+    {
+     "t": "mcq",
+     "q": "There are ___ students in the canteen.",
+     "c": [
+      "a lot of",
+      "much"
+     ],
+     "a": 0,
+     "why": "Affirmative + pluriel → a lot of."
+    },
+    {
+     "t": "mcq",
+     "q": "Can I have ___ milk in my tea?",
+     "c": [
+      "a few",
+      "a little"
+     ],
+     "a": 1,
+     "why": "milk = indénombrable → a little."
+    },
+    {
+     "t": "mcq",
+     "q": "I've got ___ good friends, I'm lucky.",
+     "c": [
+      "a few",
+      "few",
+      "a little"
+     ],
+     "a": 0,
+     "why": "Quelques (positif) + dénombrable → a few."
+    },
+    {
+     "t": "input",
+     "q": "How ___ people were at the party? (combien)",
+     "a": [
+      "many"
+     ],
+     "why": "people = pluriel → many."
+    },
+    {
+     "t": "order",
+     "q": "« Je n'ai pas beaucoup d'argent. »",
+     "a": "I don't have much money.",
+     "why": "money = indénombrable → much."
+    }
+   ]
+  },
+  {
+   "id": "e2g09",
+   "kind": "grammar",
+   "title": "Used to : les habitudes d'autrefois",
+   "emoji": "📻",
+   "min": 7,
+   "base": "e2g01",
+   "explain": [
+    "**used to + verbe** = une habitude ou un état **passé qui n'existe plus** : *I used to play the piano* (avant, je jouais du piano, plus maintenant).",
+    "Négation : **didn't use to** ; question : **Did you use to…?** (sans d !).",
+    "Très utile pour comparer les générations : *My grandparents used to write letters; now we send messages.*",
+    "Ne pas confondre avec *be used to + -ing* = être habitué à (on le verra plus tard)."
+   ],
+   "examples": [
+    [
+     "I used to hate vegetables.",
+     "Avant, je détestais les légumes."
+    ],
+    [
+     "People used to live without phones.",
+     "Avant, les gens vivaient sans téléphone."
+    ],
+    [
+     "Did you use to have long hair?",
+     "Tu avais les cheveux longs avant ?"
+    ],
+    [
+     "We didn't use to go on holiday.",
+     "Avant, on ne partait pas en vacances."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "When I was a child, I ___ be scared of the dark.",
+     "c": [
+      "used to",
+      "use to",
+      "was used to"
+     ],
+     "a": 0,
+     "why": "Affirmatif → used to."
+    },
+    {
+     "t": "mcq",
+     "q": "Did you ___ play with dolls?",
+     "c": [
+      "used to",
+      "use to"
+     ],
+     "a": 1,
+     "why": "Après did → use to (sans d)."
+    },
+    {
+     "t": "input",
+     "q": "My dad ___ to smoke, but he stopped. (habitude passée)",
+     "a": [
+      "used"
+     ],
+     "why": "used to + verbe."
+    },
+    {
+     "t": "mcq",
+     "q": "« Avant, on n'avait pas internet »",
+     "c": [
+      "We didn't use to have the internet.",
+      "We used not have the internet.",
+      "We don't use to have the internet."
+     ],
+     "a": 0,
+     "why": "didn't use to + verbe."
+    },
+    {
+     "t": "order",
+     "q": "« Ma grand-mère écrivait des lettres. »",
+     "a": "My grandmother used to write letters.",
+     "why": "used to + write."
+    },
+    {
+     "t": "read",
+     "text": "In the 1980s, teenagers used to listen to music on cassettes. They used to call their friends from the family phone, so their parents could hear everything! They didn't use to have social media.",
+     "q": "Avant, comment les ados appelaient-ils leurs amis ?",
+     "c": [
+      "avec leur portable",
+      "avec le téléphone familial",
+      "par internet"
+     ],
+     "a": 1,
+     "why": "They used to call their friends from the family phone."
+    },
+    {
+     "t": "listen",
+     "say": "I used to live in the countryside.",
+     "q": "Que dit la personne ?",
+     "c": [
+      "Avant, elle habitait à la campagne.",
+      "Elle habite à la campagne.",
+      "Elle va habiter à la campagne."
+     ],
+     "a": 0,
+     "why": "used to = avant (plus maintenant)."
+    },
+    {
+     "t": "mcq",
+     "q": "*I used to love chocolate* veut dire…",
+     "c": [
+      "J'adore toujours le chocolat.",
+      "Avant j'adorais le chocolat (plus maintenant)."
+     ],
+     "a": 1,
+     "why": "used to = c'est fini."
+    }
+   ]
+  },
+  {
+   "id": "e2g10",
+   "kind": "grammar",
+   "title": "If… : les conditions (type 1)",
+   "emoji": "🔀",
+   "min": 8,
+   "base": "e2g05",
+   "explain": [
+    "**If + présent, will + verbe** : une condition **réaliste** sur le futur. *If it rains, we'll stay at home.*",
+    "⚠️ Jamais de will après **if** : *If you **come**, I'll be happy* (pas « if you will come »).",
+    "On peut inverser : *We'll stay at home if it rains.* (pas de virgule dans ce sens)",
+    "**unless** = à moins que / si… ne… pas : *I'll go unless it rains.* Et une vérité générale : *If you heat ice, it melts.* (présent + présent)"
+   ],
+   "examples": [
+    [
+     "If you work hard, you'll pass.",
+     "Si tu travailles dur, tu réussiras."
+    ],
+    [
+     "If I have time, I'll call you.",
+     "Si j'ai le temps, je t'appellerai."
+    ],
+    [
+     "What will you do if you fail?",
+     "Que feras-tu si tu échoues ?"
+    ],
+    [
+     "I won't go unless you come too.",
+     "Je n'irai pas à moins que tu viennes aussi."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "If it rains tomorrow, we ___ at home.",
+     "c": [
+      "stay",
+      "will stay",
+      "would stay"
+     ],
+     "a": 1,
+     "why": "If + présent, will + verbe."
+    },
+    {
+     "t": "mcq",
+     "q": "If you ___ , I'll be happy.",
+     "c": [
+      "come",
+      "will come"
+     ],
+     "a": 0,
+     "why": "Après if → présent."
+    },
+    {
+     "t": "input",
+     "q": "If she ___ (study), she will pass.",
+     "a": [
+      "studies"
+     ],
+     "why": "If + présent (she → studies)."
+    },
+    {
+     "t": "mcq",
+     "q": "I'll go to the party ___ I'm too tired.",
+     "c": [
+      "unless",
+      "if"
+     ],
+     "a": 0,
+     "why": "unless = à moins que."
+    },
+    {
+     "t": "mcq",
+     "q": "If you heat water to 100°C, it ___ .",
+     "c": [
+      "boils",
+      "will boil"
+     ],
+     "a": 0,
+     "why": "Vérité générale → présent + présent."
+    },
+    {
+     "t": "order",
+     "q": "« Si tu m'aides, je t'aiderai. »",
+     "a": "If you help me, I will help you.",
+     "why": "If + présent, will + verbe."
+    },
+    {
+     "t": "listen",
+     "say": "If I get a good mark, my parents will be proud.",
+     "q": "À quelle condition les parents seront fiers ?",
+     "c": [
+      "une bonne note",
+      "un nouveau travail",
+      "une victoire au match"
+     ],
+     "a": 0,
+     "why": "If I get a good mark = si j'ai une bonne note."
+    },
+    {
+     "t": "input",
+     "q": "What ___ you do if you miss the bus? (will)",
+     "a": [
+      "will"
+     ],
+     "why": "Question : what will you do…?"
+    }
+   ]
+  },
+  {
+   "id": "e2g11",
+   "kind": "grammar",
+   "title": "Les relatives : who, which, that, whose",
+   "emoji": "🔗",
+   "min": 8,
+   "explain": [
+    "**who** = pour une **personne** : *The girl who lives next door is Irish.*",
+    "**which** = pour une **chose** ou un animal : *The book which I'm reading is great.*",
+    "**that** remplace who ou which dans la plupart des cas : *the film that I saw*.",
+    "**whose** = dont (possession) : *a singer whose songs are famous*. **where** = où (lieu) : *the town where I was born*.",
+    "Quand le relatif est complément, on peut l'omettre : *The book (that) I'm reading…*"
+   ],
+   "examples": [
+    [
+     "I have a friend who speaks four languages.",
+     "J'ai une amie qui parle quatre langues."
+    ],
+    [
+     "This is the phone which I bought.",
+     "Voici le téléphone que j'ai acheté."
+    ],
+    [
+     "That's the café where we met.",
+     "C'est le café où on s'est rencontrés."
+    ],
+    [
+     "She's the artist whose paintings I love.",
+     "C'est l'artiste dont j'adore les tableaux."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "The book ___ I'm reading is great.",
+     "c": [
+      "who",
+      "which",
+      "what"
+     ],
+     "a": 1,
+     "why": "Une chose → which."
+    },
+    {
+     "t": "mcq",
+     "q": "The teacher ___ helped me is very kind.",
+     "c": [
+      "who",
+      "which",
+      "whose"
+     ],
+     "a": 0,
+     "why": "Une personne → who."
+    },
+    {
+     "t": "mcq",
+     "q": "This is the city ___ I was born.",
+     "c": [
+      "which",
+      "where",
+      "who"
+     ],
+     "a": 1,
+     "why": "Un lieu → where."
+    },
+    {
+     "t": "mcq",
+     "q": "I know a boy ___ father is a pilot.",
+     "c": [
+      "who",
+      "whose",
+      "which"
+     ],
+     "a": 1,
+     "why": "Possession → whose (dont le père)."
+    },
+    {
+     "t": "mcq",
+     "q": "⚠️ Erreur fréquente : « the film what I saw » → on dit…",
+     "c": [
+      "the film that I saw",
+      "the film who I saw"
+     ],
+     "a": 0,
+     "why": "what n'est jamais un relatif après un nom."
+    },
+    {
+     "t": "input",
+     "q": "She's the girl ___ won the race. (qui)",
+     "a": [
+      "who",
+      "that"
+     ],
+     "why": "Personne → who (ou that)."
+    },
+    {
+     "t": "order",
+     "q": "« C'est la chanson que je préfère. »",
+     "a": "It's the song that I prefer.",
+     "why": "Chose → that / which."
+    },
+    {
+     "t": "listen",
+     "say": "The boy who sits next to me is really funny.",
+     "q": "Qui est drôle ?",
+     "c": [
+      "le garçon assis à côté de la personne",
+      "le prof",
+      "son frère"
+     ],
+     "a": 0,
+     "why": "who sits next to me = qui est assis à côté de moi."
+    }
+   ]
+  },
+  {
+   "id": "e2g12",
+   "kind": "grammar",
+   "title": "Verbe + -ing ou verbe + to ?",
+   "emoji": "🧩",
+   "min": 8,
+   "explain": [
+    "Après **like, love, hate, enjoy, mind, finish, stop, avoid**, on met souvent **-ing** : *I enjoy reading.* *Stop talking!*",
+    "Après **want, would like, decide, hope, need, learn, try, plan**, on met **to + verbe** : *I want to travel.* *She decided to leave.*",
+    "Après une **préposition** (in, at, of, about, without…), toujours **-ing** : *I'm good at drawing.* *Thanks for helping me.*",
+    "*would like* + to : *I'd like to be a vet.* (J'aimerais être vétérinaire.)"
+   ],
+   "examples": [
+    [
+     "I enjoy listening to podcasts.",
+     "J'aime écouter des podcasts."
+    ],
+    [
+     "I want to become a nurse.",
+     "Je veux devenir infirmière."
+    ],
+    [
+     "She's interested in learning Japanese.",
+     "Elle s'intéresse à l'apprentissage du japonais."
+    ],
+    [
+     "He left without saying goodbye.",
+     "Il est parti sans dire au revoir."
+    ]
+   ],
+   "ex": [
+    {
+     "t": "mcq",
+     "q": "I enjoy ___ to music.",
+     "c": [
+      "listen",
+      "to listen",
+      "listening"
+     ],
+     "a": 2,
+     "why": "enjoy + -ing."
+    },
+    {
+     "t": "mcq",
+     "q": "She wants ___ a doctor.",
+     "c": [
+      "being",
+      "to be",
+      "be"
+     ],
+     "a": 1,
+     "why": "want + to."
+    },
+    {
+     "t": "mcq",
+     "q": "I'm good at ___ .",
+     "c": [
+      "drawing",
+      "to draw",
+      "draw"
+     ],
+     "a": 0,
+     "why": "Après une préposition → -ing."
+    },
+    {
+     "t": "mcq",
+     "q": "They decided ___ to Canada.",
+     "c": [
+      "moving",
+      "to move"
+     ],
+     "a": 1,
+     "why": "decide + to."
+    },
+    {
+     "t": "input",
+     "q": "Stop ___ (talk), please!",
+     "a": [
+      "talking"
+     ],
+     "why": "stop + -ing."
+    },
+    {
+     "t": "input",
+     "q": "I'd like ___ (visit) New York. (2 mots)",
+     "a": [
+      "to visit"
+     ],
+     "why": "would like + to."
+    },
+    {
+     "t": "order",
+     "q": "« Merci de m'avoir aidée. »",
+     "a": "Thank you for helping me.",
+     "why": "for + -ing."
+    },
+    {
+     "t": "mcq",
+     "q": "I hope ___ you soon.",
+     "c": [
+      "seeing",
+      "to see"
+     ],
+     "a": 1,
+     "why": "hope + to."
+    }
+   ]
+  }
+ ]
+}

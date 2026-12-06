@@ -1,0 +1,229 @@
+{
+ "title": "Test final – Étape 5 (espagnol)",
+ "intro": "20 questions sur toute l'étape. Pas de correction pendant le test : tout s'affiche à la fin, avec les explications. Il faut 70 % pour valider l'étape — et tu peux le repasser autant que tu veux.",
+ "pass": 0.7,
+ "questions": [
+  {
+   "t": "mcq",
+   "ref": "sg02",
+   "q": "Ellos ___ de México.",
+   "c": [
+    "es",
+    "son",
+    "están"
+   ],
+   "a": 1,
+   "why": "Origine → ser : son."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg03",
+   "q": "¿Dónde ___ tus padres?",
+   "c": [
+    "son",
+    "están"
+   ],
+   "a": 1,
+   "why": "Lieu → estar."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg03",
+   "q": "Mi hermana ___ muy simpática.",
+   "c": [
+    "es",
+    "está"
+   ],
+   "a": 0,
+   "why": "Caractère → ser."
+  },
+  {
+   "t": "input",
+   "ref": "sg04",
+   "q": "Yo ___ diecisiete años. (tener)",
+   "a": [
+    "tengo"
+   ],
+   "why": "L'âge → tener : tengo."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg04",
+   "q": "« Il y a deux parcs »",
+   "c": [
+    "Hay dos parques.",
+    "Están dos parques.",
+    "Tiene dos parques."
+   ],
+   "a": 0,
+   "why": "il y a = hay."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg05",
+   "q": "___ problema",
+   "c": [
+    "el",
+    "la"
+   ],
+   "a": 0,
+   "why": "el problema (exception)."
+  },
+  {
+   "t": "input",
+   "ref": "sg06",
+   "q": "Tú ___ muy bien. (bailar)",
+   "a": [
+    "bailas"
+   ],
+   "why": "-ar, tú → -as."
+  },
+  {
+   "t": "input",
+   "ref": "sg06",
+   "q": "Ellos ___ en un piso. (vivir)",
+   "a": [
+    "viven"
+   ],
+   "why": "-ir, ellos → -en."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg07",
+   "q": "¿___ estás triste? Porque tengo un examen.",
+   "c": [
+    "Por qué",
+    "Porque",
+    "Qué"
+   ],
+   "a": 0,
+   "why": "¿Por qué? = pourquoi."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg08",
+   "q": "No me ___ las películas de terror.",
+   "c": [
+    "gusta",
+    "gustan"
+   ],
+   "a": 1,
+   "why": "Pluriel → gustan."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg09",
+   "q": "Yo no ___ salir esta noche. (poder)",
+   "c": [
+    "podo",
+    "puedo",
+    "pueda"
+   ],
+   "a": 1,
+   "why": "o → ue : puedo."
+  },
+  {
+   "t": "input",
+   "ref": "sg09",
+   "q": "Yo ___ al cine. (ir)",
+   "a": [
+    "voy"
+   ],
+   "why": "ir → voy."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg10",
+   "q": "Este verano vamos ___ viajar a Perú.",
+   "c": [
+    "a",
+    "de",
+    "—"
+   ],
+   "a": 0,
+   "why": "ir a + infinitif."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg11",
+   "q": "¿Has ___ la nueva serie? (ver)",
+   "c": [
+    "veído",
+    "visto"
+   ],
+   "a": 1,
+   "why": "ver → visto."
+  },
+  {
+   "t": "input",
+   "ref": "sg11",
+   "q": "Hoy nosotros ___ estudiado mucho. (haber)",
+   "a": [
+    "hemos"
+   ],
+   "why": "nosotros → hemos."
+  },
+  {
+   "t": "mcq",
+   "ref": "sg12",
+   "q": "Mira, el bebé está ___ .",
+   "c": [
+    "durmiendo",
+    "dormiendo",
+    "duerme"
+   ],
+   "a": 0,
+   "why": "dormir → durmiendo."
+  },
+  {
+   "t": "listen",
+   "ref": "sg06",
+   "say": "Mi hermano tiene doce años y le encantan los caballos.",
+   "q": "Que dit-on du frère ?",
+   "c": [
+    "Il a 12 ans et adore les chevaux.",
+    "Il a 2 ans et adore les chats.",
+    "Il a 12 ans et déteste les chevaux."
+   ],
+   "a": 0,
+   "why": "doce = 12, le encantan los caballos = il adore les chevaux."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "« la cuisine » (la pièce)",
+   "c": [
+    "la cocina",
+    "la comida",
+    "el coche"
+   ],
+   "a": 0,
+   "why": "la cocina = la cuisine ; la comida = le repas."
+  },
+  {
+   "t": "mcq",
+   "ref": "vocab",
+   "q": "*Gira a la izquierda* =",
+   "c": [
+    "Tourne à gauche.",
+    "Tourne à droite.",
+    "Va tout droit."
+   ],
+   "a": 0,
+   "why": "izquierda = gauche, derecha = droite."
+  },
+  {
+   "t": "listen",
+   "ref": "vocab",
+   "say": "Son las ocho y media.",
+   "q": "Quelle heure est-il ?",
+   "c": [
+    "8 h 30",
+    "8 h 15",
+    "7 h 30"
+   ],
+   "a": 0,
+   "why": "las ocho y media = 8 h 30."
+  }
+ ]
+}
