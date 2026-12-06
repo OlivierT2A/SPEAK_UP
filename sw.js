@@ -1,6 +1,6 @@
 // Service worker de Speak Up : fonctionne hors connexion.
 // Quand tu modifies l'appli ou le contenu, augmente le numéro de VERSION.
-const VERSION = 'speakup-v1.6.0';
+const VERSION = 'speakup-v1.7.0';
 const FILES = [
   './', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',

@@ -120,7 +120,7 @@ hr{border:none;border-top:1px solid var(--line);margin:18px 0}
 <script>
 'use strict';
 /* ============ utilitaires ============ */
-const APP_VERSION='1.6.0';
+const APP_VERSION='1.7.0';
 const LN=()=>({en:'anglais',es:'espagnol'}[S.lang]||'anglais');
 const PLAN_V=4;
 const KEY='speakup-v1';
@@ -454,6 +454,51 @@ function rappelSteps(les,n){
   return [{k:'info',emoji:'🔁',title:'Petit rappel',text:'Quelques questions sur ce que tu as déjà vu, pour que ça reste bien ancré. Elles ne comptent pas dans le score de la leçon.',btn:'Go'}].concat(shuffle(out));
 }
 /* --- récompenses --- */
+/* ============ bilan de la semaine (WhatsApp) ============ */
+function weekReport(){
+  const g=G();const t=today();const from=addDays(t,-6);
+  let active=0,goals=0,acts=0,revs=0;const strip=[];
+  for(let i=6;i>=0;i--){const dd=addDays(t,-i);const x=S.days[dd];const on=x&&(x.lessons||x.reviews);if(on)active++;
+    const goal=!!(x&&x.plan&&x.plan.parts.length&&x.plan.parts.every(p=>p.type==='review'?x.reviewDone:p.type==='boss'?x.challengeDone:p.type==='final'?x.finalDone:(S.lessons[p.id]&&S.lessons[p.id].last>=dd)));
+    if(goal)goals++;if(x){acts+=x.lessons||0;revs+=x.reviews||0}strip.push(on?(goal?'🟩':'🟪'):'⬜')}
+  const done=Object.entries(S.lessons).filter(([id,x])=>x.last&&x.last>=from).map(([id,x])=>({f:findLesson(id),x})).filter(o=>o.f);
+  const avg=done.length?done.reduce((a,o)=>a+o.x.best,0)/done.length:null;
+  const L=[];
+  L.push(`📊 *Speak Up · bilan de ${S.name||'Manon'}*`);
+  L.push(`Semaine du ${from.split('-').reverse().join('/')} au ${t.split('-').reverse().join('/')}`);
+  L.push('');
+  L.push(`${strip.join('')}  (${active}/7 jours travaillés)`);
+  L.push(`🎯 Objectif du jour atteint : ${goals}/7 jours`);
+  L.push(`📚 ${acts} activité(s) · 🔁 ${revs} révision(s)${avg!=null?' · réussite moyenne '+pct(avg):''}`);
+  L.push(`🔥 Série : ${streakNow()} jour(s) (record ${S.streak.best}) · niveau ${playerLevel(g.xp)} · ⭐ ${g.stars}`);
+  for(const l of C.courses.languages){const lv=l.levels.find(x=>x.id===S.level[l.id]);const Lx=lv&&C.levels[lv.id];if(!Lx)continue;
+    const p=S.placement[l.id];const val=l.levels.filter(x=>S.levels[x.id]&&S.levels[x.id].passed).map(x=>x.step);
+    const wk=done.filter(o=>o.f.L.lang.id===l.id);
+    L.push('');
+    L.push(`${l.flag} *${l.name}* · étape ${lv.step} « ${lv.title} » : ${pct(levelProgress(Lx))}`);
+    L.push(`   ${mastered(l.id)} mots maîtrisés / ${seenWords(l.id)} vus · ${dueCards(l.id).length+dueRules(l.id).length} révision(s) en attente`);
+    L.push(`   Placement : ${p?(p.skipped?'passé':p.ok+'/'+(p.tot||15)):'pas encore fait'}${val.length?' · étapes validées : '+val.join(', '):''}`);
+    if(wk.length)L.push(`   Cette semaine : `+wk.slice(0,8).map(o=>o.f.les.title+' '+pct(o.x.best)).join(' · ')+(wk.length>8?` (+${wk.length-8})`:''));
+  }
+  const weak=done.filter(o=>o.x.best<0.7&&o.f.les.kind!=='vocab').map(o=>o.f.les.title);
+  if(weak.length){L.push('');L.push(`🧱 À revoir : ${weak.slice(0,5).join(' · ')}`)}
+  const wr=S.writings.filter(w=>w.date>=from);
+  L.push('');L.push(`✍️ Rédactions écrites : ${wr.length}`);
+  const pend=(g.claims||[]).filter(c=>!c.given);if(pend.length)L.push(`🎁 Récompenses à me donner : ${pend.map(c=>c.title).join(', ')}`);
+  L.push('');L.push(`_Bilan généré par Speak Up ${APP_VERSION}_`);
+  return L.join('\n');
+}
+function reportDue(){const r=S.settings.lastReport;return !r||r<=addDays(today(),-7)||(new Date().getDay()===0&&r<today())}
+async function sendReport(){
+  const txt=weekReport();const num=(S.settings.parentPhone||'').replace(/\D/g,'');
+  const first=!S.settings.lastReport||S.settings.lastReport<=addDays(today(),-6);
+  S.settings.lastReport=today();if(first)award(20,5,'📤 Bilan de la semaine envoyé');save();
+  const url=(num?'https://wa.me/'+num:'https://wa.me/')+'?text='+encodeURIComponent(txt);
+  const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>go(location.hash?'home':'home'),300);
+}
+function reportCard(){return `<div class="card hero"><h3>📤 C'est l'heure du bilan de la semaine</h3><p class="small">Envoie ton bilan à ta mère sur WhatsApp : un seul geste, et ça rapporte ⭐ 5.</p><button class="btn" id="sendRep">Envoyer mon bilan</button></div>`}
+function viewParent_report(){return `<h2>📤 Bilan WhatsApp</h2><p class="small muted">Chaque dimanche (ou après 7 jours), l'accueil propose d'envoyer le bilan de la semaine par WhatsApp. Indique ton numéro pour qu'il arrive directement dans ta conversation (format international, ex. 33612345678).</p><input class="txt" id="pPhone" inputmode="tel" placeholder="33612345678" value="${esc(S.settings.parentPhone||'')}" autocomplete="off"><button class="btn sec" id="savePhone">Enregistrer le numéro</button><button class="btn ghost small" id="seeRep" style="width:100%">Voir le bilan de cette semaine</button><p class="small muted">${S.settings.lastReport?'Dernier bilan envoyé le '+esc(S.settings.lastReport):'Aucun bilan envoyé pour l\'instant.'}</p>`}
 function viewRewards(){
   const g=G();const n=playerLevel(g.xp);
   let h=`<h1>Récompenses</h1>${playerCard()}`;
@@ -494,6 +539,7 @@ function viewParent(){
   const pend=g.claims.map((c,i)=>({c,i})).filter(x=>!x.c.given);
   h+=`<h2>🧾 Récompenses à donner</h2>`+(pend.length?`<div class="list">`+pend.map(x=>`<div class="item"><div class="em">${esc(x.c.emoji||'🎁')}</div><div class="grow"><div class="t">${esc(x.c.title)}</div><div class="m">obtenue le ${esc(x.c.date)}</div></div><button class="btn small" data-given="${x.i}">Donnée ✓</button></div>`).join('')+`</div>`:`<p class="small muted">Rien en attente.</p>`);
   h+=`<h2>⭐ Ajuster les étoiles</h2><div class="row"><button class="btn sec small grow" data-st="-5">−5 ⭐</button><button class="btn sec small grow" data-st="5">+5 ⭐</button><button class="btn sec small grow" data-st="20">+20 ⭐</button></div>
+  ${viewParent_report()}
   <h2>🔒 Mot de passe parent</h2><p class="small muted">Pour changer le mot de passe de l'espace parent (6 caractères minimum).</p><input class="txt" id="pw1" type="password" placeholder="Nouveau mot de passe" autocomplete="new-password"><input class="txt" id="pw2" type="password" placeholder="Confirmer" autocomplete="new-password" style="margin-top:8px"><button class="btn sec" id="savePw">Changer le mot de passe</button><button class="btn ghost" id="lock">🔒 Fermer l'espace parent</button>`;
   app.innerHTML=h;
   let rows=g.rewards.map(r=>Object.assign({},r));
@@ -508,6 +554,8 @@ function viewParent(){
   $$('[data-st]').forEach(b=>b.onclick=()=>{g.stars=Math.max(0,g.stars+(+b.dataset.st));save();toast('⭐ '+g.stars+' étoiles');go('parent',null,false)});
   $('#savePw').onclick=async()=>{const a=$('#pw1').value,b=$('#pw2').value;if(a.length<6){toast('6 caractères minimum');return}if(a!==b){toast('Les deux mots de passe sont différents');return}g.pwHash=await pwHash(a);delete g.pin;save();$('#pw1').value=$('#pw2').value='';toast('Mot de passe changé 🔒')};
   $('#lock').onclick=()=>{PARENT_OK=false;go('settings')};
+  $('#savePhone').onclick=()=>{const v=$('#pPhone').value.replace(/\D/g,'');if(v&&(v.length<10||v.startsWith('0'))){toast('Format international sans 0 au début, ex. 33612345678',4000);return}S.settings.parentPhone=v||undefined;save();toast(v?'Numéro enregistré':'Numéro effacé')};
+  $('#seeRep').onclick=()=>modal('Bilan de la semaine',`<pre style="white-space:pre-wrap;font-family:inherit;font-size:14px">${esc(weekReport())}</pre>`,[{label:'Fermer'}]);
 }
 
 /* ============ navigation ============ */
@@ -556,6 +604,8 @@ function viewHome(){
   const plx=S.placement[S.lang];
   if(plx&&!plx.tot&&!plx.noRedo2&&lang.placement)h+=`<div class="card hero"><h3>🎯 Le test va maintenant jusqu'à la première</h3><p class="small">Refais-le (7 min) : si tu as le niveau, il te place directement en seconde ou en première et tu ne refais pas ce que tu sais déjà.</p><button class="btn sec" id="redo">Refaire le test</button><button class="btn ghost small" id="noredo" style="width:100%">Non merci</button></div>`;
   if(S.settings.pace!=='normal'&&!plan.parts.some(p=>p.type==='final'))h+=expressCard(L);
+  if(reportDue()&&Object.keys(S.days).length)h+=reportCard();
+  h+=questsCard();
   const due=dueCards(S.lang).length+dueRules(S.lang).length;
   if(allDone&&due)h+=`<button class="btn sec" id="moreRev">🔁 Encore ${due} mot${due>1?'s':''} à réviser</button>`;
   const lv=S.levels[L.def.id];
@@ -569,6 +619,7 @@ function viewHome(){
   const rd=$('#redo');if(rd)rd.onclick=()=>startPlacement(S.lang);
   const nr=$('#noredo');if(nr)nr.onclick=()=>{plx.noRedo2=true;save();go('home')};
   const pc=$('#pcard');if(pc)pc.onclick=()=>go('rewards');
+  {const sr=$('#sendRep');if(sr)sr.onclick=sendReport}
   const xp=$('#express');if(xp)xp.onclick=()=>startFinal(L);
   const sw=$('#swLang');if(sw)sw.onclick=()=>{S.lang=oth.id;save();go('home')};
   const cc=$('#chipCh');if(cc)cc.onclick=()=>go('level',L.def.id);
@@ -647,7 +698,7 @@ function viewLevel(id){
   {const xp=$('#express');if(xp)xp.onclick=()=>startFinal(L)}
   const fi=$('#fin');if(fi)fi.onclick=()=>startFinal(L);
 }
-function viewStats(){
+function viewStats(){setTimeout(()=>{const a=$('#app');if(!a||$('#sendRep2'))return;const d=document.createElement('div');d.innerHTML='<button class="btn sec" id="sendRep2">📤 Envoyer mon bilan de la semaine</button>';a.prepend(d);$('#sendRep2').onclick=sendReport},0);
   const lang=langDef(S.lang);const L=curLevel();
   const done=Object.values(S.lessons).filter(l=>l.done).length;
   let h=`<h1>Progrès</h1>${storageBanner()}<div class="stats"><div class="stat"><b>🔥 ${streakNow()}</b><span class="small muted">jours de suite (record ${S.streak.best})</span></div><div class="stat"><b>🧠 ${mastered(S.lang)}</b><span class="small muted">mots maîtrisés / ${seenWords(S.lang)} vus</span></div><div class="stat"><b>✅ ${done}</b><span class="small muted">leçons terminées</span></div><div class="stat"><b>🔁 ${dueCards(S.lang).length}</b><span class="small muted">mots à réviser</span></div></div>`;
