@@ -1,0 +1,32 @@
+{
+  "title": "Test final – Étape 1",
+  "intro": "25 questions sur toute l'étape. Pas de correction pendant le test : tout s'affiche à la fin, avec les explications. Il faut 70 % pour valider l'étape — et tu peux le repasser autant que tu veux.",
+  "pass": 0.7,
+  "questions": [
+    { "t": "mcq", "ref": "g02", "q": "She ___ 15 years old.", "c": ["has", "is", "are"], "a": 1, "why": "L'âge → be : she is 15." },
+    { "t": "mcq", "ref": "g03", "q": "« J'ai un frère »", "c": ["I have a brother.", "I am a brother.", "I has a brother."], "a": 0, "why": "I → have." },
+    { "t": "mcq", "ref": "g04", "q": "___ orange", "c": ["a", "an"], "a": 1, "why": "Son voyelle → an." },
+    { "t": "input", "ref": "g04", "q": "one man, two ___", "a": ["men"], "why": "man → men (irrégulier)." },
+    { "t": "mcq", "ref": "g05", "q": "___ they at home?", "c": ["Is", "Are", "Do"], "a": 1, "why": "they → are, et on inverse pour la question." },
+    { "t": "mcq", "ref": "g07", "q": "« Où habites-tu ? »", "c": ["Where do you live?", "Where you live?", "Where are you live?"], "a": 0, "why": "Where + do + you + live." },
+    { "t": "input", "ref": "g06", "q": "My dad ___ (work) in a shop.", "a": ["works"], "why": "he → works." },
+    { "t": "mcq", "ref": "g07", "q": "She ___ like fish.", "c": ["don't", "doesn't", "isn't"], "a": 1, "why": "she → doesn't." },
+    { "t": "mcq", "ref": "g09", "q": "Listen! Someone ___ the piano.", "c": ["plays", "is playing"], "a": 1, "why": "Listen! → en ce moment → continu." },
+    { "t": "input", "ref": "g08", "q": "Forme en -ing : run → ___", "a": ["running"], "why": "On double le n : running." },
+    { "t": "mcq", "ref": "g10", "q": "There ___ a lot of students.", "c": ["is", "are"], "a": 1, "why": "students = pluriel → are." },
+    { "t": "mcq", "ref": "g11", "q": "Emma and ___ brother", "c": ["his", "her"], "a": 1, "why": "Le frère d'Emma (une fille) → her." },
+    { "t": "mcq", "ref": "g11", "q": "I can't find my keys. Can you help ___ ?", "c": ["I", "me", "my"], "a": 1, "why": "Après le verbe → me." },
+    { "t": "mcq", "ref": "g12", "q": "You ___ run in the corridor! (interdit)", "c": ["mustn't", "can", "must"], "a": 0, "why": "Interdiction → mustn't." },
+    { "t": "mcq", "ref": "g12", "q": "He can ___ very well.", "c": ["sings", "sing", "to sing"], "a": 1, "why": "Après can → verbe simple." },
+    { "t": "input", "ref": "g13", "q": "see → ___ (prétérit)", "a": ["saw"], "why": "see → saw." },
+    { "t": "mcq", "ref": "g13", "q": "We ___ at the cinema last night.", "c": ["was", "were", "are"], "a": 1, "why": "we → were." },
+    { "t": "mcq", "ref": "g13", "q": "Did she ___ the bus?", "c": ["took", "take", "takes"], "a": 1, "why": "Après did → verbe simple." },
+    { "t": "listen", "ref": "g02", "say": "My sister is twelve and she loves horses.", "q": "Que dit-on de la sœur ?", "c": ["Elle a 12 ans et adore les chevaux.", "Elle a 20 ans et adore les chats.", "Elle a 12 ans et déteste les chevaux."], "a": 0, "why": "twelve = 12, loves horses = adore les chevaux." },
+    { "t": "read", "ref": "g09", "text": "Dear Sam, I'm in Edinburgh with my family. It's cold but beautiful! Yesterday we visited the castle and today we're walking in the old town. See you soon! Jo", "q": "Que font-ils aujourd'hui ?", "c": ["Ils visitent le château.", "Ils se promènent dans la vieille ville.", "Ils rentrent chez eux."], "a": 1, "why": "today we're walking in the old town." },
+    { "t": "mcq", "ref": "vocab", "q": "« la cuisine » (la pièce)", "c": ["kitchen", "chicken", "bedroom"], "a": 0, "why": "kitchen = cuisine ; chicken = poulet." },
+    { "t": "mcq", "ref": "vocab", "q": "Le contraire de *expensive* (cher)", "c": ["cheap", "big", "easy"], "a": 0, "why": "cheap = pas cher." },
+    { "t": "mcq", "ref": "vocab", "q": "*Turn left* =", "c": ["Tourne à gauche.", "Tourne à droite.", "Va tout droit."], "a": 0, "why": "left = gauche, right = droite." },
+    { "t": "mcq", "ref": "vocab", "q": "*Wednesday* =", "c": ["mardi", "mercredi", "jeudi"], "a": 1, "why": "Wednesday = mercredi." },
+    { "t": "listen", "ref": "vocab", "say": "It's half past seven.", "q": "Quelle heure est-il ?", "c": ["7 h 30", "7 h 15", "6 h 30"], "a": 0, "why": "half past seven = 7 h et demie." }
+  ]
+}

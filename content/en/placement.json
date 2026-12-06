@@ -1,0 +1,47 @@
+{
+  "title": "Test de placement – Anglais",
+  "intro": "15 questions, de la plus facile à la plus difficile. Ce n'est pas une note : ça sert juste à savoir par où commencer. Si tu ne sais pas, appuie sur « Je ne sais pas » — c'est une vraie réponse, et ça nous aide.",
+  "questions": [
+    { "t": "mcq", "skill": "saluer", "q": "Comment dit-on « Bonjour » ?", "c": ["Hello", "Goodbye", "Thanks"], "a": 0 },
+    { "t": "mcq", "skill": "dire « je suis »", "q": "« Je suis » se dit…", "c": ["I am", "I have", "I is"], "a": 0 },
+    { "t": "mcq", "skill": "les nombres", "q": "Quel nombre est « fifteen » ?", "c": ["50", "15", "5"], "a": 1 },
+    { "t": "listen", "skill": "comprendre un prénom à l'oral", "say": "Hi! My name is Sam.", "q": "Comment s'appelle la personne ?", "c": ["Sam", "Sophie", "Sarah"], "a": 0 },
+    { "t": "mcq", "skill": "le verbe avoir", "q": "She ___ a cat.", "c": ["have", "has", "haves"], "a": 1 },
+    { "t": "mcq", "skill": "poser une question", "q": "___ you like pizza?", "c": ["Are", "Do", "Does"], "a": 1 },
+    { "t": "mcq", "skill": "la négation", "q": "They ___ football. (ils n'aiment pas)", "c": ["don't like", "doesn't like", "not like"], "a": 0 },
+    { "t": "mcq", "skill": "le présent continu", "q": "Look! It ___ .", "c": ["is raining", "rains", "rain"], "a": 0 },
+    { "t": "read", "skill": "lire un petit texte", "text": "Tom lives in London. He goes to school by bus. He loves music but he hates sport.", "q": "Qu'est-ce que Tom n'aime pas ?", "c": ["la musique", "le sport", "le bus"], "a": 1 },
+    { "t": "mcq", "skill": "there is / there are", "q": "There ___ two books on the table.", "c": ["is", "are", "be"], "a": 1 },
+    { "t": "mcq", "skill": "le prétérit", "q": "Yesterday I ___ to the cinema.", "c": ["go", "went", "goed"], "a": 1 },
+    { "t": "mcq", "skill": "les comparatifs", "q": "She is ___ than her brother.", "c": ["tall", "taller", "more tall"], "a": 1 },
+    { "t": "mcq", "skill": "le present perfect", "q": "I ___ never been to Spain.", "c": ["have", "am", "did"], "a": 0 },
+    { "t": "mcq", "skill": "le futur avec if", "q": "If it rains tomorrow, we ___ at home.", "c": ["stay", "will stay", "would stay"], "a": 1 },
+    { "t": "mcq", "skill": "les relatives", "q": "The book ___ I'm reading is great.", "c": ["who", "which", "what"], "a": 1 }
+  ],
+  "bands": [
+    {
+      "max": 4,
+      "title": "On démarre au tout début, tranquillement.",
+      "msg": "Parfait pour poser des bases solides : l'alphabet, se présenter, les nombres. Chaque leçon dure 5 à 10 minutes et tu vas voir les progrès très vite.",
+      "start": { "grammar": "g01", "vocab": "v01" }
+    },
+    {
+      "max": 8,
+      "title": "Tu as déjà des réflexes : on accélère un peu.",
+      "msg": "On saute les toutes premières leçons (tu pourras toujours y revenir) et on commence par les articles, les questions et le vocabulaire du quotidien.",
+      "start": { "grammar": "g04", "vocab": "v06" }
+    },
+    {
+      "max": 11,
+      "title": "Les bases sont là : on attaque la 2e moitié du rattrapage.",
+      "msg": "On commence au présent simple et continu, puis le prétérit. Le vocabulaire démarre à la nourriture et à la maison.",
+      "start": { "grammar": "g06", "vocab": "v17" }
+    },
+    {
+      "max": 15,
+      "title": "Tu as un bon niveau de base !",
+      "msg": "On termine le rattrapage par les points du prétérit et des modaux, puis tu peux passer le test final de l'étape 1. L'étape 2 (niveau seconde) arrive dans la prochaine version de l'appli.",
+      "start": { "grammar": "g10", "vocab": "v29" }
+    }
+  ]
+}

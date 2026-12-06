@@ -1,0 +1,269 @@
+{
+  "lessons": [
+    {
+      "id": "g01", "kind": "grammar", "title": "L'alphabet et les sons", "emoji": "🔤", "min": 6,
+      "explain": [
+        "Les lettres anglaises ne se prononcent pas comme en français. Les 3 pièges : **A** se dit « eï », **E** se dit « i », **I** se dit « aï ».",
+        "**G** et **J** sont inversés par rapport au français : G se dit « dji » et J se dit « djeï ». **W** se dit « double you ».",
+        "Pourquoi c'est utile ? Pour épeler ton prénom, un pseudo ou une adresse mail. La question qu'on te posera : *How do you spell it?* (Comment ça s'écrit ?)",
+        "Deux sons à connaître : le **th**, langue entre les dents (*the*, *think*), et le **h**, qui se prononce : on souffle comme sur une vitre (*hello*, *house*).",
+        "💡 Astuce : touche les mots en italique pour les écouter."
+      ],
+      "examples": [["A, E, I, O, U", "Les voyelles"], ["How do you spell it?", "Comment ça s'écrit ?"], ["L, E, A. Lea.", "L-E-A. Léa."], ["the, this, think", "th : langue entre les dents"], ["hello, happy, house", "h : on souffle"]],
+      "ex": [
+        { "t": "listen", "say": "G", "q": "Quelle lettre as-tu entendue ?", "c": ["G", "J", "I"], "a": 0, "why": "G se dit « dji », J se dit « djeï »." },
+        { "t": "listen", "say": "E", "q": "Quelle lettre as-tu entendue ?", "c": ["A", "E", "I"], "a": 1, "why": "E se dit « i » en anglais." },
+        { "t": "listen", "say": "I", "q": "Quelle lettre as-tu entendue ?", "c": ["E", "I", "Y"], "a": 1, "why": "I se dit « aï »." },
+        { "t": "mcq", "q": "La lettre A se prononce…", "c": ["« a »", "« eï »", "« i »"], "a": 1, "why": "A = « eï », comme dans *name*." },
+        { "t": "mcq", "q": "« Comment ça s'écrit ? » se dit…", "c": ["How do you spell it?", "How are you?", "What is it?"], "a": 0, "why": "spell = épeler. *How are you?* veut dire « Comment vas-tu ? »." },
+        { "t": "listen", "say": "R, Y, A, N. Ryan.", "q": "Quel prénom est épelé ?", "c": ["Ryan", "Brian", "Rayan"], "a": 0, "why": "R – Y (« waï ») – A (« eï ») – N : Ryan." },
+        { "t": "mcq", "q": "Dans *hello*, le h…", "c": ["se prononce : on souffle", "est muet comme en français"], "a": 0, "why": "En anglais le h se prononce presque toujours : on souffle." },
+        { "t": "listen", "say": "W", "q": "Quelle lettre as-tu entendue ?", "c": ["V", "W", "Q"], "a": 1, "why": "W se dit « double you » (littéralement « double u »)." }
+      ]
+    },
+    {
+      "id": "g02", "kind": "grammar", "title": "Je, tu, il… et le verbe être (be)", "emoji": "👋", "min": 7,
+      "explain": [
+        "**Les pronoms sujets** : I (je, toujours en majuscule !), you (tu/vous), he (il, pour un garçon), she (elle, pour une fille), it (pour une chose ou un animal), we (nous), they (ils/elles).",
+        "**Be = être.** I **am** · you **are** · he/she/it **is** · we **are** · they **are**.",
+        "À l'oral, on contracte presque toujours : *I'm*, *you're*, *he's*, *she's*, *it's*, *we're*, *they're*.",
+        "⚠️ Piège n°1 des Français : l'âge se dit avec **be**. *I'm 16* (mot à mot : je suis 16). Jamais « I have 16 »."
+      ],
+      "examples": [["I'm Lea. I'm 16.", "Je suis Léa. J'ai 16 ans."], ["She's my best friend.", "C'est ma meilleure amie."], ["We're in Paris.", "Nous sommes à Paris."], ["They're French.", "Ils sont français."], ["It's my phone.", "C'est mon téléphone."]],
+      "ex": [
+        { "t": "mcq", "q": "She ___ my sister.", "c": ["is", "am", "are"], "a": 0, "why": "she → is." },
+        { "t": "mcq", "q": "We ___ friends.", "c": ["is", "are", "am"], "a": 1, "why": "we → are." },
+        { "t": "input", "q": "I ___ 16 years old.", "a": ["am", "'m"], "why": "L'âge se dit avec be : I am 16." },
+        { "t": "mcq", "q": "« Ils sont fatigués » :", "c": ["They are tired.", "They is tired.", "He are tired."], "a": 0, "why": "they → are." },
+        { "t": "mcq", "q": "Pour parler de ton téléphone, tu dis…", "c": ["he", "she", "it"], "a": 2, "why": "it = pour une chose ou un animal." },
+        { "t": "input", "q": "You ___ funny! 😂", "a": ["are", "'re"], "why": "you → are." },
+        { "t": "order", "q": "« C'est mon frère. »", "a": "He is my brother.", "why": "Sujet + be + le reste : He is my brother." },
+        { "t": "listen", "say": "They're from London.", "q": "Qu'as-tu entendu ?", "c": ["They're from London.", "He's from London.", "We're from London."], "a": 0, "why": "They're = they are." },
+        { "t": "input", "q": "Contracte : I am → ___", "a": ["I'm"], "why": "I am → I'm (l'apostrophe remplace le a)." }
+      ]
+    },
+    {
+      "id": "g03", "kind": "grammar", "title": "Avoir : have / has / have got", "emoji": "🎒", "min": 6, "base": "g02",
+      "explain": [
+        "**Have = avoir.** I have · you have · he/she/it **has** · we have · they have. Seul changement : **has** avec he, she, it.",
+        "En anglais britannique, on entend aussi **have got** : *I've got a dog* = *I have a dog*. Même sens.",
+        "⚠️ Rappel : l'âge se dit avec **be** (*I'm 16*). Pareil pour avoir faim, soif, froid, chaud : *I'm hungry*, *I'm thirsty*, *I'm cold*."
+      ],
+      "examples": [["I have a cat.", "J'ai un chat."], ["She has blue eyes.", "Elle a les yeux bleus."], ["We've got a test today.", "On a un contrôle aujourd'hui."], ["He's got a new phone.", "Il a un nouveau téléphone."], ["I'm hungry!", "J'ai faim !"]],
+      "ex": [
+        { "t": "mcq", "q": "She ___ two brothers.", "c": ["have", "has", "is"], "a": 1, "why": "she → has." },
+        { "t": "mcq", "q": "They ___ a big house.", "c": ["has", "have", "are"], "a": 1, "why": "they → have." },
+        { "t": "input", "q": "My friend ___ a dog. (avoir)", "a": ["has", "has got", "'s got"], "why": "my friend = he/she → has." },
+        { "t": "mcq", "q": "« J'ai faim »", "c": ["I have hungry.", "I'm hungry.", "I has hungry."], "a": 1, "why": "faim, soif, froid, chaud → be : I'm hungry." },
+        { "t": "mcq", "q": "« Il a 15 ans »", "c": ["He has 15.", "He is 15.", "He has 15 years."], "a": 1, "why": "L'âge → be : He is 15." },
+        { "t": "order", "q": "« J'ai un nouveau téléphone. »", "a": "I have got a new phone.", "why": "I have got + objet." },
+        { "t": "mcq", "q": "*I've got* = …", "c": ["I have got", "I am got"], "a": 0, "why": "'ve = have." },
+        { "t": "listen", "say": "She has long hair.", "q": "Qu'as-tu entendu ?", "c": ["She has long hair.", "She is long hair.", "He has long hair."], "a": 0, "why": "She has long hair = elle a les cheveux longs." }
+      ]
+    },
+    {
+      "id": "g04", "kind": "grammar", "title": "Un, le, des : articles et pluriels", "emoji": "📦", "min": 7,
+      "explain": [
+        "**a** = un/une, devant un son consonne : *a phone*, *a girl*. **an** devant un son voyelle : *an apple*, *an hour* (le h de hour est muet).",
+        "**the** = le, la, les. Un seul mot pour tout : *the boy*, *the girls*.",
+        "Pour parler **en général**, pas d'article : *I love music* (j'adore **la** musique). En français on met « la », en anglais non.",
+        "**Pluriel** : + **s** (book → books). Après s, sh, ch, x : + **es** (bus → buses, watch → watches). Consonne + y → **ies** (city → cities).",
+        "Pluriels irréguliers à connaître : man → **men**, woman → **women**, child → **children**, person → **people**, foot → **feet**, tooth → **teeth**."
+      ],
+      "examples": [["a song, an album", "une chanson, un album"], ["The new series is amazing.", "La nouvelle série est géniale."], ["I love music.", "J'adore la musique."], ["two children", "deux enfants"], ["three boxes", "trois boîtes"]],
+      "ex": [
+        { "t": "mcq", "q": "___ apple", "c": ["a", "an"], "a": 1, "why": "apple commence par un son voyelle → an." },
+        { "t": "mcq", "q": "___ hour", "c": ["a", "an"], "a": 1, "why": "Le h de hour est muet : on entend une voyelle → an hour." },
+        { "t": "mcq", "q": "« J'aime le chocolat »", "c": ["I love the chocolate.", "I love chocolate."], "a": 1, "why": "En général → pas d'article." },
+        { "t": "input", "q": "one child, two ___", "a": ["children"], "why": "Pluriel irrégulier : child → children." },
+        { "t": "input", "q": "one city, two ___", "a": ["cities"], "why": "consonne + y → ies." },
+        { "t": "input", "q": "one bus, two ___", "a": ["buses"], "why": "Après s → es." },
+        { "t": "mcq", "q": "one woman, two ___", "c": ["womans", "women", "womens"], "a": 1, "why": "woman → women (irrégulier)." },
+        { "t": "order", "q": "« Les filles sont dans le parc. »", "a": "The girls are in the park.", "why": "the = les, pluriel → are." }
+      ]
+    },
+    {
+      "id": "g05", "kind": "grammar", "title": "Questions et négation avec be", "emoji": "❓", "min": 7, "base": "g02",
+      "explain": [
+        "**Négation** : on ajoute **not** après be. *I'm not tired.* *She isn't here* (is not). *They aren't ready* (are not).",
+        "**Question** : on inverse ! *She is happy* → *Is she happy?* *You are ready* → *Are you ready?*",
+        "Réponses courtes : *Yes, I am.* / *No, I'm not.* — *Yes, she is.* / *No, she isn't.*",
+        "**Mots interrogatifs** : what (quoi), where (où), who (qui), when (quand), why (pourquoi), how (comment), how old (quel âge). → *Where are you?* *How old is she?*"
+      ],
+      "examples": [["Are you OK?", "Ça va ? (Tu vas bien ?)"], ["I'm not ready!", "Je ne suis pas prête !"], ["Where is the station?", "Où est la gare ?"], ["How old are you?", "Quel âge as-tu ?"], ["Is he your brother? No, he isn't.", "C'est ton frère ? Non."]],
+      "ex": [
+        { "t": "mcq", "q": "___ you ready?", "c": ["Is", "Are", "Am"], "a": 1, "why": "you → are. Question : on inverse → Are you…?" },
+        { "t": "mcq", "q": "She ___ at school today. (négatif)", "c": ["isn't", "aren't", "not is"], "a": 0, "why": "she → is → isn't." },
+        { "t": "order", "q": "« Où est mon téléphone ? »", "a": "Where is my phone?", "why": "Mot interrogatif + be + sujet." },
+        { "t": "mcq", "q": "« Quel âge a-t-elle ? »", "c": ["How old is she?", "What age she is?", "How old she is?"], "a": 0, "why": "How old + be + sujet." },
+        { "t": "input", "q": "Are you tired? No, I'm ___ .", "a": ["not"], "why": "Réponse courte négative : No, I'm not." },
+        { "t": "mcq", "q": "___ is your best friend? Emma.", "c": ["What", "Who", "Where"], "a": 1, "why": "who = qui (pour une personne)." },
+        { "t": "mcq", "q": "« Pourquoi » se dit…", "c": ["when", "why", "who"], "a": 1, "why": "why = pourquoi, when = quand, who = qui." },
+        { "t": "listen", "say": "Is it your bag?", "q": "C'est…", "c": ["une question", "une affirmation"], "a": 0, "why": "Le verbe (Is) est en premier → c'est une question." }
+      ]
+    },
+    {
+      "id": "g06", "kind": "grammar", "title": "Le présent simple : tes habitudes", "emoji": "🔁", "min": 8,
+      "explain": [
+        "Le **présent simple** sert pour les habitudes, les goûts et les vérités : *I play the guitar.* *She loves K-pop.*",
+        "Forme : le verbe tel quel… sauf avec **he, she, it** : on ajoute **-s** ! *I play* → *she plays*. C'est LA règle qui rapporte des points.",
+        "Cas particuliers : go → **goes**, do → **does**, watch → **watches**, study → **studies**, have → **has**.",
+        "Mots qui l'accompagnent souvent : always (toujours), usually (d'habitude), often (souvent), sometimes (parfois), never (jamais), every day (tous les jours)."
+      ],
+      "examples": [["I listen to music every day.", "J'écoute de la musique tous les jours."], ["She watches series on her phone.", "Elle regarde des séries sur son téléphone."], ["He goes to school by bus.", "Il va au lycée en bus."], ["We often eat pizza.", "On mange souvent des pizzas."], ["My mum works in a hospital.", "Ma mère travaille dans un hôpital."]],
+      "ex": [
+        { "t": "mcq", "q": "She ___ TikTok every day.", "c": ["watch", "watches", "watching"], "a": 1, "why": "she → -s. Après ch → es : watches." },
+        { "t": "input", "q": "He ___ (play) football on Saturdays.", "a": ["plays"], "why": "he → play + s." },
+        { "t": "input", "q": "My sister ___ (study) English.", "a": ["studies"], "why": "consonne + y → ies : studies." },
+        { "t": "mcq", "q": "I ___ to school by bike.", "c": ["goes", "go", "going"], "a": 1, "why": "I → pas de s." },
+        { "t": "input", "q": "Tom ___ (go) to bed at 11.", "a": ["goes"], "why": "go → goes avec he/she/it." },
+        { "t": "mcq", "q": "« Je ne mange jamais de viande » → I ___ eat meat.", "c": ["never", "always", "often"], "a": 0, "why": "never = jamais." },
+        { "t": "order", "q": "« Elle écoute toujours de la musique. »", "a": "She always listens to music.", "why": "always se place avant le verbe." },
+        { "t": "read", "text": "Hi! I'm Jade. I live in Lyon. I love music and I play the piano. My brother Max doesn't play music: he plays video games all the time!", "q": "Que fait Max ?", "c": ["Il joue du piano.", "Il joue aux jeux vidéo.", "Il écoute de la musique."], "a": 1, "why": "he plays video games all the time = il joue aux jeux vidéo tout le temps." }
+      ]
+    },
+    {
+      "id": "g07", "kind": "grammar", "title": "Présent simple : questions et négation", "emoji": "🤔", "min": 8, "base": "g06",
+      "explain": [
+        "Pour poser une question au présent simple, on ajoute **do** (ou **does** avec he/she/it) devant : *Do you like pizza?* *Does she speak English?*",
+        "Pour la négation : **don't** (do not) / **doesn't** (does not) : *I don't like Mondays.* *He doesn't play tennis.*",
+        "⚠️ Le -s ne se met qu'une fois : avec does / doesn't, le verbe revient à sa forme simple. *She doesn't play* (pas « plays »).",
+        "Réponses courtes : *Yes, I do.* / *No, I don't.* — *Yes, she does.* / *No, she doesn't.*"
+      ],
+      "examples": [["Do you like this song?", "Tu aimes cette chanson ?"], ["Does he live here?", "Il habite ici ?"], ["I don't understand.", "Je ne comprends pas."], ["She doesn't eat meat.", "Elle ne mange pas de viande."], ["What do you want?", "Qu'est-ce que tu veux ?"]],
+      "ex": [
+        { "t": "mcq", "q": "___ you speak Spanish?", "c": ["Do", "Does", "Are"], "a": 0, "why": "you → Do." },
+        { "t": "mcq", "q": "___ your brother play the guitar?", "c": ["Do", "Does", "Is"], "a": 1, "why": "your brother = he → Does." },
+        { "t": "mcq", "q": "She doesn't ___ coffee.", "c": ["likes", "like", "liking"], "a": 1, "why": "Après doesn't, le verbe reste simple : like." },
+        { "t": "input", "q": "I ___ like horror films. (négatif)", "a": ["don't", "do not"], "why": "I → don't." },
+        { "t": "input", "q": "He ___ live in Paris. (négatif)", "a": ["doesn't", "does not"], "why": "he → doesn't." },
+        { "t": "mcq", "q": "Do you have a pet? Yes, I ___ .", "c": ["am", "do", "have"], "a": 1, "why": "Question en do → réponse en do : Yes, I do." },
+        { "t": "order", "q": "« Où habites-tu ? »", "a": "Where do you live?", "why": "Where + do + you + verbe." },
+        { "t": "mcq", "q": "« Je ne comprends pas »", "c": ["I don't understand.", "I not understand.", "I doesn't understand."], "a": 0, "why": "I → don't + verbe." }
+      ]
+    },
+    {
+      "id": "g08", "kind": "grammar", "title": "Le présent continu : en ce moment", "emoji": "⏳", "min": 7, "base": "g02",
+      "explain": [
+        "Le **présent continu** décrit ce qui se passe **maintenant** : *I'm watching a series* (je suis en train de regarder une série).",
+        "Forme : **be + verbe-ing**. *I'm reading.* *She's sleeping.* *They're playing.*",
+        "Orthographe : write → **writing** (on enlève le e) ; swim → **swimming**, run → **running**, sit → **sitting** (on double la consonne).",
+        "Négation et question : on joue avec be. *I'm not listening.* *Are you coming?*",
+        "Mots-signaux : now, right now, at the moment, Look!, Listen!"
+      ],
+      "examples": [["I'm texting my friend.", "J'écris un message à mon amie."], ["Look! It's snowing!", "Regarde ! Il neige !"], ["What are you doing?", "Qu'est-ce que tu fais ?"], ["She isn't listening.", "Elle n'écoute pas."], ["We're waiting for the bus.", "On attend le bus."]],
+      "ex": [
+        { "t": "mcq", "q": "Look! The baby ___ .", "c": ["sleeps", "is sleeping", "sleeping"], "a": 1, "why": "Look! → maintenant → be + -ing." },
+        { "t": "input", "q": "I ___ (watch) a film right now.", "a": ["am watching", "'m watching"], "why": "I am + watching." },
+        { "t": "input", "q": "Forme en -ing : swim → ___", "a": ["swimming"], "why": "On double le m : swimming." },
+        { "t": "input", "q": "Forme en -ing : write → ___", "a": ["writing"], "why": "On enlève le e : writing." },
+        { "t": "mcq", "q": "What ___ you doing?", "c": ["is", "are", "do"], "a": 1, "why": "you → are." },
+        { "t": "mcq", "q": "« Elle n'écoute pas » → She ___ listening.", "c": ["isn't", "doesn't", "don't"], "a": 0, "why": "Présent continu → négation avec be : isn't." },
+        { "t": "order", "q": "« Ils sont en train de jouer aux jeux vidéo. »", "a": "They are playing video games.", "why": "They are + playing." },
+        { "t": "listen", "say": "I'm waiting for you.", "q": "Qu'as-tu entendu ?", "c": ["I'm waiting for you.", "I wait for you.", "I'm writing for you."], "a": 0, "why": "waiting = en train d'attendre." }
+      ]
+    },
+    {
+      "id": "g09", "kind": "grammar", "title": "Simple ou continu ?", "emoji": "⚖️", "min": 8, "base": "g08",
+      "explain": [
+        "**Simple** = habitude, en général : *I play tennis every Sunday.*",
+        "**Continu** = maintenant, en cours : *I'm playing tennis now.*",
+        "Astuce : cherche les indices ! every day, usually, never → **simple**. now, at the moment, Look! → **continu**.",
+        "Certains verbes restent presque toujours au simple : like, love, hate, want, know, understand, need. On dit *I want a pizza* (pas « I'm wanting »)."
+      ],
+      "examples": [["She usually walks to school, but today she's taking the bus.", "D'habitude elle va au lycée à pied, mais aujourd'hui elle prend le bus."], ["I know the answer.", "Je connais la réponse."], ["What do you do? I'm a student.", "Tu fais quoi dans la vie ? Je suis élève."], ["What are you doing? I'm cooking.", "Tu fais quoi (là) ? Je cuisine."]],
+      "ex": [
+        { "t": "mcq", "q": "I ___ to music every evening.", "c": ["listen", "am listening"], "a": 0, "why": "every evening = habitude → simple." },
+        { "t": "mcq", "q": "Shh! I ___ to music.", "c": ["listen", "am listening"], "a": 1, "why": "Shh! → c'est en cours → continu." },
+        { "t": "mcq", "q": "He ___ the answer.", "c": ["knows", "is knowing"], "a": 0, "why": "know ne se met (presque) jamais au continu." },
+        { "t": "mcq", "q": "Look! They ___ !", "c": ["dance", "are dancing"], "a": 1, "why": "Look! → maintenant → continu." },
+        { "t": "mcq", "q": "She never ___ breakfast.", "c": ["eats", "is eating"], "a": 0, "why": "never = habitude → simple." },
+        { "t": "input", "q": "At the moment, I ___ (read) a great book.", "a": ["am reading", "'m reading"], "why": "at the moment → continu : am reading." },
+        { "t": "input", "q": "My dad ___ (cook) every Sunday.", "a": ["cooks"], "why": "every Sunday → simple, he → cooks." },
+        { "t": "mcq", "q": "I ___ a new phone.", "c": ["want", "am wanting"], "a": 0, "why": "want reste au simple." }
+      ]
+    },
+    {
+      "id": "g10", "kind": "grammar", "title": "Il y a : there is / there are", "emoji": "🏠", "min": 6,
+      "explain": [
+        "**There is** = il y a (+ singulier) : *There is a cat in the garden.*",
+        "**There are** = il y a (+ pluriel) : *There are 30 students in my class.*",
+        "Négation : *there isn't* / *there aren't*. Question : *Is there…?* / *Are there…?*",
+        "Avec **any** : *Are there any shops?* *There aren't any shops* (il n'y a pas de magasins). À l'oral : *there's* = there is."
+      ],
+      "examples": [["There's a party on Saturday.", "Il y a une fête samedi."], ["There are two bathrooms.", "Il y a deux salles de bains."], ["Is there a bus stop near here?", "Il y a un arrêt de bus près d'ici ?"], ["There aren't any crisps left!", "Il n'y a plus de chips !"]],
+      "ex": [
+        { "t": "mcq", "q": "There ___ a problem.", "c": ["is", "are"], "a": 0, "why": "a problem = singulier → is." },
+        { "t": "mcq", "q": "There ___ three bedrooms.", "c": ["is", "are"], "a": 1, "why": "three bedrooms = pluriel → are." },
+        { "t": "mcq", "q": "___ there a cinema in your town?", "c": ["Is", "Are", "Do"], "a": 0, "why": "Question : Is there + singulier." },
+        { "t": "input", "q": "There ___ any students in the class. (négatif)", "a": ["aren't", "are not"], "why": "Pluriel + négatif → aren't." },
+        { "t": "order", "q": "« Il y a un parc près de chez moi. »", "a": "There is a park near my house.", "why": "There is + a park." },
+        { "t": "read", "text": "My town is small. There's a cinema, a big park and two cafés. There isn't a swimming pool, and there aren't any big shops.", "q": "Qu'est-ce qu'il n'y a pas ?", "c": ["un cinéma", "une piscine", "des cafés"], "a": 1, "why": "There isn't a swimming pool = il n'y a pas de piscine." },
+        { "t": "mcq", "q": "« Il y a beaucoup de gens »", "c": ["There are a lot of people.", "There is a lot of people.", "It has a lot of people."], "a": 0, "why": "people est pluriel → there are." },
+        { "t": "listen", "say": "There are two cats in the kitchen.", "q": "Combien de chats ?", "c": ["1", "2", "3"], "a": 1, "why": "two = 2." }
+      ]
+    },
+    {
+      "id": "g11", "kind": "grammar", "title": "Mon, ton, son… et me, him, her", "emoji": "🫵", "min": 7, "base": "g02",
+      "explain": [
+        "**Possessifs** (mon, ton…) : my, your, his (à lui), her (à elle), its, our, their. *my phone*, *her bag*, *their house*.",
+        "⚠️ his ou her dépend du **propriétaire**, pas de l'objet : *Tom and his sister* (sa sœur, à lui), *Lea and her brother* (son frère, à elle).",
+        "**Pronoms compléments** (me, te, le…) : me, you, him, her, it, us, them. Ils se placent **après** le verbe : *Call me!* *I love them.*",
+        "Le **'s** de possession : *Lea's phone* = le téléphone de Léa."
+      ],
+      "examples": [["This is my best friend. I love her!", "Voici ma meilleure amie. Je l'adore !"], ["Tom and his dad", "Tom et son père"], ["Sarah and her dad", "Sarah et son père"], ["Text me!", "Écris-moi !"], ["It's my brother's room.", "C'est la chambre de mon frère."]],
+      "ex": [
+        { "t": "mcq", "q": "Lea loves ___ cat.", "c": ["his", "her", "their"], "a": 1, "why": "Le chat est à Léa (une fille) → her." },
+        { "t": "mcq", "q": "Max is with ___ mother.", "c": ["his", "her"], "a": 0, "why": "La mère de Max (un garçon) → his." },
+        { "t": "mcq", "q": "Can you help ___ ? (moi)", "c": ["I", "me", "my"], "a": 1, "why": "Après le verbe → me." },
+        { "t": "mcq", "q": "I like these songs. I listen to ___ every day.", "c": ["they", "them", "their"], "a": 1, "why": "Complément pluriel → them." },
+        { "t": "input", "q": "We love ___ new teacher. (notre)", "a": ["our"], "why": "notre = our." },
+        { "t": "mcq", "q": "« Le téléphone de Sam »", "c": ["Sam's phone", "the phone Sam", "Sam phone's"], "a": 0, "why": "Propriétaire + 's + objet." },
+        { "t": "input", "q": "This is Tom. I see ___ every day. (le)", "a": ["him"], "why": "Tom → him." },
+        { "t": "order", "q": "« Appelle-moi ce soir ! »", "a": "Call me tonight!", "why": "Verbe + me." }
+      ]
+    },
+    {
+      "id": "g12", "kind": "grammar", "title": "Pouvoir et devoir : can / must", "emoji": "💪", "min": 7,
+      "explain": [
+        "**can** = pouvoir, savoir faire : *I can swim.* *Can you help me?* Négation : **can't** (cannot).",
+        "**must** = devoir (obligation forte) : *You must wear a helmet.* **mustn't** = interdiction : *You mustn't use your phone in class.*",
+        "Règle d'or : **même forme pour tout le monde** (pas de -s : she can, he must) et **verbe simple après**, sans to : *She can dance.*",
+        "Au quotidien, pour « je dois », on entend souvent **have to** : *I have to go!* (Je dois y aller !)"
+      ],
+      "examples": [["I can speak a little English.", "Je sais parler un peu anglais."], ["Can I sit here?", "Je peux m'asseoir ici ?"], ["She can't come tonight.", "Elle ne peut pas venir ce soir."], ["You must be quiet in the library.", "Tu dois être silencieux à la bibliothèque."], ["You mustn't smoke here.", "Il est interdit de fumer ici."]],
+      "ex": [
+        { "t": "mcq", "q": "She ___ play the piano.", "c": ["can", "cans", "can to"], "a": 0, "why": "can : pas de s, pas de to." },
+        { "t": "mcq", "q": "___ you help me, please?", "c": ["Must", "Can", "Do"], "a": 1, "why": "Demander de l'aide → Can you…?" },
+        { "t": "mcq", "q": "You ___ use your phone during the test. (interdit)", "c": ["mustn't", "can", "must"], "a": 0, "why": "Interdiction → mustn't." },
+        { "t": "input", "q": "I ___ swim. (je ne sais pas)", "a": ["can't", "cannot", "can not"], "why": "Ne pas savoir/pouvoir → can't." },
+        { "t": "mcq", "q": "He must ___ his homework.", "c": ["do", "does", "to do"], "a": 0, "why": "Après must → verbe simple." },
+        { "t": "order", "q": "« Je peux aller aux toilettes ? »", "a": "Can I go to the toilet?", "why": "Can + I + verbe." },
+        { "t": "mcq", "q": "« Je dois y aller ! »", "c": ["I have to go!", "I must to go!", "I can go!"], "a": 0, "why": "have to + verbe (must to n'existe pas)." },
+        { "t": "listen", "say": "You can't park here.", "q": "Ce message dit que…", "c": ["on peut se garer ici", "on ne peut pas se garer ici"], "a": 1, "why": "can't = ne peut pas." }
+      ]
+    },
+    {
+      "id": "g13", "kind": "grammar", "title": "Le prétérit : raconter le passé", "emoji": "⏪", "min": 10, "base": "g06",
+      "explain": [
+        "Le **prétérit** raconte une action **terminée** dans le passé, souvent avec un moment précis : yesterday, last week, in 2020, two days ago.",
+        "**Be au passé** : I/he/she/it **was** · you/we/they **were**. *I was tired.* *They were at home.*",
+        "**Verbes réguliers** : + **-ed** : play → played, watch → watched, love → loved, study → studied.",
+        "**10 irréguliers pour commencer** : go → **went**, have → **had**, do → **did**, see → **saw**, eat → **ate**, buy → **bought**, get → **got**, make → **made**, say → **said**, take → **took**.",
+        "Question et négation : **did** + verbe simple. *Did you see it?* *I didn't go.*"
+      ],
+      "examples": [["I watched a great film yesterday.", "J'ai regardé un super film hier."], ["We went to London last summer.", "On est allés à Londres l'été dernier."], ["She was at the party.", "Elle était à la fête."], ["Did you finish? Yes, I did.", "Tu as fini ? Oui."], ["I didn't sleep well.", "Je n'ai pas bien dormi."]],
+      "ex": [
+        { "t": "mcq", "q": "Yesterday I ___ a pizza.", "c": ["eat", "ate", "eated"], "a": 1, "why": "eat → ate (irrégulier)." },
+        { "t": "input", "q": "Last night we ___ (watch) a series.", "a": ["watched"], "why": "Régulier : watch + ed." },
+        { "t": "mcq", "q": "She ___ at home yesterday.", "c": ["was", "were", "is"], "a": 0, "why": "she → was." },
+        { "t": "mcq", "q": "Hier, ils étaient contents : They ___ happy.", "c": ["was", "were"], "a": 1, "why": "they → were." },
+        { "t": "input", "q": "go → ___ (prétérit)", "a": ["went"], "why": "go → went." },
+        { "t": "mcq", "q": "___ you see the match?", "c": ["Do", "Did", "Was"], "a": 1, "why": "Question au passé → Did." },
+        { "t": "mcq", "q": "I didn't ___ my homework.", "c": ["did", "do", "done"], "a": 1, "why": "Après didn't → verbe simple." },
+        { "t": "order", "q": "« J'ai acheté de nouvelles chaussures la semaine dernière. »", "a": "I bought new shoes last week.", "why": "buy → bought." },
+        { "t": "input", "q": "have → ___ (prétérit)", "a": ["had"], "why": "have → had." }
+      ]
+    }
+  ]
+}

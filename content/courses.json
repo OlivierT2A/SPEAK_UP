@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "languages": [
+    {
+      "id": "en",
+      "name": "Anglais",
+      "flag": "🇬🇧",
+      "tts": "en-GB",
+      "role": "LVA",
+      "placement": "content/en/placement.json",
+      "levels": [
+        {
+          "id": "en1",
+          "step": 1,
+          "title": "Rattrapage : les bases",
+          "cefr": "A0 → A2",
+          "desc": "Tout ce qu'il faut du collège, à ton rythme.",
+          "files": [
+            "content/en/step1-grammar.json",
+            "content/en/step1-missions.json",
+            "content/en/step1-vocab-1.json",
+            "content/en/step1-vocab-2.json",
+            "content/en/step1-vocab-3.json"
+          ],
+          "final": "content/en/step1-final.json"
+        },
+        { "id": "en2", "step": 2, "title": "Niveau seconde", "cefr": "B1+", "desc": "Prétérit, futur, comparatifs, modaux… et le vocabulaire des axes de seconde.", "files": [], "soon": true },
+        { "id": "en3", "step": 3, "title": "Niveau première", "cefr": "B1+", "desc": "Present perfect, passif, discours rapporté, phrasal verbs, argumentation.", "files": [], "soon": true },
+        { "id": "en4", "step": 4, "title": "Niveau terminale", "cefr": "B2", "desc": "Nuances, hypothèses, essai argumenté, synthèse de documents.", "files": [], "soon": true }
+      ]
+    },
+    {
+      "id": "es",
+      "name": "Espagnol",
+      "flag": "🇪🇸",
+      "tts": "es-ES",
+      "role": "LVB",
+      "placement": null,
+      "levels": [
+        { "id": "es1", "step": 5, "title": "Rattrapage : las bases", "cefr": "A0 → A2", "desc": "Prononciation, ser/estar/tener, présent, passé composé.", "files": [], "soon": true },
+        { "id": "es2", "step": 6, "title": "Niveau seconde", "cefr": "A2+", "desc": "Présent irrégulier, ir a, gustar, ser vs estar.", "files": [], "soon": true },
+        { "id": "es3", "step": 7, "title": "Niveau première", "cefr": "B1", "desc": "Indefinido, imparfait, futur, conditionnel, impératif.", "files": [], "soon": true },
+        { "id": "es4", "step": 8, "title": "Niveau terminale", "cefr": "B1", "desc": "Subjonctif, concordance des temps, argumentation.", "files": [], "soon": true }
+      ]
+    }
+  ]
+}

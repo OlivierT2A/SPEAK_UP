@@ -1,0 +1,51 @@
+{
+  "lessons": [
+    {
+      "id": "m1", "kind": "mission", "title": "Mission : te présenter", "emoji": "🙋", "min": 12, "after": "g03",
+      "intro": "Les 5 compétences en une mission : écouter, lire, écrire, parler et dialoguer.",
+      "ex": [
+        { "t": "listen", "skill": "CO", "say": "Hi! I'm Kayla. I'm sixteen and I live in Manchester. I love music and I've got a little brother.", "q": "Quel âge a Kayla ?", "c": ["15 ans", "16 ans", "17 ans"], "a": 1, "why": "sixteen = 16." },
+        { "t": "listen", "skill": "CO", "say": "Hi! I'm Kayla. I'm sixteen and I live in Manchester. I love music and I've got a little brother.", "q": "Où habite-t-elle ?", "c": ["Londres", "Manchester", "Liverpool"], "a": 1, "why": "I live in Manchester." },
+        { "t": "read", "skill": "CE", "text": "Hey! My name is Noah. I'm from Dublin, in Ireland. I'm 17. I've got two sisters and a dog called Rocky. My favourite thing? Football!", "q": "Comment s'appelle le chien ?", "c": ["Noah", "Rocky", "Dublin"], "a": 1, "why": "a dog called Rocky." },
+        { "t": "read", "skill": "CE", "text": "Hey! My name is Noah. I'm from Dublin, in Ireland. I'm 17. I've got two sisters and a dog called Rocky. My favourite thing? Football!", "q": "Noah a…", "c": ["deux sœurs", "deux frères", "un frère et une sœur"], "a": 0, "why": "two sisters = deux sœurs." },
+        { "t": "write", "skill": "EE", "prompt": "Présente-toi en 3 à 5 phrases : prénom, âge, ville, une chose que tu aimes.", "hints": ["My name is…", "I'm … years old.", "I live in…", "I love…", "I've got…"], "model": "Hi! My name is Lina. I'm 16 years old. I live in Nantes, in France. I love music and series. I've got a cat called Mochi.", "level": "A1" },
+        { "t": "speak", "skill": "EO", "prompt": "Dis ta présentation à voix haute. Enregistre-toi, réécoute-toi, recommence si tu veux.", "model": "Hi! My name is Lina. I'm 16 years old. I live in Nantes. I love music." },
+        { "t": "speak", "skill": "IO", "prompt": "Conversation : écoute chaque question et réponds à voix haute, comme si quelqu'un te parlait.", "questions": ["What's your name?", "How old are you?", "Where do you live?", "Have you got brothers or sisters?"], "model": "My name is Lina. I'm sixteen. I live in Nantes. Yes, I've got a brother." }
+      ]
+    },
+    {
+      "id": "m2", "kind": "mission", "title": "Mission : ta journée type", "emoji": "📆", "min": 12, "after": "g07",
+      "intro": "Raconter ses habitudes : le présent simple en vrai.",
+      "ex": [
+        { "t": "read", "skill": "CE", "text": "My name is Aiko. I live in Tokyo. On school days, I get up at 6:30. I take the train to school. After school, I go to my dance class. I don't watch TV, but I watch videos on my phone before bed.", "q": "Comment Aiko va-t-elle à l'école ?", "c": ["à pied", "en train", "en bus"], "a": 1, "why": "I take the train to school." },
+        { "t": "read", "skill": "CE", "text": "My name is Aiko. I live in Tokyo. On school days, I get up at 6:30. I take the train to school. After school, I go to my dance class. I don't watch TV, but I watch videos on my phone before bed.", "q": "Aiko…", "c": ["regarde la télé le soir", "ne regarde pas la télé", "fait du foot après les cours"], "a": 1, "why": "I don't watch TV." },
+        { "t": "listen", "skill": "CO", "say": "I usually get up at seven. I have breakfast and I go to school by bus.", "q": "À quelle heure se lève la personne ?", "c": ["6 h", "7 h", "8 h"], "a": 1, "why": "at seven = à 7 h." },
+        { "t": "listen", "skill": "CO", "say": "I usually get up at seven. I have breakfast and I go to school by bus.", "q": "Comment va-t-elle à l'école ?", "c": ["en bus", "à vélo", "en voiture"], "a": 0, "why": "by bus = en bus." },
+        { "t": "write", "skill": "EE", "prompt": "Décris ta journée type en 4 à 6 phrases (au présent simple !).", "hints": ["I get up at…", "I go to school by…", "After school, I…", "In the evening, I…", "I go to bed at…"], "model": "I get up at seven. I have breakfast and I take the bus to school. After school, I meet my friends or I go home. In the evening, I do my homework and I watch a series. I go to bed at eleven.", "level": "A1-A2" },
+        { "t": "speak", "skill": "IO", "prompt": "Conversation : réponds à voix haute à chaque question.", "questions": ["What time do you get up?", "How do you go to school?", "What do you do after school?", "What time do you go to bed?"], "model": "I get up at seven. I go to school by bus. After school, I see my friends. I go to bed at eleven." }
+      ]
+    },
+    {
+      "id": "m3", "kind": "mission", "title": "Mission : en ce moment…", "emoji": "📲", "min": 12, "after": "g09",
+      "intro": "Messages, groupes de discussion, description : ce qui se passe maintenant.",
+      "ex": [
+        { "t": "listen", "skill": "CO", "say": "Hi Mum! I'm at Chloe's house. We're doing our homework and then we're watching a film. I'm coming home at nine.", "q": "Que font-elles d'abord ?", "c": ["Elles regardent un film.", "Elles font leurs devoirs.", "Elles mangent."], "a": 1, "why": "We're doing our homework = on fait nos devoirs." },
+        { "t": "listen", "skill": "CO", "say": "Hi Mum! I'm at Chloe's house. We're doing our homework and then we're watching a film. I'm coming home at nine.", "q": "À quelle heure rentre-t-elle ?", "c": ["8 h", "9 h", "10 h"], "a": 1, "why": "at nine = à 9 h." },
+        { "t": "read", "skill": "CE", "text": "Group chat 💬\nSam: Where are you guys?? 😅\nMia: I'm on the bus, I'm coming!\nLeo: I'm still eating, sorry 🍔\nSam: OK, the film starts at 8!", "q": "Que fait Leo ?", "c": ["Il est dans le bus.", "Il mange.", "Il regarde le film."], "a": 1, "why": "I'm still eating = je suis encore en train de manger." },
+        { "t": "write", "skill": "EE", "prompt": "Écris un message à un(e) ami(e) : où tu es, ce que tu fais en ce moment, ce que tu fais d'habitude le week-end.", "hints": ["I'm at…", "Right now, I'm…", "Usually, at the weekend, I…", "Do you want to…?"], "model": "Hi Jess! I'm at home. Right now, I'm listening to music and I'm doing my English homework 😅. Usually, at the weekend, I go to the cinema with my friends. Do you want to come on Saturday?", "level": "A2" },
+        { "t": "speak", "skill": "EO", "prompt": "Décris à voix haute la pièce où tu es : There is… There are… I can see…", "model": "I'm in my bedroom. There is a bed, a desk and a big window. There are posters on the wall. I can see my phone and my headphones." }
+      ]
+    },
+    {
+      "id": "m4", "kind": "mission", "title": "Mission : raconte ton week-end", "emoji": "🎉", "min": 14, "after": "g13",
+      "intro": "Raconter au passé : le prétérit en action.",
+      "ex": [
+        { "t": "read", "skill": "CE", "text": "Last weekend was great! On Saturday, I went to a concert with my cousin. The band was amazing. On Sunday, I was tired, so I stayed at home and watched a series. I didn't do my homework… oops!", "q": "Qu'a-t-elle fait samedi ?", "c": ["un concert", "du sport", "ses devoirs"], "a": 0, "why": "I went to a concert." },
+        { "t": "read", "skill": "CE", "text": "Last weekend was great! On Saturday, I went to a concert with my cousin. The band was amazing. On Sunday, I was tired, so I stayed at home and watched a series. I didn't do my homework… oops!", "q": "Dimanche, elle…", "c": ["est sortie", "est restée à la maison", "a fait ses devoirs"], "a": 1, "why": "I stayed at home = je suis restée à la maison." },
+        { "t": "listen", "skill": "CO", "say": "Yesterday I went to the beach with my friends. We ate ice cream and we played volleyball.", "q": "Qu'ont-ils mangé ?", "c": ["une pizza", "des glaces", "des frites"], "a": 1, "why": "ice cream = glace." },
+        { "t": "write", "skill": "EE", "prompt": "Raconte ton dernier week-end en 5 à 8 phrases (au prétérit !).", "hints": ["Last weekend, I…", "On Saturday, I went…", "It was…", "On Sunday, I stayed…", "I didn't…"], "model": "Last weekend was cool. On Saturday, I went shopping with my best friend and I bought a new hoodie. In the evening, we watched a horror film. It was scary! On Sunday, I stayed at home. I slept, I listened to music and I did my homework.", "level": "A2" },
+        { "t": "speak", "skill": "IO", "prompt": "Un ami anglais te pose ces questions. Réponds à voix haute, environ 30 secondes au total.", "questions": ["What did you do last weekend?", "Was it good?", "What did you eat?"], "model": "Last weekend, I went to the cinema with my friends. It was really good! We ate popcorn. On Sunday, I stayed at home and I played video games." }
+      ]
+    }
+  ]
+}
