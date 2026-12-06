@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "name": "",
+ "lang": "en",
+ "level": {
+  "en": "en1",
+  "es": "es1"
+ },
+ "lessons": {},
+ "cards": {},
+ "days": {
+  "2026-12-06": {
+   "lessons": 0,
+   "reviews": 0,
+   "min": 0,
+   "plan": {
+    "lang": "en",
+    "level": "en1",
+    "date": "2026-12-06",
+    "parts": [
+     {
+      "type": "lesson",
+      "id": "v17"
+     },
+     {
+      "type": "lesson",
+      "id": "g06"
+     }
+    ]
+   }
+  }
+ },
+ "streak": {
+  "n": 0,
+  "last": null,
+  "best": 0
+ },
+ "placement": {
+  "en": {
+   "date": "2026-12-06",
+   "start": {
+    "grammar": "g06",
+    "vocab": "v17"
+   },
+   "ok": 9
+  }
+ },
+ "levels": {},
+ "writings": [],
+ "settings": {
+  "rate": 0.95,
+  "voices": {}
+ }
+}
