@@ -88,7 +88,9 @@ textarea{min-height:170px;font-size:17px;resize:vertical}
 .match button.sel{border-color:var(--a1)}.match button.done{visibility:hidden}.match button.shake{border-color:var(--ko);animation:sh .3s}
 @keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 .sheet{position:fixed;left:0;right:0;bottom:0;padding:16px 16px calc(16px + env(safe-area-inset-bottom));z-index:30;animation:up .2s}
-.sheet .in{max-width:560px;margin:0 auto}
+.sheet .in{max-width:560px;margin:0 auto;max-height:78vh;overflow-y:auto}
+.rule{background:var(--card);border-left:4px solid var(--a1);border-radius:12px;padding:10px 12px;margin:10px 0}
+.rule p{margin:6px 0}
 .sheet.good{background:var(--okbg);border-top:2px solid var(--ok)}.sheet.bad{background:var(--kobg);border-top:2px solid var(--ko)}
 .sheet h3{font-size:19px}
 @keyframes up{from{transform:translateY(100%)}to{transform:none}}
@@ -120,7 +122,7 @@ hr{border:none;border-top:1px solid var(--line);margin:18px 0}
 <script>
 'use strict';
 /* ============ utilitaires ============ */
-const APP_VERSION='1.7.0';
+const APP_VERSION='1.8.0';
 const LN=()=>({en:'anglais',es:'espagnol'}[S.lang]||'anglais');
 const PLAN_V=4;
 const KEY='speakup-v1';
@@ -229,6 +231,9 @@ async function loadLevel(lvl,lang){
   files.forEach(f=>(f.lessons||[]).forEach(les=>{L.lessons.push(les);L.byId[les.id]=les;(L[les.kind]||(L[les.kind]=[])).push(les)}));
   if(lvl.final)L.final=await getJSON(lvl.final);
   L.vocab.forEach(les=>les.words.forEach(w=>{WORDS[cid(lang.id,w)]={w,les,lang:lang.id}}));
+  L.grammar.forEach(g=>(g.ex||[]).forEach(q=>QSRC.set(q,g)));
+  L.mission.forEach(m=>{const g=m.after&&L.byId[m.after];if(g&&g.kind==='grammar')(m.ex||[]).forEach(q=>{if(!['write','speak','read'].includes(q.t))QSRC.set(q,g)})});
+  if(L.final)L.final.questions.forEach(q=>{const g=L.byId[q.ref];if(g&&g.kind==='grammar')QSRC.set(q,g)});
   C.levels[lvl.id]=L;return L;
 }
 const cid=(lang,w)=>lang+':'+w[0]+'|'+w[1];
@@ -418,7 +423,7 @@ function startChallenge(chId,session){
     if(first){award(150,10,'🚩 Palier franchi : '+ch.title);badge('palier')}
     const wrong=[];r.main.forEach((s,i)=>{if(scorable(s)&&!r.first[i])wrong.push({q:s.q,given:r.answers[i]})});
     let extra=`<div class="card center"><b style="font-size:26px">${pct(r.score)}</b><div class="small muted">${r.ok} / ${r.tot} · il faut 75 %</div></div>`;
-    if(wrong.length)extra+=`<h2>Les corrections</h2>`+wrong.map(x=>`<div class="card"><p>${md(x.q.q)}</p>${x.q.say?`<p class="small muted">Audio : « ${esc(x.q.say)} »</p>`:''}<p class="small">Ta réponse : ${esc(x.given||'—')}</p><p>✅ <b>${esc(correctText(x.q))}</b></p><p class="small muted">${md(x.q.why||'')}</p></div>`).join('');
+    if(wrong.length)extra+=`<h2>Les corrections</h2>`+wrong.map(x=>`<div class="card"><p>${md(x.q.q)}</p>${x.q.say?`<p class="small muted">Audio : « ${esc(x.q.say)} »</p>`:''}<p class="small">Ta réponse : ${esc(x.given||'—')}</p><p>✅ <b>${esc(correctText(x.q))}</b></p><p class="small muted">${md(x.q.why||'')}</p>${ruleTip(x.q,true)}</div>`).join('');
     summary({emoji:pass?'🚩':'🧗',title:pass?'Palier franchi !':'Pas encore cette fois',msg:pass?`Le palier « ${esc(ch.title)} » est validé. En route vers la suite !`:'Regarde les corrections, continue les leçons du palier, et retente dans quelques jours.',extra,session});
   }});
 }
@@ -858,6 +863,18 @@ function stepQ(st,el){
     if(mode!=='test'&&mode!=='placement'){$$('[data-c]').forEach(x=>{x.disabled=true;if(+x.dataset.c===q.a)x.classList.add('good')});if(!ok)b.classList.add('bad')}
     answer(st,ok,{given:c>=0?q.c[c]:'(je ne sais pas)'})});
 }
+const QSRC=new WeakMap();
+function ruleTip(q,compact){
+  const g=QSRC.get(q);if(!g||!g.explain||!g.explain.length)return '';
+  const norm=s=>String(s||'').toLowerCase().replace(/[*_«»"“”.,;:!?¡¿()\/…→=+-]/g,' ');
+  const W={};[[q.q,1],[q.why,2],[correctText(q),3]].forEach(([t,w])=>norm(t).split(/\s+/).filter(x=>x.length>=2).forEach(x=>W[x]=Math.max(W[x]||0,w)));
+  let best=0,bs=-1;g.explain.forEach((p,i)=>{const n=' '+norm(p).replace(/\s+/g,' ')+' ';let s=0;for(const t in W)if(n.includes(' '+t+' '))s+=W[t]*(t.length>3?2:1);if(s>bs){bs=s;best=i}});
+  const ans=norm(correctText(q)).trim();const exs=g.examples||[];
+  const ex=exs.find(e=>ans&&norm(e[0]).includes(ans))||exs[0];
+  let h=`<div class="rule"><b>📖 Rappel de cours · ${esc(g.title)}</b><p class="small">${md(g.explain[best])}</p>${ex?`<p class="small">Exemple : <i>${esc(ex[0])}</i> (${esc(ex[1])})</p>`:''}`;
+  if(!compact&&(g.explain.length>1||exs.length>1))h+=`<button class="btn ghost small" data-fullrule style="width:100%;margin:4px 0 0">Voir toute la règle</button><div data-full style="display:none">${g.explain.map((p,i)=>i===best?'':`<p class="small">${md(p)}</p>`).join('')}${exs.length?`<p class="small">${exs.map(e=>`<i>${esc(e[0])}</i> (${esc(e[1])})`).join('<br>')}</p>`:''}</div>`;
+  return h+`</div>`;
+}
 function correctText(q){if(q.t==='input')return q.a[0];if(q.t==='order')return q.a;return q.c[q.a]}
 function answer(st,ok,info){
   const mode=R.cfg.mode;
@@ -869,10 +886,11 @@ function answer(st,ok,info){
   if(st.after)st.after(ok);
   const q=st.q;
   const sh=document.createElement('div');sh.className='sheet '+(ok?'good':'bad');
-  sh.innerHTML=`<div class="in"><h3>${ok?(info.typo?'Presque parfait ! ✍️':pick(PRAISE)):pick(COMFORT)}</h3>${ok&&!info.typo?'':`<p>Réponse : <b>${esc(correctText(q))}</b>${info.typo?' <span class="small">(attention à l\'orthographe)</span>':''}</p>`}${q.why?`<p class="small">${md(q.why)}</p>`:''}<button class="btn" id="cont">Continuer</button></div>`;
+  sh.innerHTML=`<div class="in"><h3>${ok?(info.typo?'Presque parfait ! ✍️':pick(PRAISE)):pick(COMFORT)}</h3>${ok&&!info.typo?'':`<p>Réponse : <b>${esc(correctText(q))}</b>${info.typo?' <span class="small">(attention à l\'orthographe)</span>':''}</p>`}${q.why?`<p class="small">${md(q.why)}</p>`:''}${ok?'':ruleTip(q)}<button class="btn" id="cont">Continuer</button></div>`;
   document.body.appendChild(sh);
   const sp=document.createElement('div');sp.className='spacer';app.appendChild(sp);
   $$('input,button',app).forEach(x=>{if(x.id!=='quit')x.disabled=true});
+  {const fr=sh.querySelector('[data-fullrule]');if(fr)fr.onclick=()=>{sh.querySelector('[data-full]').style.display='block';fr.remove()}}
   sh.querySelector('#cont').onclick=()=>{sh.remove();next()};
   sh.querySelector('#cont').focus();
 }
@@ -1061,7 +1079,7 @@ function startFinal(L,session){
     let unlocked=null;if(pass){const dd=levelDef(L.def.id);const nx=dd.lang.levels[dd.lang.levels.indexOf(dd.lvl)+1];if(nx&&!nx.soon&&S.level[dd.lang.id]===L.def.id){S.level[dd.lang.id]=nx.id;unlocked=nx;save()}}
     day().finalDone=true;day().lessons++;markActivity();
     let extra=`<div class="card center"><b style="font-size:26px">${pct(r.score)}</b><div class="small muted">${r.ok} / ${r.tot} · il faut ${pct(F.pass||0.7)}</div></div>`;
-    if(wrong.length)extra+=`<h2>Les corrections</h2>`+wrong.map(x=>`<div class="card"><p>${md(x.q.q)}</p>${x.q.text?`<p class="small muted">${esc(x.q.text)}</p>`:''}${x.q.say?`<p class="small muted">Audio : « ${esc(x.q.say)} »</p>`:''}<p class="small">Ta réponse : ${esc(x.given||'—')}</p><p>✅ <b>${esc(correctText(x.q))}</b></p><p class="small muted">${md(x.q.why||'')}</p></div>`).join('');
+    if(wrong.length)extra+=`<h2>Les corrections</h2>`+wrong.map(x=>`<div class="card"><p>${md(x.q.q)}</p>${x.q.text?`<p class="small muted">${esc(x.q.text)}</p>`:''}${x.q.say?`<p class="small muted">Audio : « ${esc(x.q.say)} »</p>`:''}<p class="small">Ta réponse : ${esc(x.given||'—')}</p><p>✅ <b>${esc(correctText(x.q))}</b></p><p class="small muted">${md(x.q.why||'')}</p>${ruleTip(x.q,true)}</div>`).join('');
     if(!pass&&lv.fails>=2)extra=remediationCard(L)+extra;
     if(unlocked)extra=`<div class="card hero"><h3>🔓 Étape suivante débloquée</h3><p>${esc(unlocked.title)} · ${esc(unlocked.cefr)}. Ton objectif du jour continue à partir de demain sur cette nouvelle étape.</p></div>`+extra;
     summary({emoji:pass?'🏅':'🧗',title:pass?'Étape validée !':'Pas encore… mais tu y es presque',msg:pass?'Tu as validé l\'étape. Bravo, sincèrement : c\'est une vraie marche de franchie !':'Regarde les corrections ci-dessous, revois les leçons proposées, et retente quand tu veux. Chaque essai compte.',extra,session});
