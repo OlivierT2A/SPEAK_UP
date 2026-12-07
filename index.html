@@ -573,9 +573,9 @@ function viewParent(){
   h+=`<h2>🧾 Récompenses à donner</h2>`+(pend.length?`<div class="list">`+pend.map(x=>`<div class="item"><div class="em">${esc(x.c.emoji||'🎁')}</div><div class="grow"><div class="t">${esc(x.c.title)}</div><div class="m">obtenue le ${esc(x.c.date)}</div></div><button class="btn small" data-given="${x.i}">Donnée ✓</button></div>`).join('')+`</div>`:`<p class="small muted">Rien en attente.</p>`);
   h+=`<h2>⭐ Ajuster les étoiles</h2><div class="row"><button class="btn sec small grow" data-st="-5">−5 ⭐</button><button class="btn sec small grow" data-st="5">+5 ⭐</button><button class="btn sec small grow" data-st="20">+20 ⭐</button></div>
   ${viewParent_report()}
-  <h2>✨ Correction automatique des rédactions</h2><p class="small muted">Gratuit avec une clé OpenRouter (compte gratuit sur openrouter.ai, sans carte bancaire). La clé reste uniquement sur ce téléphone. Les textes envoyés aux modèles gratuits peuvent être conservés par le fournisseur : Manon ne doit pas y écrire d'informations personnelles (nom de famille, adresse, téléphone…).</p>
+  <h2>✨ Correction automatique des rédactions</h2><p class="small muted">Gratuit avec une clé NVIDIA (nvapi-…, sur build.nvidia.com) ou OpenRouter (sk-or-…, sur openrouter.ai). La clé reste uniquement sur ce téléphone. Les textes envoyés aux modèles gratuits peuvent être conservés par le fournisseur : Manon ne doit pas y écrire d'informations personnelles (nom de famille, adresse, téléphone…).</p>
   <p class="small">${aiKey()?'🔑 Clé enregistrée : '+esc(aiKey().slice(0,8))+'…'+esc(aiKey().slice(-4)):'Aucune clé enregistrée.'}</p>
-  <input class="txt" id="aiK" type="password" placeholder="sk-or-…" autocomplete="off"><label class="f" for="aiM">Modèle (gratuit)</label><input class="txt" id="aiM" value="${esc(aiModel())}" autocomplete="off">
+  <input class="txt" id="aiK" type="password" placeholder="nvapi-… ou sk-or-…" autocomplete="off"><label class="f" for="aiM">Modèle (laisser vide pour le modèle conseillé)</label><input class="txt" id="aiM" value="${aiKey()?esc(aiModel()):''}" placeholder="${esc(aiDefModel())}" autocomplete="off">
   <button class="btn sec" id="saveK">Enregistrer et tester</button>${aiKey()?'<button class="btn ghost small" id="delK" style="width:100%">Supprimer la clé de ce téléphone</button>':''}
   <h2>🔒 Mot de passe parent</h2><p class="small muted">Pour changer le mot de passe de l'espace parent (6 caractères minimum).</p><input class="txt" id="pw1" type="password" placeholder="Nouveau mot de passe" autocomplete="new-password"><input class="txt" id="pw2" type="password" placeholder="Confirmer" autocomplete="new-password" style="margin-top:8px"><button class="btn sec" id="savePw">Changer le mot de passe</button><button class="btn ghost" id="lock">🔒 Fermer l'espace parent</button>`;
   app.innerHTML=h;
@@ -591,9 +591,9 @@ function viewParent(){
   $$('[data-st]').forEach(b=>b.onclick=()=>{g.stars=Math.max(0,g.stars+(+b.dataset.st));save();toast('⭐ '+g.stars+' étoiles');go('parent',null,false)});
   $('#savePw').onclick=async()=>{const a=$('#pw1').value,b=$('#pw2').value;if(a.length<6){toast('6 caractères minimum');return}if(a!==b){toast('Les deux mots de passe sont différents');return}g.pwHash=await pwHash(a);delete g.pin;save();$('#pw1').value=$('#pw2').value='';toast('Mot de passe changé 🔒')};
   $('#lock').onclick=()=>{PARENT_OK=false;go('settings')};
-  $('#saveK').onclick=async()=>{const k=$('#aiK').value.trim()||aiKey();const m=$('#aiM').value.trim();if(!/^sk-or-[A-Za-z0-9_\-]{20,}$/.test(k)){toast('Cette clé ne ressemble pas à une clé OpenRouter (sk-or-…)',4000);return}if(!/^[\w.\-]+\/[\w.:\-]+$/.test(m)){toast('Nom de modèle invalide (ex. nvidia/nemotron-3-ultra-550b-a55b:free)',4000);return}
+  $('#saveK').onclick=async()=>{const k=$('#aiK').value.trim()||aiKey();if(!/^(sk-or-|nvapi-)[A-Za-z0-9_\-]{20,}$/.test(k)){toast('Cette clé ne ressemble pas à une clé NVIDIA (nvapi-…) ou OpenRouter (sk-or-…)',4000);return}const ch=$('#aiM').value.trim();const m=(!ch||(/^nvapi-/.test(k)===/:free$/.test(ch)))?aiDefModel(k):ch;if(!/^[\w.\-]+\/[\w.:\-]+$/.test(m)){toast('Nom de modèle invalide (ex. nvidia/nemotron-3-ultra-550b-a55b:free)',4000);return}
     const oldK=aiKey(),oldM=aiModel();setAiKey(k);setAiModel(m);$('#saveK').disabled=true;toast('Test en cours…');
-    try{const t=await aiAsk('Réponds seulement : OK');toast('Clé enregistrée et testée ✅',3000);go('parent')}catch(e){if(e&&(e.code==='badkey'||e.code==='nomodel')){setAiKey(oldK);setAiModel(oldM)}toast(aiErrMsg(e),5000);$('#saveK').disabled=false}};
+    try{const t=await aiAsk('Réponds seulement : OK');toast('Clé enregistrée et testée ✅',3000);go('parent')}catch(e){if(e&&['badkey','nomodel','cors'].includes(e.code)){setAiKey(oldK);setAiModel(oldM)}toast(aiErrMsg(e),5000);$('#saveK').disabled=false}};
   {const d=$('#delK');if(d)d.onclick=()=>{setAiKey('');toast('Clé supprimée');go('parent')}}
   $('#savePhone').onclick=()=>{const v=$('#pPhone').value.replace(/\D/g,'');if(v&&(v.length<10||v.startsWith('0'))){toast('Format international sans 0 au début, ex. 33612345678',4000);return}S.settings.parentPhone=v||undefined;save();toast(v?'Numéro enregistré':'Numéro effacé')};
   $('#seeRep').onclick=()=>modal('Bilan de la semaine',`<pre style="white-space:pre-wrap;font-family:inherit;font-size:14px">${esc(weekReport())}</pre>`,[{label:'Fermer'}]);
@@ -813,24 +813,27 @@ Si le texte n'est pas en ${lang} ou ne répond pas à la consigne, dis-le gentim
 /* ---- IA gratuite via OpenRouter (clé saisie par le parent, gardée sur cet appareil seulement) ---- */
 const KEYK='speakup-aikey',MODK='speakup-aimodel';
 const AI_MODELS=['nvidia/nemotron-3-ultra-550b-a55b:free','nvidia/nemotron-3-super-120b-a12b:free'];
+const NV_MODEL='nvidia/nemotron-3-ultra-550b-a55b';
+const aiProv=k=>/^nvapi-/.test(k||aiKey())?'nvidia':'openrouter';
+const aiDefModel=k=>aiProv(k)==='nvidia'?NV_MODEL:AI_MODELS[0];
 function aiKey(){try{return localStorage.getItem(KEYK)||''}catch(e){return ''}}
 function setAiKey(k){try{if(k)localStorage.setItem(KEYK,k);else localStorage.removeItem(KEYK)}catch(e){}}
-function aiModel(){try{return localStorage.getItem(MODK)||AI_MODELS[0]}catch(e){return AI_MODELS[0]}}
-function setAiModel(m){try{if(m&&m!==AI_MODELS[0])localStorage.setItem(MODK,m);else localStorage.removeItem(MODK)}catch(e){}}
+function aiModel(){let m='';try{m=localStorage.getItem(MODK)||''}catch(e){}const nv=aiProv()==='nvidia';if(!m||(nv===/:free$/.test(m)))return aiDefModel();return m}
+function setAiModel(m){try{if(m&&m!==aiDefModel())localStorage.setItem(MODK,m);else localStorage.removeItem(MODK)}catch(e){}}
 async function aiAsk(prompt){
   const key=aiKey();if(!key)throw {code:'nokey'};
-  const models=[aiModel(),...AI_MODELS.filter(m=>m!==aiModel())].slice(0,3);
-  let r;
-  try{r=await fetch('https://openrouter.ai/api/v1/chat/completions',{method:'POST',headers:{'Authorization':'Bearer '+key,'Content-Type':'application/json','X-Title':'Speak Up'},
-    body:JSON.stringify({model:models[0],models,max_tokens:3000,messages:[{role:'user',content:prompt}]})})}
-  catch(e){throw {code:'network'}}
+  const nv=aiProv(key)==='nvidia';let r;
+  const body=nv?{model:aiModel(),max_tokens:3000,messages:[{role:'user',content:prompt}]}
+    :(()=>{const models=[aiModel(),...AI_MODELS.filter(m=>m!==aiModel())].slice(0,3);return {model:models[0],models,max_tokens:3000,messages:[{role:'user',content:prompt}]}})();
+  try{r=await fetch(nv?'https://integrate.api.nvidia.com/v1/chat/completions':'https://openrouter.ai/api/v1/chat/completions',{method:'POST',headers:Object.assign({'Authorization':'Bearer '+key,'Content-Type':'application/json'},nv?{}:{'X-Title':'Speak Up'}),body:JSON.stringify(body)})}
+  catch(e){throw {code:(nv&&navigator.onLine!==false)?'cors':'network'}}
   const j=await r.json().catch(()=>({}));
   if(!r.ok||j.error){const st=r.ok?(j.error&&j.error.code)||0:r.status;const m=(j.error&&j.error.message)||'';throw {code:st===401||st===403?'badkey':st===429?'rate_limited':st===402?'credit':st===404?'nomodel':st>=500?'overloaded':'error',msg:m}}
   const text=String((((j.choices||[])[0]||{}).message||{}).content||'').replace(/<think>[\s\S]*?<\/think>/g,'').trim();
   if(!text)throw {code:'empty'};
   return text;
 }
-function aiErrMsg(e){const c=e&&e.code;return ({nokey:'Aucune clé n\'est enregistrée sur ce téléphone.',badkey:'La clé OpenRouter est refusée. Vérifie-la dans l\'Espace parent.',rate_limited:'Limite gratuite atteinte pour le moment (50 corrections par jour, 20 par minute) : réessaie un peu plus tard.',overloaded:'Le service est très sollicité : réessaie dans quelques minutes.',credit:'Ce modèle n\'est plus gratuit : choisis un autre modèle gratuit dans l\'Espace parent.',nomodel:'Ce modèle n\'existe plus sur OpenRouter : choisis un autre modèle gratuit dans l\'Espace parent.',network:'Pas de connexion internet : réessaie plus tard.',empty:'La réponse est vide : réessaie.'})[c]||'La correction n\'a pas marché cette fois. Réessaie plus tard, ou utilise le bouton Copier.'}
+function aiErrMsg(e){const c=e&&e.code;return ({nokey:'Aucune clé n\'est enregistrée sur ce téléphone.',badkey:'La clé est refusée. Vérifie-la dans l\'Espace parent.',rate_limited:'Limite gratuite atteinte pour le moment (50 corrections par jour, 20 par minute) : réessaie un peu plus tard.',overloaded:'Le service est très sollicité : réessaie dans quelques minutes.',credit:'Ce modèle n\'est plus gratuit : choisis un autre modèle gratuit dans l\'Espace parent.',nomodel:'Ce modèle est introuvable : choisis un autre modèle gratuit dans l\'Espace parent.',network:'Pas de connexion internet : réessaie plus tard.',cors:'Le site de NVIDIA refuse les appels venant directement de l\'appli (ou la connexion a échoué). Si ça persiste, utilise une clé OpenRouter gratuite (sk-or-…) : c\'est le même modèle Nemotron.',empty:'La réponse est vide : réessaie.'})[c]||'La correction n\'a pas marché cette fois. Réessaie plus tard, ou utilise le bouton Copier.'}
 async function correctWithClaude(w,outEl,btn){
   const s=await cap('sample');
   if(!s&&!aiKey()){toast('La correction automatique n\'est pas configurée : utilise le bouton Copier.');return}
