@@ -122,7 +122,7 @@ hr{border:none;border-top:1px solid var(--line);margin:18px 0}
 <script>
 'use strict';
 /* ============ utilitaires ============ */
-const APP_VERSION='1.8.0';
+const APP_VERSION='1.9.0';
 const LN=()=>({en:'anglais',es:'espagnol'}[S.lang]||'anglais');
 const PLAN_V=4;
 const KEY='speakup-v1';
@@ -176,6 +176,7 @@ function load(){
   const f=fresh();
   S=(d&&typeof d==='object')?Object.assign(f,d):f;
   S.settings=Object.assign(fresh().settings,S.settings||{});
+  if(!S.fsrs){for(const k in S.cards)fsrsMigrate(S.cards[k]);for(const k in (S.rules||{}))fsrsMigrate(S.rules[k]);S.fsrs=5}
   S.level=Object.assign(fresh().level,S.level||{});
   S.streak=Object.assign(fresh().streak,S.streak||{});
   for(const k of ['lessons','cards','days','placement','levels'])if(!S[k]||typeof S[k]!=='object')S[k]={};
@@ -243,13 +244,40 @@ function findLesson(id){for(const k in C.levels){const L=C.levels[k];if(L.byId[i
 /* ============ progression ============ */
 const IV=[0,1,3,7,14,30];
 const isDone=id=>!!(S.lessons[id]&&S.lessons[id].done);
-function srs(id,ok){
+/* ---- FSRS-5 (Free Spaced Repetition Scheduler), paramètres par défaut ---- */
+const FW=[0.40255,1.18385,3.173,15.69105,7.1949,0.5345,1.4604,0.0046,1.54575,0.1192,1.01925,1.9395,0.11,0.29605,2.2698,0.2315,2.9898,0.51655,0.6621];
+const F_DECAY=-0.5,F_FACTOR=19/81,F_RET=0.9,F_MAX=365;
+const fclamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const fD0=g=>fclamp(FW[4]-Math.exp(FW[5]*(g-1))+1,1,10);
+const fR=(t,s)=>Math.pow(1+F_FACTOR*t/s,F_DECAY);
+const fIvl=s=>fclamp(Math.round(s/F_FACTOR*(Math.pow(F_RET,1/F_DECAY)-1)),1,F_MAX);
+function daysBetween(a,b){return Math.round((new Date(b+'T12:00:00')-new Date(a+'T12:00:00'))/86400000)}
+const LEIT_S=[0.4,1.2,3,7,14,30];
+function fsrsMigrate(c){if(c.s)return c;const b=fclamp(c.box||0,0,5);c.s=LEIT_S[b];c.d=fclamp(fD0(3)+0.8*(c.lapses||0)-0.2*Math.min(c.right||0,10),1,10);c.reps=(c.right||0)+(c.wrong||0);return c}
+function fsrsBox(s){return s<1?0:s<3?1:s<7?2:s<14?3:s<30?4:5}
+// g : 1 = oublié, 2 = difficile, 3 = bien, 4 = facile
+function fsrsReview(c,g,t){
+  if(!c.s){c.s=FW[g-1];c.d=fD0(g);c.reps=1}
+  else{
+    const el=c.last?Math.max(0,daysBetween(c.last,t)):1;const D=c.d,S=c.s;
+    let nd=D-FW[6]*(g-3);nd=D+(nd-D)*(10-D)/9;c.d=fclamp(FW[7]*fD0(4)+(1-FW[7])*nd,1,10);
+    if(el===0)c.s=S*Math.exp(FW[17]*(g-3+FW[18]));
+    else{const r=fR(el,S);
+      if(g===1)c.s=Math.min(S,FW[11]*Math.pow(D,-FW[12])*(Math.pow(S+1,FW[13])-1)*Math.exp(FW[14]*(1-r)));
+      else c.s=S*(Math.exp(FW[8])*(11-D)*Math.pow(S,-FW[9])*(Math.exp(FW[10]*(1-r))-1)*(g===2?FW[15]:1)*(g===4?FW[16]:1)+1);}
+    c.s=fclamp(c.s,0.1,36500);c.reps=(c.reps||0)+1;
+  }
+  c.due=addDays(t,g===1?1:fIvl(c.s));c.last=t;c.box=fsrsBox(c.s);return c;
+}
+function srs(id,ok,g){
   const t=today();const c=S.cards[id]||(S.cards[id]={box:0,due:t,lapses:0,right:0,wrong:0,seen:t});
-  if(ok){c.box=Math.min(c.box+1,5);c.right++}else{c.box=0;c.lapses++;c.wrong++}
-  c.due=addDays(t,IV[c.box]);c.last=t;
+  if(c.last&&!c.s)fsrsMigrate(c);
+  if(ok)c.right++;else{c.lapses++;c.wrong++}
+  fsrsReview(c,g||(ok?3:1),t);
 }
 function dueCards(lang){const t=today();return Object.keys(S.cards).filter(id=>id.startsWith(lang+':')&&WORDS[id]&&S.cards[id].due<=t).sort((a,b)=>S.cards[a].due.localeCompare(S.cards[b].due)||S.cards[a].box-S.cards[b].box)}
-const mastered=lang=>Object.keys(S.cards).filter(id=>id.startsWith(lang+':')&&S.cards[id].box>=3).length;
+const isMastered=c=>c.box>=3&&(c.reps||0)>=2;
+const mastered=lang=>Object.keys(S.cards).filter(id=>id.startsWith(lang+':')&&isMastered(S.cards[id])).length;
 const seenWords=lang=>Object.keys(S.cards).filter(id=>id.startsWith(lang+':')).length;
 function saveLesson(id,score){
   const l=S.lessons[id]||(S.lessons[id]={tries:0,fails:0,best:0,done:false});
@@ -366,7 +394,7 @@ function checkProgress(){
   if(all&&qs.length&&!d.chest){d.chest=true;award(40,5,'🎁 Coffre du jour : les 3 quêtes sont réussies !');badge('chest')}
   const st=streakNow();if(st>=3)badge('s3');if(st>=7)badge('s7');if(st>=14)badge('s14');if(st>=30)badge('s30');
   const seen=Object.keys(S.cards).length;if(seen>=50)badge('w50');if(seen>=150)badge('w150');if(seen>=300)badge('w300');
-  const ms=Object.values(S.cards).filter(c=>c.box>=3).length;if(ms>=25)badge('m25');if(ms>=100)badge('m100');
+  const ms=Object.values(S.cards).filter(isMastered).length;if(ms>=25)badge('m25');if(ms>=100)badge('m100');
   if(Object.values(S.lessons).some(l=>l.done))badge('first');
   if(S.writings.length>=3)badge('writer');
   save();
@@ -442,7 +470,7 @@ function bindChapters(L){
 }
 /* --- révisions de grammaire (répétition espacée des règles) --- */
 const PRACTICE_T=['mcq','input','order','listen'];
-function srsRule(id,ok){S.rules=S.rules||{};const t=today();const c=S.rules[id]||(S.rules[id]={box:0,due:t});c.box=ok?Math.min(c.box+1,5):0;c.due=addDays(t,IV[Math.max(c.box,1)]);c.last=t}
+function srsRule(id,ok){S.rules=S.rules||{};const t=today();const c=S.rules[id]||(S.rules[id]={box:0,due:t});if(c.last&&!c.s)fsrsMigrate(c);fsrsReview(c,ok?3:1,t)}
 function dueRules(lang){const t=today();const r=S.rules||{};return Object.keys(r).filter(id=>{const f=findLesson(id);return f&&f.L.lang.id===lang&&r[id].due<=t}).sort((a,b)=>r[a].due.localeCompare(r[b].due))}
 function reviewSet(){return dueCards(S.lang).slice(0,12).concat(dueRules(S.lang).slice(0,2).map(id=>'R:'+id))}
 function ruleSteps(lid,n,extra){
@@ -1046,7 +1074,7 @@ function startTriage(id,session){
   shuffle(words).forEach((w,i)=>steps.push({k:'q',q:wordQ(w,pool,i%2?'fr_en':'en_fr'),onResult:ok=>{res[cid(lang,w)]=ok}}));
   run({mode:'triage',steps,onFinish:r=>{
     const t=today();let miss=0;
-    words.forEach(w=>{const k=cid(lang,w);const ok=res[k]!==false;if(!ok)miss++;if(!S.cards[k])S.cards[k]={box:ok?2:0,due:addDays(t,ok?7:1),lapses:0,right:ok?1:0,wrong:ok?0:1,seen:t,last:t}});
+    words.forEach(w=>{const k=cid(lang,w);const ok=res[k]!==false;if(!ok)miss++;if(!S.cards[k]){S.cards[k]={box:0,due:t,lapses:0,right:ok?1:0,wrong:ok?0:1,seen:t};fsrsReview(S.cards[k],ok?4:1,t)}});
     saveLesson(les.id,r.score);S.lessons[les.id].done=true;S.lessons[les.id].triage=true;save();
     summary({emoji:'⚡',title:miss?'Tri fait !':'Tout est déjà là 🎉',msg:miss?`Mots à retravailler : ${miss}. Ils arrivent dans tes révisions dès demain.`:`Tu connais les ${words.length} mots. Ils reviendront de temps en temps pour ne pas les oublier.`,extra:`<div class="card center"><b style="font-size:22px">${r.ok} / ${r.tot}</b><div class="small muted">mots reconnus</div></div><div class="list"><div class="item" data-les="${les.id}"><div class="em">${les.emoji}</div><div class="grow"><div class="t">Voir la leçon complète</div><div class="m">Facultatif</div></div></div></div>`,session});
   }});
